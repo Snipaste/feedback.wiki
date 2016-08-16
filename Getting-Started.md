@@ -38,7 +38,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * If it is not visible when you need it, hold `Alt`
 
 #### Pick and copy the color (in RGB/Hex)
-* Press `C` when the magnifier is visible. You can then press `F3` to paste it as a color card, or press 'Ctrl`+`V` to paste it into other programs
+* Press `C` when the magnifier is visible. You can then press `F3` to paste it as a color card, or press `Ctrl`+`V` to paste it into other programs
 
 ## Image Edit
 #### How to finish editng the current shape manually
@@ -119,6 +119,6 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 #### The magnifier
 * Just like when you are snipping, hold `Alt` to show the magnifier
 
-#### 取色
+#### Pick and copy the color (in RGB/Hex)
 * Just like when you are snipping，press `C` to copy the color value of the pixel
 
