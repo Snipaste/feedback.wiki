@@ -23,7 +23,7 @@ I have concluded some frequent errors the users may encounter when using Snipast
 * For the moment Snipaste do not support to capture `PrintScreen`. If you insist to use that key, please use third programs like [AutoHotkey](https://autohotkey.com/) to assist.
 
 ### Cannot set thehokey to some combined keys (e.g. keys with `Win`)
-* Combined keys `Win` are occupied by the system
+* Combined keys with `Win` are occupied by the system
 * Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
 
 ### UI elements in the Chrome browser cannot be automatically detected when snipping
