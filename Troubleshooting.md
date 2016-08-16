@@ -3,7 +3,7 @@ I have concluded some frequent errors the users may encounter when using Snipast
 ## Windows
 
 ### "The program can't start because **api-ms-win-crt-runtime-l1-1-0.dll** is missing"
-* Please install the correct version (32-bit/64-bit) of [Microsoft Visual C++ Redistributable for VS 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+* Please install the correct version (32-bit/64-bit) of [Visual C++ Redistributable for VS 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 
 ### "The program can't start because **Qt5Core.dll** is missing"
 * If you are the first to use Snipaste, please download the full pack instead of the upaste pack
