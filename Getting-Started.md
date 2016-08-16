@@ -13,7 +13,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / `Ctrl`+`S`)
 * Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / `Ctrl`+`W`)
 
-#### When will the snpping abort
+#### When will the snipping abort
 * Press `Esc` at any moment
 * Press the `Close` button at any moment
 * Right click when you are not editing
@@ -41,7 +41,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * Press `C` when the magnifier is visible. You can then press `F3` to paste it as a color card, or press `Ctrl`+`V` to paste it into other programs
 
 ## Image Edit
-#### How to finish editng the current shape manually
+#### How to finish editing the current shape manually
 * `Mouse right-click`
 
 #### How to re-edit a finished shape
@@ -71,16 +71,16 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 
 #### When can I paste
 * There is an image in the clipboard
-* There is color infomatino in the clipboard
+* There is color information in the clipboard
  * RGB：three 0~255 integers or three 0~1 float numbers
  * HEX：a valid hex color value starting with #
 * There is text in the clipboard
  * Pure text
  * HTML text
-* There is s file path in the clipboard (i.e. you copied some file(s))
- * It the file is an image, the image will be pasted
+* There is a file path in the clipboard (i.e. you copied some file(s))
+ * If the file is an image, the image will be pasted
    * If you paste again, the file path will be converted into an image and be pasted
- * It the file is not an image, the file path will be converted into an image and be pasted
+ * If the file is not an image, the file path will be converted into an image and be pasted
  * Starting from v1.5, you can choose never paste file paths in the option dialog
 
 #### Rotate the image window
@@ -102,7 +102,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 #### Hide an image window
 * `Double-click` / `Ctrl`+`Left-click` / `Esc`
 * The hidden image can be recovered by another pasting, unless the max hidden number is reached
-* The max hidden number for pasting can be set in the option dialog (defualt/recommended to be **1**）
+* The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
 
 ### Hide all image windows
 * By hotkey (default `Shift`+`F3`)
@@ -111,9 +111,9 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 
 #### Destroy the image
 * `Shift`+`Esc`
-* Choose `Destory` in the image window's context menu
-* A destroyed image will not be recorvered by another pasting
-  * But it still comes out when I paste again!
+* Choose `Destroy` in the image window's context menu
+* A destroyed image will not be recovered by another pasting
+  * But it still comes out if I paste again!
     * It is because there is content in your clipboard. Snipaste just pastes it as a new image.
 
 #### The magnifier
