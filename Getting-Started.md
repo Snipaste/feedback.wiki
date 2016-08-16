@@ -1,6 +1,6 @@
 Snipaste - A new way to boost your productivity
 
-Snipaste consists of three major functionalities: snip, image editing and **paste**.
+Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Paste`**.
 
 ## Snip
 
