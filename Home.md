@@ -2,7 +2,7 @@
 
 This is the official documentation for [Snipaste](http://snipaste.com).
 
-If you are eager to try out Snipaste or have no time to go through the documents, you can simply check out the internal shortcut list, which can be found on `Option Dialog`-`Hotkeys`-`Internal hotkeys`. Follow the list and you should be able to master the common usages of Snipaste.
+If you are eager to try out Snipaste or have no time to go through the documents, you can simply check out the internal shortcut list, which can be found on `Option Dialog`-`Hotkey`-`Internal hotkeys`. Follow the list and you should be able to master the common usages of Snipaste.
 
 这里是 [Snipaste](http://zh.snipaste.com) 的官方文档。 
 
