@@ -9,9 +9,9 @@ Snipaste consists of three major functionalities: snip, image editing and **past
 * Left click on the tray icon
 
 #### What is a `successful snipping`
-* Save to clipboard（ ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / `Ctrl`+`C` / double-click on the snipping area）
-* Save to file（ ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / `Ctrl`+`S`）
-* Paste to screen（ ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / `Ctrl`+`W`）
+* Save to clipboard ( ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / `Ctrl`+`C` / double-click on the snipping area)
+* Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / `Ctrl`+`S`)
+* Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / `Ctrl`+`W`)
 
 #### When will the snpping abort
 * Press `Esc` at any moment
@@ -114,7 +114,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * Choose `Destory` in the image window's context menu
 * A destroyed image will not be recorvered by another pasting
   * But it still comes out when I paste again!
-    * It is because there is content in your clipboard，Snipaste just pastes it as a new image.
+    * It is because there is content in your clipboard. Snipaste just pastes it as a new image.
 
 #### The magnifier
 * Just like when you are snipping, hold `Alt` to show the magnifier
