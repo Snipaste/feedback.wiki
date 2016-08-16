@@ -19,27 +19,22 @@ I have concluded some frequent errors the users may encounter when using Snipast
 * Please check with your disk permissions
 * Snipaste needs to read and write the config.ini file in the folder containing snipaste.exe. Note that I am NOT asking you to run Snipaste as an Admin. **Snipaste does not need the Admin priviledges**. But if there are problems with your disk permissions (which is usually due to sytem upgrade), Snipaste may not be able to write into the config.ini file. That's why the configs are always the defaults. As to how to resolve the disk permision problem, please goolge it yourself because the situation depends. If you still can't figure it out, run Snipaste as an Admin should do the trick. Please be assured that, if Snipaste is downloaded from the [official site](http://snipaste.com/download.html), Snipaste will not do unnecessary things even if it has admin priviledges.
 
-### 截图时候，鼠标一点击就自动退出了截图 
-* ~~请关闭词典软件的取词、划译等类似功能~~
-* v1.7 已经修复此问题，可以和取词、划译等功能共存了
+### Cannot set the hotkey for snipping to`PrintScreen`
+* For the moment Snipaste do not support to capture `PrintScreen`. If you insist to use that key, please use third programs like [AutoHotkey](https://autohotkey.com/) to assist.
 
-### 无法设置截图快捷键为 `PrintScreen`
-* 暂时不支持捕捉 `PrintScreen` 按键，如果坚持使用它，请使用第三方软件（如 [AutoHotkey](https://autohotkey.com/)）进行辅助
+### Cannot set thehokey to some combined keys (e.g. keys with `Win`)
+* Combined keys `Win` are occupied by the system
+* Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
 
-### 无法设置快捷键为某些快捷键（如带 `Win` 的组合键）
-* 带 `Win` 的组合键被系统占用了
-* 同理，已经被其他程序占用的的快捷键，也是不能为 Snipaste 所用的，请先在其他软件解除掉
+### UI elements in the Chrome browser cannot be automatically detected when snipping
+* Please enable the `Global accessibility mode` in [chrome://accessibility/](chrome://accessibility/)
+* Firefox and IE natually support this feature and need no further settings
 
-### 截图时无法自动选取 Chrome 浏览器窗口的页面元素
-* 请在 [chrome://accessibility/](chrome://accessibility/) 打开 `Global accessibility mode`
-* Firefox 及 IE 浏览器则无需额外设置
+### When snipping, the detected window size is larger than the actual window
+* If the window is not a Windows stand style window, the size will not be correct. In this case, Snipaste would need to make special adaptions for the windows of different programs.
+  * According to users' request, v1.6 has made adaptions for QQ's windows
 
-### 截图时自动识别的窗口大了一圈
-* v1.6 之前，识别 Windows 标准样式的窗口时确实没注意处理，v1.6 已经改进
-* 如果不是 Windows 标准样式的窗口，识别范围就不会准确，需要对不同程序的窗口进行适配
-  * 根据大家的要求，v1.6 适配了 QQ 的相关窗口
-
-### 代码编辑器里带语法高亮的代码，复制后贴出来并没有语法高亮
-* 这是因为你复制出来的代码并没有带 HTML 格式
-* 若需要此功能，请使用带 HTML 格式复制的代码编辑器
- * 推荐使用 Visual Studio，并安装 Productivity Power Tools 插件，打开插件的 "HTML Copy" 功能，这样贴出来的图片可以和编辑器渲染的一样
+### Code is syntax highlighted in the code editor, but after copied and pasted by Sniapste, the code in the image window is not syntax highlighted
+* It is because the code you copied is pure text and not in HTML format
+* If you want the text be syntax highlighted, please use code editors that support HTML copy
+ * I would recommend using Visual Studio. With "Productivity Power Tools" extension installed and the extension's "HTML Copy" feature enabled, the pasted image will be rendered the same as the editor.
