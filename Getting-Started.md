@@ -15,8 +15,8 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 
 #### When will the snipping abort
 * Press `Esc` at any moment
-* Press the `Close` button at any moment
-* Right click when you are not editing
+* Click the `X` button at any moment
+* Right click when you are not editing, now you can re-edit the snipping area. Right click again to quit snipping without saving
 * Any window of other programs is activated at any moment
 
 #### Replay your snipping history
@@ -107,7 +107,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 ### Hide all image windows
 * By hotkey (default `Shift`+`F3`)
 * Press the hotkey again to show all image windows
-* **Hiding images in this way is completely different from the above Single-Image-Hiding, which means hiding all images will not affect the hidden image counting.**
+* Hiding images in this way is **completely different** from the above Single-Image-Hiding, which means hiding all images will not affect the hidden image counting.
 
 #### Destroy the image
 * `Shift`+`Esc`
