@@ -28,6 +28,8 @@ I have concluded some frequent errors the users may encounter when using Snipast
 
 ### UI elements in the Chrome browser cannot be automatically detected when snipping
 * Please enable the `Global accessibility mode` in [chrome://accessibility/](chrome://accessibility/)
+  * You need to enable this flag every time you launch Chrome
+  * If you wish to enable `Global accessibility mode` automatically, you can launch Chrome with the `--force-renderer-accessibility` flag
 * Firefox and IE naturally support this feature and need no further settings
 
 ### When snipping, the detected window size is larger than the actual window
