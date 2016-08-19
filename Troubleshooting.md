@@ -17,12 +17,12 @@ I have concluded some frequent errors the users may encounter when using Snipast
 
 ### After restarting Snipaste, the settings return to the defaults
 * Please check with your disk permissions
-* Snipaste needs to read and write the config.ini file in the folder containing snipaste.exe. Note that I am NOT asking you to run Snipaste as an Admin. **Snipaste does not need the Admin privileges**. But if there are problems with your disk permissions (which is usually due to system upgrade), Snipaste may not be able to write into the config.ini file. That's why the settings are always the defaults. As to how to resolve the disk permission problem, please google it yourself because the situation depends. If you still can't figure it out, run Snipaste as an Admin should do the trick. Please be assured that, if Snipaste is downloaded from the [official site](http://snipaste.com/download.html), Snipaste will not do unnecessary things even if it has admin privileges.
+* Snipaste needs to read and write the config.ini file in the folder containing snipaste.exe. Note that I am NOT asking you to run Snipaste as an Admin. **Snipaste does not need the Admin privileges**. But if there are problems with your disk permissions (which is usually due to system upgrade), Snipaste may not be able to write into the config.ini file. That's why the settings are always the defaults. As to how to resolve the disk permission problem, please google it yourself because the situation depends. If you still can't figure it out, running Snipaste as an Admin should do the trick. Please be assured that, if Snipaste is downloaded from the [official site](http://snipaste.com/download.html), Snipaste will not do unnecessary things even if it has admin privileges.
 
 ### Cannot set the hotkey for snipping to `PrintScreen`
-* For the moment Snipaste do not support to capture `PrintScreen`. If you insist to use that key, please use third programs like [AutoHotkey](https://autohotkey.com/) to assist.
+* For the moment Snipaste does not support to capture `PrintScreen`. If you insist to use that key, please use third programs like [AutoHotkey](https://autohotkey.com/) to assist.
 
-### Cannot set the hokey to some combined keys (e.g. keys with `Win`)
+### Cannot set the hotkey to some combined keys (e.g. keys with `Win`)
 * Combined keys with `Win` are occupied by the system
 * Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
 
@@ -33,7 +33,7 @@ I have concluded some frequent errors the users may encounter when using Snipast
 * Firefox and IE naturally support this feature and need no further settings
 
 ### When snipping, the detected window size is larger than the actual window
-* If the window is not a Windows stand style window, the size will not be correct. In this case, Snipaste would need to make special adaptions for the windows of different programs.
+* If the window is not a Windows standard style window, the size will not be correct. In this case, Snipaste would need to make special adaptions for the windows of different programs.
   * According to users' request, v1.6 has made adaptions for QQ's windows
 
 ### Code is syntax highlighted in the code editor, but after copied and pasted by Snipaste, the code in the image window is not syntax highlighted
