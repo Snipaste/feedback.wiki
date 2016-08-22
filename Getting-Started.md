@@ -32,6 +32,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * Move the area： `↑` `←` `↓` `→`
 * Enlarge the area：`Ctrl`+`↑` `←` `↓` `→`
 * Shrink the area：`Shift`+`↑` `←` `↓` `→`
+
 #### The magnifier
 * The magnifier will automatically appear when it should
 * If it is not visible when you need it, hold `Alt`
