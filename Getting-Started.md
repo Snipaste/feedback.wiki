@@ -30,9 +30,8 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 #### Adjust the snipping area by a pixel
 * Hold `Mouse left button`+`W` `A` `S` `D` (**Recommended!** You can move, enlarge and shrink the area in this way.）
 * Move the area： `↑` `←` `↓` `→`
-* Enlarge the area：`Ctrl`+`W` `A` `S` `D`
-* Shrink the area：`Shift`+`W` `A` `S` `D`
-
+* Enlarge the area：`Ctrl`+`↑` `←` `↓` `→`
+* Shrink the area：`Shift`+`↑` `←` `↓` `→`
 #### The magnifier
 * The magnifier will automatically appear when it should
 * If it is not visible when you need it, hold `Alt`
