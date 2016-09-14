@@ -1,10 +1,10 @@
 # Snipaste Documentation
 
-This is the official documentation for [Snipaste](http://snipaste.com).
+This is the official documentation for [Snipaste](https://snipaste.com).
 
 If you are eager to try out Snipaste or have no time to go through the documents, you can simply check out the internal shortcut list, which can be found on `Option Dialog`-`Hotkey`-`Internal hotkeys`. Follow the list and you should be able to master the common usages of Snipaste.
 
-这里是 [Snipaste](http://zh.snipaste.com) 的官方文档。 
+这里是 [Snipaste](https://zh.snipaste.com) 的官方文档。 
 
 如果你急切希望尽快体验 Snipaste 或者没有时间把文档通读一遍，可以对照着 Snipaste 内置的快捷键列表（`选项对话框`-`热键`-`内置快捷键`）操作一遍，相信你很快便能掌握 Snipaste 的大部分操作。
 
@@ -42,6 +42,6 @@ Mac 版和 Linux 版正在开发中，请耐心等待。
 
 [Telegram English Group](https://telegram.me/joinchat/BGyWwEDqrqiwizDA6gt16g) | [Telegram English Channel](https://telegram.me/snipaste_en) | [Twitter @Snipaste](https://twitter.com/Snipaste) 
 
-[Telegram 中文群](https://telegram.me/joinchat/BGyWwD9ZNqE3pLbhXc-VgQ) | [Telegram 中文频道](https://telegram.me/snipaste) | [微博 @Snipaste](http://weibo.com/snipaste)
+[Telegram 中文群](https://telegram.me/joinchat/BGyWwD9ZNqE3pLbhXc-VgQ) | [Telegram 中文频道](https://telegram.me/snipaste) | [微博 @Snipaste](https://weibo.com/snipaste)
 
 Email: <snipaste.app@gmail.com>
