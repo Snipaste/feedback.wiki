@@ -12,6 +12,6 @@
 * English: [[Troubleshooting]]
 * 简体中文：[[故障排除]]
 
-**Updates for Next Version**
-* English: [[Preview]]
-* 简体中文：[[新版预告]]
+**What's New**
+* English: [[Changelog]]
+* 简体中文：[[更新日志]]
