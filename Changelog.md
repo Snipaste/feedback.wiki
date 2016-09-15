@@ -1,15 +1,15 @@
 # v1.7.1
 
-### Fixed
+### Fixed:
 * Some message boxes are obscured by the option dialog
 * Lack of msvcr120.dll for some Win 7 x64 users
 
-### Improved
+### Improved:
 * Remove the delay for directly pasting the screenshot to the screen
 
 # v1.7
 
-### Fixed
+### Fixed:
 
 * The conflict with some translation programs (Tested on Bing Dictionary, Youdao Dictionary and QTranslate) [#64](https://github.com/liulex/Snipaste-Feedback/issues/64)
 * Snipaste becomes unresponsive when detecting some UI elements [#95](https://github.com/liulex/Snipaste-Feedback/issues/95) [#116](https://github.com/liulex/Snipaste-Feedback/issues/116)
@@ -28,7 +28,7 @@
 * The image window is not activated (with the corresponding option checked) when it is pasted directly from snipping
 * The borders are incorrectly taken into the screenshot for some users
 
-### Improved
+### Improved:
 
 * No more rotation when dragging the text box, unless you hold `Ctrl`
 * The last postfix is remembered and applied when you save an image from a file save dialog
@@ -41,7 +41,7 @@
 * When you text box is empty, double click on it will also trigger a screenshot
 * The magnifier will auto adjust its size according to the screen DPI
 
-### Added
+### Added:
 
 * AUTO UPDATE MODULE
 * Press `Tab` to toggle between pick a window/ pick an UI element when snipping
