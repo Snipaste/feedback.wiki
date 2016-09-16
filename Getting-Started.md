@@ -50,14 +50,14 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 #### I would like to use my own color instead of those in the color board
 * Please press the bigger color button
 
-#### How to adjust the text size
+#### How to scale the text
 * Please drag the corners of the text box
 
-#### How to adjust the text size but keep the text horizontal/vertical
-* Hold `Shift` before you drag the corners of the text box
-
-#### How to adjust the text size but keep the text rotation unchanged
+#### How to scale the text and also rotate it
  * Hold `Ctrl` before you drag the corners of the text box
+
+#### How to make rotated text to be horizontal again
+* Hold `Shift` before you drag the corners of the text box
 
 ## Paste
 In most cases, "Paste" is to convert the content in the system clipboard into an image and make it a topmost window.
