@@ -43,7 +43,7 @@
 
 ### New:
 
-* AUTO UPDATE MODULE
+* Auto updater
 * Press `Tab` to toggle between pick a window/ pick an UI element when snipping
 * Press `3` `4` to flip the image on an image window
 * (Option) General: Enhanced tray menu
