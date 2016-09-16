@@ -44,7 +44,7 @@
 ### New:
 
 * Auto updater
-* Press `Tab` to toggle between pick a window/ pick an UI element when snipping
+* Press `Tab` to toggle between picking a window/ picking an UI element when snipping
 * Press `3` `4` to flip the image on an image window
 * (Option) General: Enhanced tray menu
 * (Option) Snip: Capture the cursor (You can also press ` to toggle when you are snipping)
