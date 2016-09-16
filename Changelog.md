@@ -41,7 +41,7 @@
 * When you text box is empty, double click on it will also trigger a screenshot
 * The magnifier will auto adjust its size according to the screen DPI
 
-### Added:
+### New:
 
 * AUTO UPDATE MODULE
 * Press `Tab` to toggle between pick a window/ pick an UI element when snipping
