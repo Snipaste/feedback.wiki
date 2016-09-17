@@ -1,3 +1,11 @@
+# v1.7.2
+
+### Fixed:
+* Task bar icon for the snipping windows is noticable
+* Snipping area is set automatically on entering snipping (under some conditions)
+* Cursor shape is not updated as it should when snipping
+* Image window attaching is not working (by holding Shift key, then move the image window to align to another window and then release the mouse button)
+
 # v1.7.1
 
 ### Fixed:
