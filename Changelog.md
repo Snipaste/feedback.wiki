@@ -8,7 +8,7 @@
 ### Improved:
 * Remember the arrow size for next edit
 * Restore the arrow sizes and text sizes after Snipaste is restarted
-* Make Quick Save fold path editable
+* Make Quick Save folder path editable
 * Ignore transparent window from window detection
 * (XP) Remove window animation for the first snipping after started
 
