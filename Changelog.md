@@ -1,3 +1,17 @@
+# v1.7.3
+
+### Fixed:
+* Taskbar area is not included if the detected window is fullscreen
+* (XP) kernel32.dll error
+* (XP) Unable to set global hotkeys
+
+### Improved:
+* Remember the arrow size for next edit
+* Restore the arrow sizes and text sizes after Snipaste is restarted
+* Make Quick Save fold path editable
+* Ignore transparent window from window detection
+* (XP) Remove window animation for the first snipping after started
+
 # v1.7.2
 
 ### Fixed:
