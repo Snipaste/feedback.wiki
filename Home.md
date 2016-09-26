@@ -34,9 +34,9 @@ At the moment Snipaste is only available on Windows >= XP.
 
 The Mac version and Linux version are on the way. Please be patient.
 
-目前 Snipaste 只支持 Windows XP 及以上的 Windows 系统。
+目前 Snipaste 仅支持 Windows XP SP3 或者以上的操作系统。
 
-Mac 版和 Linux 版正在开发中，请耐心等待。
+macOS 版本 及 Linux 版本 正在开发中，请耐心等待。
 
 ## Contact
 
