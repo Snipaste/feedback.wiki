@@ -30,11 +30,11 @@ It would be great if you could read the articles above and search in the open is
 如果仍未解决，请提交一个 [issues](https://github.com/liulex/Snipaste-Feedback/issues)，便于问题的跟踪及解决。
 
 ## Cross-Platform Support
-At the moment Snipaste is only available on Windows >= XP.
+At the moment Snipaste is only available on Windows XP SP3 or later.
 
-The Mac version and Linux version are on the way. Please be patient.
+The macOS version and Linux version are under deverlopment. Please be patient.
 
-目前 Snipaste 仅支持 Windows XP SP3 或者以上的操作系统。
+目前 Snipaste 仅支持 Windows XP SP3 或以上的 Windows 操作系统。
 
 macOS 版本 及 Linux 版本 正在开发中，请耐心等待。
 
