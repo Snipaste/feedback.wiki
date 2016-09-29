@@ -1,3 +1,33 @@
+# v1.8.1
+### Fixed:
+
+* Some user-modified settings are not correctly applied after restar
+* (XP) Fail to create startup link for non-English system
+
+### Improved:
+
+* Show notification if config.ini is not writable
+
+# v1.8
+### New:
+
+* Thumbnail mode for the image windows (double click on it)
+* (Option) Thumbnail size
+* "Restore Defaults" buttons in Preferences Dialog
+* The alpha channel can be applied to marker pen now
+
+### Fixed:
+
+* Window detection for maximized windows and fullscreen windows
+* Again, window detection problems on HiDPI screens
+* Dual screen (when primary screen is at bottom and screen borders are not aligned) problems of snipping
+* Shape controllers are unexpectedly drawn when saving to an image
+* Rectangle/Ellipse/LineStrip/Pencil drawing when using semi-transparent colors
+
+### Improved:
+
+* The alpha value is now saved for small colors buttons too
+
 # v1.7.3
 
 ### Fixed:
