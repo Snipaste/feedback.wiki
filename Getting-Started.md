@@ -99,8 +99,11 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * By hotkey (default <kbd>F4</kbd>)
  * Please notice the change in the tray icon :-)
 
+### Thumbnail mode
+* <kbd>Double click</kbd> on the image window
+
 #### Hide an image window
-* <kbd>Double-click</kbd> / <kbd>Ctrl</kbd> + <kbd>Left-click</kbd> / <kbd>Esc</kbd>
+* <kbd>Ctrl</kbd> + <kbd>Left-click</kbd> / <kbd>Esc</kbd>
 * The hidden image can be recovered by another pasting, unless the max hidden number is reached
 * The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
 
