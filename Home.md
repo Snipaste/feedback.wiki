@@ -16,6 +16,10 @@ If you are eager to try out Snipaste or have no time to go through the documents
 * English: [[Advanced Operations]]
 * 简体中文：[[进阶操作]]
 
+## Advanced Config
+* English: [[Advanced Config]]
+* 简体中文：[[高级设置]]
+
 ## Troubleshooting
 * English: [[Troubleshooting]]
 * 简体中文：[[故障排除]]
