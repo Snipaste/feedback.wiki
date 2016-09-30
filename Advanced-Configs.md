@@ -14,7 +14,7 @@ Steps：
 
 **[General]**
 
-    ; Set the history record directory（since 1.8.2）
+    ; Set the history directory (since 1.8.2)
     ; Snipaste will not create the folder for you. Please make sure it exists, otherwise "./history" will be used
     ; Slash should be / or \\
     ; No need to use quotes if there exists spaces in the path; do not support non-English characters
