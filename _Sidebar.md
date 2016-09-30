@@ -8,8 +8,8 @@
 * English: [[Advanced Operations]]
 * 简体中文：[[进阶操作]]
 
-**Advanced Config**
-* English: [[Advanced Config]]
+**Advanced Configs**
+* English: [[Advanced Configs]]
 * 简体中文：[[高级设置]]
 
 **Troubleshooting**
