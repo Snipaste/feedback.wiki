@@ -1,3 +1,18 @@
+# v1.8.2
+### New:
+
+* [[Advanced-Configs]]：General/history_dir 
+
+### Fixed:
+
+* Snipaste fails to restart after auto update, for some users
+* After closing a group from the tray menu, the menu does not hide itself
+
+### Improved:
+
+* Remove "Restart" from enhanced tray mene
+* Check and remove unused group folders in the history directory on startup
+
 # v1.8.1
 ### Fixed:
 
