@@ -99,7 +99,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * By hotkey (default <kbd>F4</kbd>)
  * Notice the change in the tray icon :-)
 
-### Thumbnail mode
+#### Thumbnail mode
 * <kbd>Double click</kbd> on the image window
 
 #### Hide an image window
