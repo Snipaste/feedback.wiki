@@ -25,13 +25,13 @@ If you are eager to try out Snipaste or have no time to go through the documents
 * 简体中文：[[故障排除]]
 
 ## Feedback
-If you find a bug or have a feature request, you can post it here: <https://github.com/liulex/Snipaste-Feedback/issues>.
+If you find a bug or have a feature request, you can sumbimt an [issue](https://github.com/liulex/Snipaste-Feedback/issues).
 
-It would be great if you could read the articles above and search in the open issues before you post, to avoid duplicates.
+It would be great if you could first read the articles above or search in the issues before you post, to avoid duplicates.
 
 有任何疑问、建议或是希望增加什么功能，或是发现缺陷，请首先检查用户手册里是否已经提过，或者搜索已有的 issues.
 
-如果仍未解决，请提交一个 [issues](https://github.com/liulex/Snipaste-Feedback/issues)，便于问题的跟踪及解决。
+如果仍未解决，请提交一个 [issue](https://github.com/liulex/Snipaste-Feedback/issues)，便于问题的跟踪及解决。
 
 ## Cross-Platform Support
 At the moment Snipaste is available on Windows XP / Vista / 7 / 8 / 10.
