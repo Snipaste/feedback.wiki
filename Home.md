@@ -36,7 +36,7 @@ It would be great if you could read the articles above and search in the open is
 ## Cross-Platform Support
 At the moment Snipaste is available on Windows XP / Vista / 7 / 8 / 10.
 
-The macOS version and Linux version are under deverlopment. Please be patient.
+The macOS version and Linux version are under development. Please be patient.
 
 Snipaste 目前支持 Windows XP / Vista / 7 / 8 / 10 操作系统。
 
