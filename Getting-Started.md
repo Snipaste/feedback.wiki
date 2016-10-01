@@ -9,9 +9,9 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * Left click on the tray icon
 
 #### What is a `successful snipping`
-* Save to clipboard ( ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / <kbd>Ctrl + C</kbd> / double-click on the snipping area)
-* Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl+ S</kbd>)
-* Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / <kbd>Ctrl+ W</kbd>)
+* Save to clipboard ( ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / <kbd>Ctrl C</kbd> / double-click on the snipping area)
+* Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl S</kbd>)
+* Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / <kbd>Ctrl W</kbd>)
 
 #### When will the snipping abort
 * Press <kbd>Esc</kbd> at any moment
@@ -38,20 +38,20 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * If it is not visible when you need it, hold <kbd> Alt</kbd> 
 
 #### Pick and copy the color (in RGB/Hex)
-* Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd>  to paste it as a color card, or press <kbd>Ctrl + V</kbd> to paste it into other programs
+* Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd>  to paste it as a color card, or press <kbd>Ctrl V</kbd> to paste it into other programs
 
 ## Image Edit
 #### How to finish editing the current shape manually
-* <kbd>Mouse right-click</kbd>
+* <kbd>Right click</kbd>
 
 #### How to re-edit a finished shape
 * `Undo` **until the shape you want to edit disappears**，then `Redo`
 
 #### I would like to use my own color instead of those in the color board
-* Please press the bigger color button
+* Press the bigger color button
 
 #### How to scale the text
-* Please drag the corners of the text box
+* Drag the corners of the text box
 
 #### How to scale the text and also rotate it
  * Hold <kbd>Ctrl</kbd> before you drag the corners of the text box
@@ -66,7 +66,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 
 #### How to paste
 * By hotkey (default <kbd>F3</kbd>)
-* <kbd>Mouse middle-click</kbd> on the tray icon
+* <kbd>Middle click</kbd> on the tray icon
 * Choose `Paste to screen` when you are snipping
 
 #### When can I paste
@@ -97,23 +97,23 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 
 #### Make all images unclickable
 * By hotkey (default <kbd>F4</kbd>)
- * Please notice the change in the tray icon :-)
+ * Notice the change in the tray icon :-)
 
 ### Thumbnail mode
 * <kbd>Double click</kbd> on the image window
 
 #### Hide an image window
-* <kbd>Ctrl</kbd> + <kbd>Left-click</kbd> / <kbd>Esc</kbd>
+* <kbd>Esc</kbd> / <kbd>Ctrl</kbd> + <kbd>Left-click</kbd>
 * The hidden image can be recovered by another pasting, unless the max hidden number is reached
 * The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
 
 ### Hide all image windows
-* By hotkey (default <kbd>Shift + F3</kbd>)
+* By hotkey (default <kbd>Shift F3</kbd>)
 * Press the hotkey again to show all image windows
 * Hiding images in this way is **completely different** from the above Single-Image-Hiding, which means hiding all images will not affect the hidden image counting.
 
 #### Destroy the image
-* <kbd>Shift + Esc</kbd>
+* <kbd>Shift Esc</kbd>
 * Choose `Destroy` in the image window's context menu
 * A destroyed image will not be recovered by another pasting
   * But it still comes out if I paste again!
@@ -124,4 +124,3 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 
 #### Pick and copy the color (in RGB/Hex)
 * Just like when you are snipping，press <kbd>C</kbd> to copy the color value of the pixel
-
