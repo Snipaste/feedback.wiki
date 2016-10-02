@@ -1,3 +1,13 @@
+# v1.8.3
+### Fixed:
+
+* Wrong snip history folder is used (a bug of v1.8.2)
+* Snipaste mistakenly exits due to double click on the tray icon
+
+### Improved:
+
+* The theme color will now be applied to the shadow of active image
+
 # v1.8.2
 ### New:
 
