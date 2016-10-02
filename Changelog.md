@@ -6,7 +6,7 @@
 
 ### Improved:
 
-* The theme color will now be applied to the shadow of active image
+* The theme color will now be applied to the shadow of the active image window
 
 # v1.8.2
 ### New:
