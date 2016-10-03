@@ -1,4 +1,6 @@
-# v1.8.3 (2016.10.02)
+# v1.8.3
+> 2016.10.02
+
 ### Fixed:
 
 * Wrong snip history folder is used (a bug of v1.8.2)
@@ -8,7 +10,9 @@
 
 * The theme color will now be applied to the shadow of the active image window
 
-# v1.8.2 (2016.09.30)
+# v1.8.2
+> 2016.09.30
+
 ### New:
 
 * [[Advanced-Configs]]：General/history_dir 
@@ -23,7 +27,9 @@
 * Remove "Restart" from enhanced tray mene
 * Check and remove unused group folders in the history directory on startup
 
-# v1.8.1 (2016.09.29)
+# v1.8.1
+> 2016.09.29
+
 ### Fixed:
 
 * Some user-modified settings are not correctly applied after restar
@@ -33,7 +39,9 @@
 
 * Show notification if config.ini is not writable
 
-# v1.8 (2016.09.28)
+# v1.8
+> 2016.09.28
+
 ### New:
 
 * Thumbnail mode for the image windows (double click on it)
@@ -53,7 +61,8 @@
 
 * The alpha value is now saved for small colors buttons too
 
-# v1.7.3 (2016.09.19)
+# v1.7.3
+> 2016.09.19
 
 ### Fixed:
 * Taskbar area is not included if the detected window is fullscreen
@@ -67,7 +76,8 @@
 * Ignore transparent window from window detection
 * (XP) Remove window animation for the first snipping after started
 
-# v1.7.2 (2016.09.17)
+# v1.7.2
+> 2016.09.17
 
 ### Fixed:
 * Task bar icon for the snipping windows is noticable
@@ -75,7 +85,8 @@
 * Cursor shape is not updated as it should when snipping
 * Image window attaching is not working (by holding Shift key, then move the image window to align to another window and then release the mouse button)
 
-# v1.7.1 (2016.09.15)
+# v1.7.1
+> 2016.09.15
 
 ### Fixed:
 * Some message boxes are obscured by the option dialog
@@ -84,7 +95,8 @@
 ### Improved:
 * Remove the delay for directly pasting the screenshot to the screen
 
-# v1.7 (2016.09.15)
+# v1.7
+> 2016.09.15
 
 ### Fixed:
 
@@ -137,7 +149,8 @@
 * (Option) Paste: Mnemonics on the context menu
 * (Option) Paste: Flash after switching to another group
 
-# v1.6 (2016.08.10)
+# v1.6
+> 2016.08.10
 
 * Fixed: Incorrect window size detection for Windows standard style windows
 * Fixed: Incorrect image conversion from HTML text with some specified format
@@ -147,7 +160,8 @@
 * New: （Option） Copy the Hex value without '#'
 * New: A hollow arrow style
 
-# v1.5 (2016.08.08)
+# v1.5
+> 2016.08.08
 
 * Fixed: Some gloabl shortcut has no effect, though it is marked as success
     * Except for `PrtScr` and hotkeys occupied by the system or other programs, most shorcuts should be ok now.
@@ -176,7 +190,8 @@
 * New: Greek translation (Thanks to **geogeo.gr**)
 * New: Swedish translation (Thanks to **Åke Engelbrektson**)
 
-# v1.4 (2016.08.01)
+# v1.4
+> 2016.08.01
 
 * New: XP version
 * New: Use `Backspace` to delete the current hotkey
@@ -184,7 +199,8 @@
 * New: (Option) Hide all images if you paste when any image window is flashing
 * Fixed: Negative numbers appear when using `Shift` + `Arrow keys` to shrink the snipping area
 
-# v1.3 (2016.07.29)
+# v1.3
+> 2016.07.29
 
 * Fixed: When in dual-screen (the primary on the right), press `Alt` and the dashed lines are not drawn correctly
 * Fixed: When in dual-screen, the detected area for a fullscreen program outbounds its screen
@@ -192,11 +208,13 @@
 * New: Press `Shift` + `Arrow keys` to shrink the snipping area
 * New: Traditional Chinese translation (Thanks to **zhtw**)
 
-# v1.2 (2016.07.29)
+# v1.2
+> 2016.07.29
 
 * Fixed: Cannot snip in dual-screen (the primary on the right)
 * Fixed: The tray icon tooltip is not updated after the interface language is changed
 
-# v1.0 (2016.07.28)
+# v1.0
+> 2016.07.28
 
 * First release
