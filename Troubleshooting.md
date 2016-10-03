@@ -8,7 +8,7 @@ I have concluded some frequent errors the users may encounter when using Snipast
 ### "Not a valid 32-bit application" when running on Windows XP 32-bit
 * Please [download](https://www.snipaste.com/download.html) the pack for XP
 
-### "Network Error: 99" when checking updates
+### "Network Error: 99" when checking for updates
 * It's usually due to lack of libeay32.dll and ssleay32.dll in the Snipaste directory. Please first download the full pack and unzip it completely. Then you will be able to enjoy the online updater. :)
 
 ### The toolbar for image editing is all white or shows strange characters
