@@ -1,4 +1,4 @@
-# Snipaste Documentation
+# Snipaste Wiki
 
 This is the official documentation for [Snipaste](https://snipaste.com).
 
