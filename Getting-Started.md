@@ -45,7 +45,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * <kbd>Right click</kbd>
 
 #### How to re-edit a finished shape
-* **In edit mode**, press `Undo` **until the shape you want to edit disappears**，then press `Redo`
+* **In edit mode**, press `Undo` **until the shape you want to edit disappears**, then press `Redo`
 * Direct re-edit will be implemented in the future
 
 #### I would like to use my own color instead of those in the color board
@@ -124,4 +124,4 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * Just like when you are snipping, hold <kbd>Alt</kbd> to show the magnifier
 
 #### Pick and copy the color (in RGB/Hex)
-* Just like when you are snipping，press <kbd>C</kbd> to copy the color value of the pixel
+* Just like when you are snipping, press <kbd>C</kbd> to copy the color value of the pixel
