@@ -46,6 +46,6 @@ Steps：
     ; Do not omit sythesized key 'C' (>= v1.8.4)
     ; Some of the dictionary programs sends synthesized Ctrl+C when mouse left button is released. So Snipaste needs to omit the synthesized 'C' to make snipping work properly.
     ; If this function, on the other hand, annoys you (for example, a GoldenDict user), you may set this option to true
-    ; 有效值：true, false
+    ; Valid vaules：true, false
 
 **do_not_omit_synthesized_c=true**
