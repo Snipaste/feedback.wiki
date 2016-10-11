@@ -8,7 +8,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * By hotkey (default <kbd>F1</kbd>)
 * Left click on the tray icon
 
-#### What is a `successful snipping`
+#### What is a _successful snipping_
 * Save to clipboard ( ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / <kbd>Ctrl C</kbd> / double-click on the snipping area)
 * Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl S</kbd>)
 * Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / <kbd>Ctrl W</kbd>)
@@ -21,7 +21,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 
 #### Replay your snipping history
 * Press <kbd>,</kbd> or <kbd>.</kbd> after you start snipping
-* Only `successful snippings` will appear in the snipping history
+* Only _successful snippings_ will appear in the snipping history
 * The max number of history records can be set in the option dialog
 
 #### Move the cursor by 1 pixel
@@ -96,15 +96,22 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * <kbd>Ctrl</kbd> + <kbd>Mouse scroll</kbd>
 * <kbd>Ctrl</kbd> + <kbd>+</kbd> <kbd>-</kbd>
 
-#### Make all images unclickable
+#### Make all images be mouse click-through
 * By hotkey (default <kbd>F4</kbd>)
- * Notice the change in the tray icon :-)
+ * Notice the change in the tray icon ;-)
+
+#### Reset the image to be 100% size and 100% opaque
+* <kbd>Middle click</kbd>
+ * Cumstomizable since v1.8.4
 
 #### Thumbnail mode
-* <kbd>Double click</kbd> on the image window
+* <kbd>Win + Left-click</kbd> on the image window
+ * Cumstomizable since v1.8.4
 
 #### Hide an image window
-* <kbd>Esc</kbd> / <kbd>Ctrl</kbd> + <kbd>Left-click</kbd>
+* <kbd>Esc</kbd>
+* <kbd>Double click</kbd>
+ * Cumstomizable since v1.8.4
 * The hidden image can be recovered by another pasting, unless the max hidden number is reached
 * The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
 
