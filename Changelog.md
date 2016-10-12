@@ -244,4 +244,4 @@
 # v1.0
 > 2016.07.28
 
-* First release
+* First public release
