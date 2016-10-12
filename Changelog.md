@@ -188,7 +188,7 @@
 
 ### Improved:
 
-* Some of the icons have been updated (Thanks to **shejimiao**）
+* Some of the icons have been updated (Thanks to **shejimiao**)
 
 ### New:
 
