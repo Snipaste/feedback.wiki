@@ -179,67 +179,93 @@
 # v1.6
 > 2016.08.10
 
-* Fixed: Incorrect window size detection for Windows standard style windows
-* Fixed: Incorrect image conversion from HTML text with some specified format
-* Fixed: Incorrect color button size for a 150% DPI screen
-* Fixed: Obvious lagging for the magnifier on the image window
-* Improved: Some of the icons have been updated (Thanks to **shejimiao**）
-* New: （Option） Copy the Hex value without '#'
-* New: A hollow arrow style
+### Fixed:
+
+* Incorrect window size detection for Windows standard style windows
+* Incorrect image conversion from HTML text with some specified format
+* Incorrect color button size for a 150% DPI screen
+* Obvious lagging for the magnifier on the image window
+
+### Improved:
+
+* Some of the icons have been updated (Thanks to **shejimiao**）
+
+### New:
+
+* (Option) Copy the Hex value without '#'
+* A hollow arrow style
 
 # v1.5
 > 2016.08.08
 
-* Fixed: Some gloabl shortcut has no effect, though it is marked as success
+### Fixed:
+
+* Some gloabl shortcut has no effect, though it is marked as success
     * Except for `PrtScr` and hotkeys occupied by the system or other programs, most shorcuts should be ok now.
-* Fixed: The default global hotkeys may still be possessed after the user changes the keys
-* Fixed: When in dual-screen (the primary on the right), the eraser/mosaic/blur effects are not painted correctly
-* Fixed: Snipaste may crash when detecting UI elements
-* Fixed: The color dialogs are not translated
-* Fixed: Press `Alt` and move the cursor acroos several image windows, some magnifiers do not hide themselves correctly
-* Fixed: The option "Use snipping position" does not affect the `"Paste to screen" button` (or `Ctrl`+`W`)* Improved: When the color value is copied from an image window, flash the magnifier to indicate the copy is done
-* Improved: The option “Ignore `Win` when snipping” will only affect the single press of `Win`. Combined keys with `Win` (e.g. `Win`+`Space`) will not be affected
-* Improved: You can now choose different image formats from the save file dialog
-* Improved: Add a border (of your theme color) for the hotkey editor
-* Improved: Add an obvious hint of how to delete the current hotkey
-* Improved: Change the default global hotkeys (e.g. 'Paste' is now `F3` instead of `F2`)
+* The default global hotkeys may still be possessed after the user changes the keys
+* When in dual-screen (the primary on the right), the eraser/mosaic/blur effects are not painted correctly
+* Snipaste may crash when detecting UI elements
+* The color dialogs are not translated
+* Press `Alt` and move the cursor acroos several image windows, some magnifiers do not hide themselves correctly
+* The option "Use snipping position" does not affect the `"Paste to screen" button` (or `Ctrl`+`W`)* Improved: When the color value is copied from an image window, flash the magnifier to indicate the copy is done
+
+### Improved:
+
+* The option “Ignore `Win` when snipping” will only affect the single press of `Win`. Combined keys with `Win` (e.g. `Win`+`Space`) will not be affected
+* You can now choose different image formats from the save file dialog
+* Add a border (of your theme color) for the hotkey editor
+* Add an obvious hint of how to delete the current hotkey
+* Change the default global hotkeys (e.g. 'Paste' is now `F3` instead of `F2`)
     * It will only affect new users. Existing users will not lose your own settings.
-* Improved: User arrow keys (instead of `WASD`) to move the image window, in order to be consistent with the behavior of snipping area control
-* Improved: Use the same color board as mspaint's
-* New: Quick save folders for snipping and pasting (Press `Ctrl`+`Shift`+`S`, or `Shift`+`"Save" button`)* New: When detecting the UI elements in snipping, press `Space` to use the current area
-* New: Cross lines at the cursor position (nedd to press `Alt`)
-* New: Press `Ctrl`+`A` when snipping, the snipping area will be set to fullscreen
-* New: "Internal hotkeys" window (under "Hotkeys" tab in the option dialog)
-* New: Send the screenshot/image to the printer (no buttons, only via `Ctrl`+`P`)
-* New: (Option) Show usage tips on the magnifier (enbaled by default)
-* New: (Option) Use Hex value for color picker
-* New: German translation (Thanks to **Samuel Marcius**)
-* New: Greek translation (Thanks to **geogeo.gr**)
-* New: Swedish translation (Thanks to **Åke Engelbrektson**)
+* User arrow keys (instead of `WASD`) to move the image window, in order to be consistent with the behavior of snipping area control
+* Use the same color board as mspaint's
+
+### New:
+
+* Quick save folders for snipping and pasting (Press `Ctrl`+`Shift`+`S`, or `Shift`+`"Save" button`)* New: When detecting the UI elements in snipping, press `Space` to use the current area
+* Cross lines at the cursor position (nedd to press `Alt`)
+* Press `Ctrl`+`A` when snipping, the snipping area will be set to fullscreen
+* "Internal hotkeys" window (under "Hotkeys" tab in the option dialog)
+* Send the screenshot/image to the printer (no buttons, only via `Ctrl`+`P`)
+* (Option) Show usage tips on the magnifier (enbaled by default)
+* (Option) Use Hex value for color picker
+* German translation (Thanks to **Samuel Marcius**)
+* Greek translation (Thanks to **geogeo.gr**)
+* Swedish translation (Thanks to **Åke Engelbrektson**)
 
 # v1.4
 > 2016.08.01
 
-* New: XP version
-* New: Use `Backspace` to delete the current hotkey
-* New: Use `Esc` to hide the image window, and `Shift` + `Esc` to destroy it
-* New: (Option) Hide all images if you paste when any image window is flashing
-* Fixed: Negative numbers appear when using `Shift` + `Arrow keys` to shrink the snipping area
+### New:
+
+* XP version
+* Use `Backspace` to delete the current hotkey
+* Use `Esc` to hide the image window, and `Shift` + `Esc` to destroy it
+* (Option) Hide all images if you paste when any image window is flashing
+
+### Fixed:
+* Negative numbers appear when using `Shift` + `Arrow keys` to shrink the snipping area
 
 # v1.3
 > 2016.07.29
 
-* Fixed: When in dual-screen (the primary on the right), press `Alt` and the dashed lines are not drawn correctly
-* Fixed: When in dual-screen, the detected area for a fullscreen program outbounds its screen
-* Fixed: Press `Alt` and double-click the image window, the window is hidden but the magnifier is still visible
-* New: Press `Shift` + `Arrow keys` to shrink the snipping area
-* New: Traditional Chinese translation (Thanks to **zhtw**)
+### Fixed:
+
+* When in dual-screen (the primary on the right), press `Alt` and the dashed lines are not drawn correctly
+* When in dual-screen, the detected area for a fullscreen program outbounds its screen
+* Press `Alt` and double-click the image window, the window is hidden but the magnifier is still visible
+
+### New:
+
+* Press `Shift` + `Arrow keys` to shrink the snipping area
+* Traditional Chinese translation (Thanks to **zhtw**)
 
 # v1.2
 > 2016.07.29
 
-* Fixed: Cannot snip in dual-screen (the primary on the right)
-* Fixed: The tray icon tooltip is not updated after the interface language is changed
+### Fixed:
+* Cannot snip in dual-screen (the primary on the right)
+* The tray icon tooltip is not updated after the interface language is changed
 
 # v1.0
 > 2016.07.28
