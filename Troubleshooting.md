@@ -31,6 +31,19 @@ I have concluded some frequent errors the users may encounter when using Snipast
 * Combined keys with <kbd>Win</kbd> are occupied by the system
 * Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
 
+### Sometimes the global hotkeys have no response
+* If Snipaste is not run as admin, while the current active window is run as admin, the hotkeys will be ineffective
+* Solutions
+  * Click on the taskbar or any other non-admin window BEFORE you press the hotkey
+  * Or, run Snipaste as admin too
+
+### "Run on system startup" fails
+* Have you checked "Run this program as an administrator" in the Properties Dialog of Snipaste.exe?
+  * IF UAC is enabled, such programs will not be able to run on system startup by the shortcuts in the startup directory
+  * Solutions
+    * Uncheck "Run this program as an administrator"
+    * Or, use Task Scheduler to make Snipaste start on boot
+
 ### UI elements in the Chrome browser cannot be automatically detected when snipping
 * Please enable the `Global accessibility mode` in [chrome://accessibility/](chrome://accessibility/)
   * You need to enable this flag every time you launch Chrome
