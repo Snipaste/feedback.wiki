@@ -1,3 +1,29 @@
+# v1.8.4
+> 2016.10.12
+
+### New:
+
+* (Option) Customize the mouse operation for image windows
+ * Note: 'Close image' has been reset to 'Double click' and 'Toggle thumbnail mode' is now 'Win + Left click'
+ * Change them yourself if you don't like the defaults
+* (Option) Customize the output image quality
+* The Internal Hotkeys Dialog is updated and added with a 'Copy' button
+* Press Ctrl+Shift+P on an image window to open the Preferences Dialog
+* [[Advanced configs]]: General/high_process_priority
+* [[Advanced configs]]: snip/do_not_omit_synthesized_c
+
+### Fixed:
+
+* Crash when switching image groups in a row
+* The thumbnail images cannot flash their borders
+* When the default opacity for image windows is less than 100, image duplication check does not work properly
+
+### Improved:
+
+* No more omit all synthesized keys when snipping (so that synthesized keys by ahk etc. still work)
+* Even when "Auto detect UI elements" is not checked, you can press 'Tab' to start element detection
+* Images with small width/height can be easily moved now
+
 # v1.8.3
 > 2016.10.02
 
