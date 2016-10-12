@@ -38,6 +38,7 @@ Steps：
 
     ; Run with high process priority (>= v1.8.4)
     ; Valid values：true, false
+    ; Windows ONLY
 
 **high_process_priority=true**
 
