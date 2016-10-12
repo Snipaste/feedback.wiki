@@ -11,6 +11,7 @@
 * Press Ctrl+Shift+P on an image window to open the Preferences Dialog
 * [[Advanced configs]]: General/high_process_priority
 * [[Advanced configs]]: snip/do_not_omit_synthesized_c
+* Japanese translation (Thanks to **鳳凰院カミ**)
 
 ### Fixed:
 
