@@ -24,8 +24,9 @@ I have concluded some frequent errors the users may encounter when using Snipast
   * If the problem still exists, running Snipaste as an Admin should do the trick.
    * However, Snipaste will fail to start on system boot if you make it run as Admin while UAC is enabled and. You will need other methods to make it start on boot (like Task Scheduler).
 
-### Cannot set the hotkey for snipping to <kbd>PrintScreen</kbd>
+### ~~Cannot set the hotkey for snipping to <kbd>PrintScreen</kbd>~~
 * For the moment Snipaste does not support to capture <kbd>PrintScreen</kbd>. If you insist to use that key, please use third programs like [AutoHotkey](https://autohotkey.com/) to assist.
+* Supported since v1.8.5
 
 ### Cannot set the hotkey to some combined keys (e.g. keys with <kbd>Win</kbd>)
 * Combined keys with <kbd>Win</kbd> are occupied by the system
