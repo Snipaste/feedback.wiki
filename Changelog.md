@@ -1,3 +1,14 @@
+# v1.8.5
+> 2016.10.13
+
+### New:
+
+* Support global hotkeys containing "PrtSc"
+
+### Improved:
+
+* Change the name of "Meta" key to "Win"
+
 # v1.8.4
 > 2016.10.12
 
