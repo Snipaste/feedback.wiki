@@ -24,6 +24,10 @@ If you are eager to try out Snipaste or have no time to go through the documents
 * English: [[Troubleshooting]]
 * 简体中文：[[故障排除]]
 
+## What's New
+* English: [[Changelog]]
+* 简体中文：[[更新日志]]
+
 ## Feedback
 If you find a bug or have a feature request, please sumbimt an [issue](https://github.com/liulex/Snipaste-Feedback/issues).
 
