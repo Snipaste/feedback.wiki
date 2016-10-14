@@ -103,16 +103,16 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 
 #### Reset the image to be 100% size and 100% opaque
 * <kbd>Middle click</kbd>
- * Cumstomizable since v1.8.4
+ * Customizable since v1.8.4
 
 #### Thumbnail mode
 * <kbd>Win + Left-click</kbd> on the image window
- * Cumstomizable since v1.8.4
+ * Customizable since v1.8.4
 
 #### Hide an image window
 * <kbd>Esc</kbd>
 * <kbd>Double click</kbd>
- * Cumstomizable since v1.8.4
+ * Customizable since v1.8.4
 * The hidden image can be recovered by another pasting, unless the max hidden number is reached
 * The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
 
