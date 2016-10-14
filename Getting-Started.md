@@ -116,7 +116,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * The hidden image can be recovered by another pasting, unless the max hidden number is reached
 * The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
 
-### Hide all image windows
+#### Hide all image windows
 * By hotkey (default <kbd>Shift F3</kbd>)
 * Press the hotkey again to show all image windows
 * Hiding images in this way is **completely different** from the above Single-Image-Hiding, which means hiding all images will not affect the hidden image counting.
