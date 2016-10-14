@@ -45,7 +45,8 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * <kbd>Right click</kbd>
 
 #### How to re-edit a finished shape
-* **In edit mode**, press `Undo` **until the shape you want to edit disappears**, then press `Redo`
+* ~~In edit mode,~~ press `Undo` **until the shape you want to edit disappears**, then press `Redo`
+  * No need to be in edit mode since v1.8.5
 * Direct re-edit will be implemented in the future
 
 #### I would like to use my own color instead of those in the color board
