@@ -19,7 +19,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * Click the `X` button at any moment
 * Right click when you are not editing, now you can re-edit the snipping area. Right click again to quit snipping without saving
 * Any window of other programs is activated at any moment
-  * This behavior can be disbaled in the Preferences Dialog
+  * This behavior can be disabled in the Preferences Dialog
 
 #### Replay your snipping history
 * Press <kbd>,</kbd> or <kbd>.</kbd> after you start snipping
