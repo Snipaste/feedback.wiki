@@ -1,3 +1,15 @@
+# v1.8.6
+> 2016.10.15
+
+### New:
+
+* (Option) Play a sound effect after snipping
+* When editing, press Alt+C to pick the screen color into the painting pen
+
+### Improved:
+
+* Auto switch to the corrseponding edit mode after "Redo", to make it easier for re-edit
+
 # v1.8.5
 > 2016.10.13
 
