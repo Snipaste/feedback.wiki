@@ -9,6 +9,7 @@
 ### Improved:
 
 * Auto switch to the corrseponding edit mode after "Redo", to make it easier for re-edit
+* Support relative path for Quick Save directory
 
 # v1.8.5
 > 2016.10.13
