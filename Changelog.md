@@ -1,7 +1,7 @@
 # v1.8.7
 > 2016.10.15
 
-### Fixed
+### Fixed:
 
 * Fail to play the sound effect
 
