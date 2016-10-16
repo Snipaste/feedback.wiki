@@ -165,6 +165,25 @@
 # v1.7
 > 2016.09.15
 
+### New:
+
+* Auto updater
+* Press `Tab` to toggle between picking a window/ picking an UI element when snipping
+* Press `3` `4` to flip the image on an image window
+* (Option) General: Enhanced tray menu
+* (Option) Snip: Capture the cursor (You can also press ` to toggle when you are snipping)
+* (Option) Snip: Pin to screen by clicking the mid-button [#63](https://github.com/liulex/Snipaste-Feedback/issues/63)
+* (Option) Snip & Paste: Copy as Windows Bitmap [#20](https://github.com/liulex/Snipaste-Feedback/issues/20)
+  * If you cannot paste the image into some apps (like Skype and UWP Wechat), check it. But in the meantime the alpha channel is lost
+* (Option) Snip: Border width
+* (Option) Snip: Show mask in the magnifier
+* (Option) Snip: Show border in the magnifier
+* (Option) Snip: Auto show cross lines
+* (Option) Snip: Quit snipping if any other window is activated
+* (Option) Paste: Default opacity [#96](https://github.com/liulex/Snipaste-Feedback/issues/96)
+* (Option) Paste: Mnemonics on the context menu
+* (Option) Paste: Flash after switching to another group
+
 ### Fixed:
 
 * The conflict with some translation programs (Tested on Bing Dictionary, Youdao Dictionary and QTranslate) [#64](https://github.com/liulex/Snipaste-Feedback/issues/64)
@@ -197,27 +216,13 @@
 * When you text box is empty, double click on it will also trigger a screenshot
 * The magnifier will auto adjust its size according to the screen DPI
 
-### New:
-
-* Auto updater
-* Press `Tab` to toggle between picking a window/ picking an UI element when snipping
-* Press `3` `4` to flip the image on an image window
-* (Option) General: Enhanced tray menu
-* (Option) Snip: Capture the cursor (You can also press ` to toggle when you are snipping)
-* (Option) Snip: Pin to screen by clicking the mid-button [#63](https://github.com/liulex/Snipaste-Feedback/issues/63)
-* (Option) Snip & Paste: Copy as Windows Bitmap [#20](https://github.com/liulex/Snipaste-Feedback/issues/20)
-  * If you cannot paste the image into some apps (like Skype and UWP Wechat), check it. But in the meantime the alpha channel is lost
-* (Option) Snip: Border width
-* (Option) Snip: Show mask in the magnifier
-* (Option) Snip: Show border in the magnifier
-* (Option) Snip: Auto show cross lines
-* (Option) Snip: Quit snipping if any other window is activated
-* (Option) Paste: Default opacity [#96](https://github.com/liulex/Snipaste-Feedback/issues/96)
-* (Option) Paste: Mnemonics on the context menu
-* (Option) Paste: Flash after switching to another group
-
 # v1.6
 > 2016.08.10
+
+### New:
+
+* (Option) Copy the Hex value without '#'
+* A hollow arrow style
 
 ### Fixed:
 
@@ -230,13 +235,21 @@
 
 * Some of the icons have been updated (Thanks to **shejimiao**)
 
-### New:
-
-* (Option) Copy the Hex value without '#'
-* A hollow arrow style
-
 # v1.5
 > 2016.08.08
+
+### New:
+
+* Quick save folders for snipping and pasting (Press `Ctrl`+`Shift`+`S`, or `Shift`+`"Save" button`)* New: When detecting the UI elements in snipping, press `Space` to use the current area
+* Cross lines at the cursor position (nedd to press `Alt`)
+* Press `Ctrl`+`A` when snipping, the snipping area will be set to fullscreen
+* "Internal hotkeys" window (under "Hotkeys" tab in the option dialog)
+* Send the screenshot/image to the printer (no buttons, only via `Ctrl`+`P`)
+* (Option) Show usage tips on the magnifier (enbaled by default)
+* (Option) Use Hex value for color picker
+* German translation (Thanks to **Samuel Marcius**)
+* Greek translation (Thanks to **geogeo.gr**)
+* Swedish translation (Thanks to **Åke Engelbrektson**)
 
 ### Fixed:
 
@@ -260,19 +273,6 @@
 * User arrow keys (instead of `WASD`) to move the image window, in order to be consistent with the behavior of snipping area control
 * Use the same color board as mspaint's
 
-### New:
-
-* Quick save folders for snipping and pasting (Press `Ctrl`+`Shift`+`S`, or `Shift`+`"Save" button`)* New: When detecting the UI elements in snipping, press `Space` to use the current area
-* Cross lines at the cursor position (nedd to press `Alt`)
-* Press `Ctrl`+`A` when snipping, the snipping area will be set to fullscreen
-* "Internal hotkeys" window (under "Hotkeys" tab in the option dialog)
-* Send the screenshot/image to the printer (no buttons, only via `Ctrl`+`P`)
-* (Option) Show usage tips on the magnifier (enbaled by default)
-* (Option) Use Hex value for color picker
-* German translation (Thanks to **Samuel Marcius**)
-* Greek translation (Thanks to **geogeo.gr**)
-* Swedish translation (Thanks to **Åke Engelbrektson**)
-
 # v1.4
 > 2016.08.01
 
@@ -289,16 +289,16 @@
 # v1.3
 > 2016.07.29
 
+### New:
+
+* Press `Shift` + `Arrow keys` to shrink the snipping area
+* Traditional Chinese translation (Thanks to **zhtw**)
+
 ### Fixed:
 
 * When in dual-screen (the primary on the right), press `Alt` and the dashed lines are not drawn correctly
 * When in dual-screen, the detected area for a fullscreen program outbounds its screen
 * Press `Alt` and double-click the image window, the window is hidden but the magnifier is still visible
-
-### New:
-
-* Press `Shift` + `Arrow keys` to shrink the snipping area
-* Traditional Chinese translation (Thanks to **zhtw**)
 
 # v1.2
 > 2016.07.29
