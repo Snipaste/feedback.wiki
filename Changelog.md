@@ -1,3 +1,12 @@
+# v1.8.8
+> 2016.10.16
+
+### Fixed:
+
+* Incorrect processing for Quick Save path (the upper directory was used instead, affecting 1.8.6 and 1.8.7)
+* The previous arrow/text scaling is not restored after Snipaste is restarted
+* When the magnifier shows up, the first frame shows the old content
+
 # v1.8.7
 > 2016.10.15
 
