@@ -15,7 +15,7 @@
 * Another bug that causes application crash when switching image groups in a row
 * In the Preferences Dialog, the text-to-image preview is not updated when the related settings are changed
 * Possible incorrect color is applied after a "redo"
-* Sevral logic errors
+* Several logic errors
 
 ### Improved:
 
