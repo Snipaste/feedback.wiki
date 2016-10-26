@@ -6,7 +6,7 @@
 * Allow to customize the pattern of image file names [#98](https://github.com/liulex/Snipaste-Feedback/issues/98)
 * Delayed snip [#181](https://github.com/liulex/Snipaste-Feedback/issues/181)
 * When the magnifier is visible, press <kbd>Shift</kbd> to toggle the color formats [#187](https://github.com/liulex/Snipaste-Feedback/issues/187)
-* When dragging to resize the snipping area, hold Space to move the area [#192](https://github.com/liulex/Snipaste-Feedback/issues/192)
+* When dragging to resize the snipping area, hold <kbd>Space</kbd> to move the area [#192](https://github.com/liulex/Snipaste-Feedback/issues/192)
 * Brazilian Portuguese translation（thanks to **Igor Rückert**）
 * Polish translation（thanks to **Wirus deleted my username**）
 
