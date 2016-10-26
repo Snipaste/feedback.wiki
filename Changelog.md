@@ -1,3 +1,31 @@
+# v1.9.0
+> 2016.10.26
+
+### New:
+
+* Allow to customize the pattern of image file names [#98](https://github.com/liulex/Snipaste-Feedback/issues/98)
+* Delayed snip [#181](https://github.com/liulex/Snipaste-Feedback/issues/181)
+* When the magnifier is visible, press <kbd>Shift</kbd> to toggle the color formats [#187](https://github.com/liulex/Snipaste-Feedback/issues/187)
+* When dragging to resize the snipping area, hold Space to move the area [#192](https://github.com/liulex/Snipaste-Feedback/issues/192)
+* Brazilian Portuguese translation（thanks to **Igor Rückert**）
+* Polish translation（thanks to **Wirus deleted my username**）
+
+### Fixed:
+
+* Another bug that causes application crash when switching image groups in a row
+* In the Preferences Dialog, the text-to-image preview is not updated when the related settings are changed
+* Possible incorrect color is applied after a "redo"
+* Sevral logic errors
+
+### Improved:
+
+* Guarantee the atomicity of history record files (even for application crash or pow failure)
+* Greatly improved efficiency when switching image groups in a row
+* Disable <kbd>Shift + Left button</kbd> for customizable image operations (due to conflict with image window attaching)
+* Show file path in the balloon when image is saved via Quick Save
+* Remember the position and current tab for Preferences Dialog
+* Show animation when the size of Preferences Dialog is changed
+
 # v1.8.8
 > 2016.10.16
 
