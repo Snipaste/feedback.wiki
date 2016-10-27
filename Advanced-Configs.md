@@ -29,9 +29,6 @@ Steps：
 **history_dir=c:/abc**
 
     ; Hide the tray icon (since 1.8)
-    ; Note that if set to true, you will not be able to safely quit Snipaste manually
-    ; If you exit Snipaste with Process Manager, it could damage the history files, which means you would not be able to restore your previous image windows
-    ; Therefore, I suggest you not to add this line
     ; Valid vaules: true, false
 
 **hide_tray_icon=true**
