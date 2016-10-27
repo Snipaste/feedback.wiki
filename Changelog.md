@@ -1,5 +1,16 @@
+# v1.9.1
+> 2016.10.27
+
+### Fixed:
+
+* User configs of 'Image Operations' are lost after upgrade
+
+### Improved:
+
+* Apply the file name pattern to the file save dialog (except for the suffix, which will be the same as your last saved image)
+
 # v1.9.0
-> 2016.10.26
+> 2016.10.27
 
 ### New:
 
