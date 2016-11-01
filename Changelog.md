@@ -1,3 +1,17 @@
+# v1.9.2
+> 2016.10.31
+
+### Fixed:
+
+* After transferring an image to another group, the images in that group are lost (a bug of v1.9.0 and v1.9.1)
+* After transferring an image to another group created by an much earlier version of Snipaste, the application crashes
+  * **After this update, please switch into each image group to ensure history records are upgraded**
+* Possible incorrect image counts after an image is transferred
+
+### Improved:
+
+* Make the newly transferred image on top of other images
+
 # v1.9.1
 > 2016.10.27
 
