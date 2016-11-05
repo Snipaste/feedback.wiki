@@ -9,10 +9,10 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * Left click on the tray icon
 
 #### What is a _successful snipping_
-* Save to clipboard ( ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / <kbd>Ctrl C</kbd> / <kbd>Enter</kbd> / <kbd>Double click</kbd> on the snipping area)
-* Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl S</kbd>)
-* Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / <kbd>Ctrl W</kbd>)
-* Quick save (<kbd>Shift</kbd> + ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl Shift S</kbd>)
+* Save to clipboard ( ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / <kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>Enter</kbd> / <kbd>Double click</kbd> on the snipping area)
+* Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl</kbd> + <kbd>S</kbd>)
+* Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / <kbd>Ctrl</kbd> + <kbd>W</kbd>)
+* Quick save (<kbd>Shift</kbd> + ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>)
 
 #### When will the snipping abort
 * Press <kbd>Esc</kbd> at any moment
@@ -40,15 +40,14 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * If it is not visible when you need it, hold <kbd> Alt</kbd> 
 
 #### Pick and copy the color (in RGB/Hex)
-* Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd>  to paste it as a color card, or press <kbd>Ctrl V</kbd> to paste it into other programs
+* Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd>  to paste it as a color card, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste it into other programs
 
 ## Image Edit
 #### How to finish editing the current shape manually
 * <kbd>Right click</kbd>
 
 #### How to re-edit a finished shape
-* ~~In edit mode,~~ press `Undo` **until the shape you want to edit disappears**, then press `Redo`
-  * No need to be in edit mode since v1.8.6
+* Press `Undo` **until the shape you want to edit disappears**, then press `Redo`
 * Direct re-edit will be implemented in the future
 
 #### I would like to use my own color instead of those in the color board
@@ -108,7 +107,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
  * Customizable since v1.8.4
 
 #### Thumbnail mode
-* <kbd>Win + Left-click</kbd> on the image window
+* <kbd>Win</kbd> + <kbd>Left click</kbd> on the image window
  * Customizable since v1.8.4
 
 #### Hide an image window
@@ -119,12 +118,12 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
 
 #### Hide all image windows
-* By hotkey (default <kbd>Shift F3</kbd>)
+* By hotkey (default <kbd>Shift</kbd> + <kbd>F3</kbd>)
 * Press the hotkey again to show all image windows
 * Hiding images in this way is **completely different** from the above Single-Image-Hiding, which means hiding all images will not affect the hidden image counting.
 
 #### Destroy the image
-* <kbd>Shift Esc</kbd>
+* <kbd>Shift</kbd> + <kbd>Esc</kbd>
 * Choose `Destroy` in the image window's context menu
 * A destroyed image will not be recovered by another pasting
   * But it still comes out if I paste again!
