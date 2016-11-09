@@ -8,13 +8,13 @@
 * English: [[Advanced Operations]]
 * 简体中文：[[进阶操作]]
 
-**Advanced Configs**
-* English: [[Advanced Configs]]
-* 简体中文：[[高级设置]]
-
 **Command Line Options**
 * English: [[Command Line Options]]
 * 简体中文：[[命令行选项]]
+
+**Advanced Configs**
+* English: [[Advanced Configs]]
+* 简体中文：[[高级设置]]
 
 **Troubleshooting**
 * English: [[Troubleshooting]]
