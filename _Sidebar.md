@@ -12,9 +12,10 @@
 * English: [[Advanced Configs]]
 * 简体中文：[[高级设置]]
 
-**Advanced Configs**
-* English: [[Advanced Configs]]
-* 简体中文：[[高级设置]]
+**Command Line Options**
+* English: [[Command Line Options]]
+* 简体中文：[[命令行选项]]
+
 **Troubleshooting**
 * English: [[Troubleshooting]]
 * 简体中文：[[故障排除]]
