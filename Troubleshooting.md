@@ -4,7 +4,7 @@ I have concluded some frequent errors the users may encounter when using Snipast
 
 ### "The program can't start because **api-ms-win-crt-runtime-l1-1-0.dll** is missing"
 * Please install the correct version (32-bit/64-bit) of [Visual C++ Redistributable for VS 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
-* If for some reason you cannot successfully install VC2015, you can also download this zip file ([32-bit](https://dl.snipaste.com/vc2015-dll-x86) | [64-bit](https://dl.snipaste.com/vc2015-dll-x64)). Unzip it and put all the dll files into the Snipaste directory
+* If for some reason you are unable to install VC2015, you can also download this zip file ([32-bit](https://dl.snipaste.com/vc2015-dll-x86) | [64-bit](https://dl.snipaste.com/vc2015-dll-x64)). Unzip it and put all the dll files into the Snipaste directory
 
 ### "Not a valid 32-bit application" when running on Windows XP 32-bit
 * Please [download](https://www.snipaste.com/download.html) the pack for XP
