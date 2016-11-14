@@ -2,7 +2,7 @@ Command line options is supported since v1.10.0, which can be used to call some 
 
 Since 'Paste' is Snipaste's major feature, currently all options require a Snipaste instance running in background.
 
-In other words, if Snipaste is not running in the background, all the command line options will be ignored. After Snipaste is started, use the command line options to start Snipaste again, then the corresponding functions will be executed.
+In other words, if Snipaste is not running in the background, all the command line options will be ignored. After Snipaste is started, start another Snipaste instance (which will exit right away) with the command line options, then the corresponding functions will be executed.
 
 > For example：
 
