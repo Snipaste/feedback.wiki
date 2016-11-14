@@ -1,4 +1,4 @@
-Command line options is supported since v1.10.0, which can be use to call some of the functions of Snipaste.
+Command line options is supported since v1.10.0, which can be used to call some of the functions of Snipaste.
 
 Since 'Paste' is Snipaste's major feature, currently all options require a Snipaste instance running in background.
 
