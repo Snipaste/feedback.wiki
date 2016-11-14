@@ -12,10 +12,10 @@ I have concluded some frequent errors the users may encounter when using Snipast
 ### "Network Error: 99" when checking for updates
 * It's usually due to lack of libeay32.dll and ssleay32.dll in the Snipaste directory. Please first download the full pack and unzip it completely. Then you will be able to enjoy the online updater. :)
 
-### The toolbar for image editing is all white or shows strange characters
+### ~~The toolbar for image editing is all white or shows strange characters~~
 * Please turn on the system's firewall
-* Snipaste uses a ttf font to store the icons. If the system's firewall is turned off, the os does not allow any ttf fonts to be opened, which makes the icons on the toolbar cannot be loaded. Note that **Snipaste does not install any font into your system**. It just needs to open its internal ttf font. As to why ttf fonts are related to the system's firewall, well, I don't know either...
-* This problem will be fixed in the future
+  * ~~Snipaste uses a ttf font to store the icons.~~ If the system's firewall is turned off, the os does not allow any ttf fonts to be opened, which makes the icons on the toolbar cannot be loaded. Note that **Snipaste does not install any font into your system**. It just needs to open its internal ttf font. As to why ttf fonts are related to the system's firewall, well, I don't know either...
+* Fixed in v1.10.0
 
 ### After restarting Snipaste, the settings return to the defaults
 * Reason: Snipaste cannont write into config.ini under the same folder as Snipaste.exe
