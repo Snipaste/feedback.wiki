@@ -28,8 +28,8 @@ I have concluded some frequent errors the users may encounter when using Snipast
 * For the moment Snipaste does not support to capture <kbd>PrintScreen</kbd>. If you insist to use that key, please use third programs like [AutoHotkey](https://autohotkey.com/) to assist.
 * Supported since v1.8.5
 
-### Cannot set the hotkey to some combined keys (e.g. keys with <kbd>Win</kbd>)
-* Combined keys with <kbd>Win</kbd> are occupied by the system.
+### Cannot set the hotkey to some key combinations (e.g. keys with <kbd>Win</kbd>)
+* Some of the key combinations with <kbd>Win</kbd> are occupied by the system.
 * Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
 
 ### Sometimes the global hotkeys have no response
