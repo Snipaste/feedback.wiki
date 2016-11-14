@@ -1,14 +1,12 @@
-Command line options is supported since v1.10.0. You can use them to call some of the functions of Snipaste.
+Command line options is supported since v1.10.0, which can be use to call some of the functions of Snipaste.
 
 Since 'Paste' is Snipaste's major feature, currently all options require a Snipaste instance running in background.
 
-In other words, if Snipaste is not running in the background, all the command line options will be ignored.
+In other words, if Snipaste is not running in the background, all the command line options will be ignored. After Snipaste is started, use the command line options to start Snipaste again, then the corresponding functions will be executed.
 
-After Snipaste is started, use the command line options to start Snipaste again, then the corresponding functions will be executed.
+> For example：
 
-For example：
-
-Set the target of a shortcut (.lnk) to `/path/to/your/Snipaste.exe --snip-full`, or just run the command from another program, Snipaste will enter fullscreen capture mode.
+> Set the target of a shortcut (.lnk) to `/path/to/your/Snipaste.exe --snip-full`, or just run the command from another program, Snipaste will enter fullscreen capture mode.
 
 # Snip Options
 
