@@ -52,7 +52,7 @@ I have concluded some frequent errors the users may encounter when using Snipast
   * If you wish to enable `Global accessibility mode` automatically, you can launch Chrome with the `--force-renderer-accessibility` flag
 * Firefox and IE naturally support this feature and need no further settings
 
-### Code is syntax highlighted in the code editor, but after copied and pasted by Snipaste, the code in the image window is not syntax highlighted
+### The code has syntax highlight in the code editor, but after pasted by Snipaste, the syntax highlight is lost in the image window
 * It is because the code you copied is pure text and not in HTML format
 * If you want the text be syntax highlighted, please use code editors that support HTML copy
- * I would recommend using Visual Studio. With "Productivity Power Tools" extension installed and the extension's "HTML Copy" feature enabled, the pasted image will be rendered the same as the editor.
+ * I personally recommend using Visual Studio. With "Productivity Power Tools" extension installed and the extension's "HTML Copy" feature enabled, the pasted image shall be rendered the same as the editor
