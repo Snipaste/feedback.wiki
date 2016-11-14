@@ -17,7 +17,7 @@ I have concluded some frequent errors the users may encounter when using Snipast
   * ~~Snipaste uses a ttf font to store the icons.~~ If the system's firewall is turned off, the os does not allow any ttf fonts to be opened, which makes the icons on the toolbar cannot be loaded. Note that **Snipaste does not install any font into your system**. It just needs to open its internal ttf font. As to why ttf fonts are related to the system's firewall, well, I don't know either...
 * Fixed in v1.10.0
 
-### After restarting Snipaste, the settings return to the defaults
+### After restarting Snipaste, the settings are automatically reset to the defaults
 * Reason: Snipaste cannont write into config.ini under the same folder as Snipaste.exe
 * The solution is thus straghtforward: make config.ini writable.
   * Do not put Snipaste into the C:\Program Files\ or C:\Program Files(x86\. Files in such directories need admin privilege for write permission.
