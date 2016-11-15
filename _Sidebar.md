@@ -5,8 +5,8 @@
 * 简体中文：[[基础操作]]
 
 **Advanced Guide**
-* English: [[Advanced Operations]]
-* 简体中文：[[进阶操作]]
+* English: [[Advanced Tips]]
+* 简体中文：[[高级技巧]]
 
 **Command Line Options**
 * English: [[Command Line Options]]
