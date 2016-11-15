@@ -4,9 +4,14 @@ Since 'Paste' is Snipaste's major feature, currently all options require a Snipa
 
 In other words, if Snipaste is not running in the background, all the command line options will be ignored. After Snipaste is started, start another Snipaste instance (which will exit right away) with the command line options, then the corresponding functions will be executed.
 
+# Usage
+    snipaste.exe [OPTION]
+
 > For example：
 
 > Set the target of a shortcut (.lnk) to `/path/to/your/Snipaste.exe --snip-full`, or just run the command from another program, Snipaste will enter fullscreen capture mode.
+
+> Note: Combining the 'Snip options' and 'Paste options' are not supported for the moment.
 
 # Snip Options
 
