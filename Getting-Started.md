@@ -12,12 +12,12 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * Save to clipboard ( ![](http://ww3.sinaimg.cn/large/006fVPCvjw1f6vjmpa2lfj300g00g0e2.jpg) / <kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>Enter</kbd> / <kbd>Double click</kbd> on the snipping area)
 * Save to file ( ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl</kbd> + <kbd>S</kbd>)
 * Paste to screen ( ![](http://ww1.sinaimg.cn/large/006fVPCvjw1f6vjm0tf3jj300g00g0e7.jpg) / <kbd>Ctrl</kbd> + <kbd>W</kbd>)
-* Quick save (<kbd>Shift</kbd> + ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>)
+* Quick Save (<kbd>Shift</kbd> + ![](http://ww4.sinaimg.cn/large/006fVPCvjw1f6vjh5pxeej300g00g0e0.jpg) / <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>)
 
 #### When will the snipping abort
 * Press <kbd>Esc</kbd> at any moment
 * Click the `X` button at any moment
-* Right click when you are not editing, now you can re-edit the snipping area. Right click again to quit snipping without saving
+* Right click when you are not in edit mode
 * Any window of other programs is activated at any moment
   * This behavior can be disabled in the Preferences Dialog
 
@@ -40,7 +40,8 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 * If it is not visible when you need it, hold <kbd> Alt</kbd> 
 
 #### Pick and copy the color (in RGB/Hex)
-* Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd>  to paste it as a color card, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste it into other programs
+* Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd> to paste it as a color card, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste it into other programs
+* You can press <kbd>Shift</kbd> to toggle the color format
 
 ## Image Edit
 #### How to finish editing the current shape manually
@@ -52,6 +53,10 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and **`Pa
 
 #### I would like to use my own color instead of those in the color board
 * Press the bigger color button
+
+#### How to adjust the arrow size
+* <kbd>Mouse scroll</kbd>
+* <kbd>1</kbd> <kbd>2</kbd>
 
 #### How to scale the text
 * Drag the corners of the text box
