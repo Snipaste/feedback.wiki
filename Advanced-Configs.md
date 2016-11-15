@@ -1,4 +1,4 @@
-These are settings without user interface. Please config with caution.
+These are settings without user interface. Please use them with caution.
 
 ---
 
@@ -44,8 +44,8 @@ Steps：
 **[snip]**
 
     ; Do not omit sythesized key 'C' (since v1.8.4)
-    ; Some of the dictionary programs sends synthesized Ctrl+C when mouse left button is released. So Snipaste needs to omit the synthesized 'C' to make snipping work properly.
-    ; If this function, to the contrary, annoys you (for example, a GoldenDict user), you may set this option to true
+    ; Some of the dictionary programs sends synthesized Ctrl + C when mouse left button is released. So Snipaste needs to omit the synthesized 'C' to make snipping work properly.
+    ; If this function, on the contrary, annoys you (for example, a GoldenDict user), you may set this option to true
     ; Windows ONLY
     ; Valid vaules：true, false
 
