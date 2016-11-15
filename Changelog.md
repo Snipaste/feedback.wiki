@@ -6,7 +6,7 @@
 * [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)
 * When snipping, allow to adjust the snipping area when in edit mode [#211](https://github.com/liulex/Snipaste-Feedback/issues/211)
 * "Help" menu in the tray menu
-* Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> on the image window to copy the plain text (if this image is converted from text)
+* Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> on the image window to copy the plain text (if this image is converted from text)
 * Click the balloon after a Quick Save to reveal the file in Windows Explorer [#220](https://github.com/liulex/Snipaste-Feedback/issues/220)
 * "Show in folder" action in the context menu of image window [#223](https://github.com/liulex/Snipaste-Feedback/issues/223)
 * (Option) Delay time for update checking after startup
