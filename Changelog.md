@@ -3,7 +3,7 @@
 
 ### New:
 * Startup as admin on system boot
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)
+* Support [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)
 * When snipping, allow to adjust the snipping area when in edit mode [#211](https://github.com/liulex/Snipaste-Feedback/issues/211)
 * "Help" menu in the tray menu
 * Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> on the image window to copy the plain text (if this image is converted from text)
