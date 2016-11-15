@@ -1,3 +1,30 @@
+# v1.10.0
+> To be released soon……
+
+### New:
+* Startup as admin on system boot
+* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)
+* When snipping, allow to adjust the snipping area when in edit mode [#211](https://github.com/liulex/Snipaste-Feedback/issues/211)
+* "Help" menu in the tray menu
+* Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> on the image window to copy the plain text (if this image is converted from text)
+* Click the balloon after a Quick Save to reveal the file in Windows Explorer [#220](https://github.com/liulex/Snipaste-Feedback/issues/220)
+* "Show in folder" action in the context menu of image window [#223](https://github.com/liulex/Snipaste-Feedback/issues/223)
+* (Option) Delay time for update checking after startup
+* (Option) Check for update every a few hours
+* (Option) Include beta builds when checking for updates
+* (Option) Proxy server settings
+
+### Fixed:
+* In the enhanced tray menu, "Show/Hide all images" performs an incorrect action [#202](https://github.com/liulex/Snipaste-Feedback/issues/202)
+* Many minor bugs
+
+### Improved:
+* **Greatly improved performance when snipping**
+* Redraw all icons and use no icon fonts
+* Refine the painting of the magnifier
+* Better position adjustment strategy of the toolbar when snipping
+* Better position adjustment strategy of the resolution label when snipping
+
 # v1.9.2
 > 2016.10.31
 
