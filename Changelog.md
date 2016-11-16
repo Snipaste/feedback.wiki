@@ -9,10 +9,10 @@
 * Click the balloon after a Quick Save to reveal the file in Windows Explorer [#220](https://github.com/liulex/Snipaste-Feedback/issues/220)
 * "Show in folder" action in the context menu of image window [#223](https://github.com/liulex/Snipaste-Feedback/issues/223)
 * (Option) Startup as admin on system boot
+* (Option) Proxy server settings
 * (Option) Delay time for update checking after startup
 * (Option) Check for update every a few hours
 * (Option) Include beta builds when checking for updates
-* (Option) Proxy server settings
 
 ### Improved:
 * **Greatly improved performance when snipping**
