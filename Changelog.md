@@ -14,16 +14,16 @@
 * (Option) Include beta builds when checking for updates
 * (Option) Proxy server settings
 
-### Fixed:
-* In the enhanced tray menu, "Show/Hide all images" performs an incorrect action [#202](https://github.com/liulex/Snipaste-Feedback/issues/202)
-* Many minor bugs
-
 ### Improved:
 * **Greatly improved performance when snipping**
 * Redraw all icons and use no icon fonts
 * Refine the painting of the magnifier
 * Better position adjustment strategy of the toolbar when snipping
 * Better position adjustment strategy of the resolution label when snipping
+
+### Fixed:
+* In the enhanced tray menu, "Show/Hide all images" performs an incorrect action [#202](https://github.com/liulex/Snipaste-Feedback/issues/202)
+* Many minor bugs
 
 # v1.9.2
 > 2016.10.31
