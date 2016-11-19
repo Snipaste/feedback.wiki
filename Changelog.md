@@ -4,6 +4,8 @@
 ### New:
 * Support [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)
 * When snipping, allow to adjust the snipping area when in edit mode [#211](https://github.com/liulex/Snipaste-Feedback/issues/211)
+* All edit shapes now support <kbd>Shift</kbd> toggling
+* "Linstrip" now has a "Line" mode: click and hold <kbd>Mouse left button</kbd>, then move the mouse to draw a single line
 * "Help" menu in the tray menu
 * Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> on the image window to copy the plain text (if this image is converted from text)
 * Click the balloon after a Quick Save to reveal the file in Windows Explorer [#220](https://github.com/liulex/Snipaste-Feedback/issues/220)
@@ -13,7 +15,7 @@
 * (Option) Delay time for update checking after startup
 * (Option) Check for update every a few hours
 * (Option) Include beta builds when checking for updates
-
+* (Option) Disable text-to-image conversion
 ### Improved:
 * **Greatly improved performance when snipping**
 * Redraw all icons and use no icon fonts
