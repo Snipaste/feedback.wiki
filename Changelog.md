@@ -25,6 +25,7 @@
 
 ### Fixed:
 * In the enhanced tray menu, "Show/Hide all images" performs an incorrect action [#202](https://github.com/liulex/Snipaste-Feedback/issues/202)
+* Fast switching between image groups may cause no new images can be pasted [#199](https://github.com/liulex/Snipaste-Feedback/issues/199)
 * Many minor bugs
 
 # v1.9.2
