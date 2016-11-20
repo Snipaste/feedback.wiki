@@ -13,7 +13,7 @@
 * (Option) Startup as admin on system boot
 * (Option) Proxy server settings
 * (Option) Delay time for update checking after startup
-* (Option) Check for update every a few hours
+* (Option) Check for updates every a few hours
 * (Option) Include beta builds when checking for updates
 * (Option) Disable text-to-image conversion
 
