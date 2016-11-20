@@ -16,6 +16,7 @@
 * (Option) Check for update every a few hours
 * (Option) Include beta builds when checking for updates
 * (Option) Disable text-to-image conversion
+
 ### Improved:
 * **Greatly improved performance when snipping**
 * Redraw all icons and use no icon fonts
