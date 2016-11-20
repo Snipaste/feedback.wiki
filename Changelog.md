@@ -1,5 +1,5 @@
 # v1.10.0
-> To be released soon……
+> 2016.11.22
 
 ### New:
 * Support [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)
