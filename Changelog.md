@@ -23,8 +23,8 @@
 * Redraw all icons and use no icon fonts
 * The shortcut for "Pin to screen" when snipping has been changed to <kbd>Ctrl</kbd> + <kbd>T</kbd> (previously <kbd>Ctrl</kbd> + <kbd>W</kbd>)
 * Refine the painting of the magnifier
-* Better position adjustment strategy of the toolbar when snipping
-* Better position adjustment strategy of the resolution label when snipping
+* Better adjustment strategy for the position of the toolbar when snipping
+* Better adjustment strategy for the position of the resolution label when snipping
 
 ### Fixed:
 * In the enhanced tray menu, "Show/Hide all images" performs an incorrect action [#202](https://github.com/liulex/Snipaste-Feedback/issues/202)
