@@ -7,10 +7,11 @@
 * All edit shapes now support <kbd>Shift</kbd> toggling
 * "Line strip" now has a "Line" mode: click and hold <kbd>Mouse left button</kbd>, then move the mouse to draw a single line
 * "Help" menu in the tray menu
-* Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> on the image window to copy the plain text (if this image is converted from text)
+* Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> on the image window to directly copy the plain text (if this image is converted from text)
 * Click the balloon after a Quick Save to reveal the file in Windows Explorer [#220](https://github.com/liulex/Snipaste-Feedback/issues/220)
 * "Show in folder" action in the context menu of image window [#223](https://github.com/liulex/Snipaste-Feedback/issues/223)
 * (Option) Startup as admin on system boot
+  * So that you can use hotkeys even if the active window is run as admin
 * (Option) Proxy server settings
 * (Option) Delay time for update checking after startup
 * (Option) Check for updates every a few hours
