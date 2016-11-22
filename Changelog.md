@@ -1,3 +1,11 @@
+# v1.10.1
+> 2016.11.22
+
+### Fixed:
+* Application crash once started (for a few users)
+* Incorrect display when replaying snipping history
+* The "Update Success" notification doesn't pop up after online update
+
 # v1.10.0
 > 2016.11.22
 
