@@ -2,7 +2,7 @@
 > 2016.11.22
 
 ### Fixed:
-* Application crash once started (for a few users)
+* Application crashes once started (for a few users)
 * Incorrect display when replaying snipping history
 * The "Update Success" notification doesn't pop up after online update
 
