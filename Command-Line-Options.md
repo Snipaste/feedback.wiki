@@ -11,7 +11,7 @@ In other words, if Snipaste is not running in the background, all the command li
 
 > Set the target of a shortcut (.lnk) to `/path/to/your/Snipaste.exe --snip-full`, or just run the command from another program, Snipaste will enter fullscreen capture mode.
 
-> Note: Combining the 'Snip options' and 'Paste options' are not supported for the moment.
+> Note: Combining the 'Snip Options' and 'Paste Options' are not supported for the moment.
 
 # Snip Options
 
