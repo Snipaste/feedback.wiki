@@ -11,7 +11,7 @@
 
 ![](https://cloud.githubusercontent.com/assets/2010459/20332863/c2d47552-abe9-11e6-8ddb-40d9268038ee.gif)
 
-#### Attach the image window to other images or other windows
+#### Snap the image window to other images or other windows
 * Hold <kbd>Shift</kbd> before you drag and move the image window. Then release the mouse when their borders are about to align.
 
 ![](https://cloud.githubusercontent.com/assets/2010459/20332875/d68a4900-abe9-11e6-9cd2-a6e6cfa38544.gif)
