@@ -33,7 +33,7 @@ If you are eager to try out Snipaste or have no time to go through the documents
 * 简体中文：[[更新日志]]
 
 ## Feedback
-If you find a bug or have a feature request, please sumbimt an [issue](https://github.com/liulex/Snipaste-Feedback/issues).
+If you find a bug or have a feature request, please submit an [issue](https://github.com/liulex/Snipaste-Feedback/issues).
 
 It would be great if you could first read the articles above or search in the issues before you post, to avoid duplicates.
 
