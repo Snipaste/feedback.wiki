@@ -1,14 +1,10 @@
 # Snipaste Wiki
 
-This is the official documentation for [Snipaste](https://snipaste.com).
+> Snipaste may be good as a snipping tool, but it is even more professional in 'paste'. Hopefully it will boost your productivity when you get used to it.
 
-If you are eager to try out Snipaste or have no time to go through the documents, you can simply check out the shortcut list, which can be found on `Tray menu` -> `Hotkey` -> `Built-in Hotkeys`. Follow the list and you should be able to master the common usages of Snipaste.
+> Snipaste 也许是一个很好用的截图工具，但它的贴图功能更为强大。善用贴图功能将改变你的工作方式、提升工作效率。
 
-这里是 [Snipaste](https://zh.snipaste.com) 的官方文档。 
-
-如果你希望马上体验 Snipaste 或者没有时间把文档通读一遍，可以对照着 Snipaste 的快捷键列表（`托盘菜单` -> `帮助` -> `内置快捷键`）操作一遍，相信你很快便能掌握 Snipaste 的大部分操作。
-
-## Guide
+## Getting Started
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
 
