@@ -24,7 +24,7 @@
 * English: [[Troubleshooting]]
 * 简体中文：[[故障排除]]
 
-## What's New
+## Changelog
 * English: [[Changelog]]
 * 简体中文：[[更新日志]]
 
