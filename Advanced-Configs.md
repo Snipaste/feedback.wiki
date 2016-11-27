@@ -1,18 +1,16 @@
 These are settings without user interface. Please use them with caution.
 
----
+## Usage
 
-Steps：
+1. Close Snipaste.
+1. Open config.ini with any text editor.
+1. Add corresponding lines of settings under the correct group (the name in between square brackets).
+  * Not: Text behind the semicolon is only comments.
+1. Save and close config.ini.
+1. Open Snipaste.
 
-1. Close Snipaste
-1. Open config.ini with any text editor
-1. Add corresponding lines of settings under the correct group (the name in between square brackets) (text behind the semicolon is only comments)
-1. Save and close config.ini
-1. Open Snipaste
 
----
-
-**[General]**
+## [General]
 
     ; Set the history directory (since 1.8.2)
     ; Snipaste will not create the folder for you. Please make sure it exists, otherwise "./history" will be used
@@ -39,9 +37,7 @@ Steps：
 
 **high_process_priority=true**
 
----
-
-**[snip]**
+## [snip]
 
     ; Do not omit sythesized key 'C' (since v1.8.4)
     ; Some of the dictionary programs sends synthesized Ctrl + C when mouse left button is released. So Snipaste needs to omit the synthesized 'C' to make snipping work properly.
