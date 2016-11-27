@@ -12,7 +12,7 @@
 * English: [[Advanced Tips]]
 * 简体中文：[[高级技巧]]
 
-**Command Line Options**
+## Command Line Options
 * English: [[Command Line Options]]
 * 简体中文：[[命令行选项]]
 
