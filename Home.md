@@ -1,8 +1,12 @@
 # Snipaste Wiki
 
-> Snipaste may be good as a snipping tool, but it is even more professional in 'paste'. Hopefully it will boost your productivity when you get used to it.
+> Snipaste may be good as a snipping tool, but it is even more professional in 'paste'.
 
-> Snipaste 也许是一个很好用的截图工具，但它的贴图功能更为强大。善用贴图功能将改变你的工作方式、提升工作效率。
+> Hopefully it will boost your productivity when you get used to it.
+
+> Snipaste 也许是一个很好用的截图工具，但它的贴图功能更为强大。
+
+> 善用贴图功能将改变你的工作方式、提升工作效率。
 
 ## Getting Started
 * English: [[Getting Started]]
