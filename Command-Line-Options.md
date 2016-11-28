@@ -33,7 +33,11 @@ In other words, if Snipaste is not running in the background, all the command li
                                       (double quote the text if it contains spaces)
     --paste-html TEXT                 Treat TEXT as HTML and paste it to the screen
                                       (double quote the text if it contains spaces)
-    --paste-files FILE1 FILE2 ...     Paste image file FILE1, FILE2 to the screen
+    --paste-files FILE1 FILE2 ...     Paste image file FILE1, FILE2... to the screen
+    --paste-files FOLDER1 FILE1       Paste image file FILE1, FILE2, FILE3... to the screen 
+      FILE2 FOLDER2 FILE3 ...         If FILE1 is a relative path, then it it relative to
+                                      FOLDER1, while FILE3 is relative to FOLDER2.
+                                      A FOLDER path should end with '/' or '\'.
     --images-toggle                   Show/Hide all image windows
     --images-show                     Show all image windows
     --images-hide                     Hide al image windows
