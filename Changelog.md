@@ -5,8 +5,9 @@
 * Easy text re-edit
 * Allow to move shapes as a whole, including line strip / pencil / mosaic / eraser
 * Hold <kbd>Mouse left button</kbd> + <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to move the image window by pixel [#211](https://github.com/liulex/Snipaste-Feedback/issues/211)
-* Several [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs)
 * ([Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)) `--paste-files` accepts directories now
+* ([Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs)) exclude_from_detection
+* ([Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs)) crashes
 
 ### Fixed:
 * After startup on system boot, a manual update check will cause the Preferences Dialog unresponsive [#242](https://github.com/liulex/Snipaste-Feedback/issues/242)
