@@ -4,7 +4,7 @@
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
 
-**Advanced Guide**
+**Advanced Tips**
 * English: [[Advanced Tips]]
 * 简体中文：[[高级技巧]]
 
@@ -20,6 +20,6 @@
 * English: [[Troubleshooting]]
 * 简体中文：[[故障排除]]
 
-**What's New**
+**Changelog**
 * English: [[Changelog]]
 * 简体中文：[[更新日志]]
