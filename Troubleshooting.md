@@ -12,21 +12,12 @@ I have concluded some frequent errors the users may encounter when using Snipast
 ### "Network Error: 99" when checking for updates
 * It's usually due to lack of libeay32.dll and ssleay32.dll in the Snipaste directory. Please download the full pack and unzip it completely.
 
-### ~~The toolbar for image editing is all white or shows strange characters~~
-* ~~Please turn on the system's firewall.~~
-  * ~~Snipaste uses a ttf font to store the icons.~~ If the system's firewall is turned off, the os does not allow any ttf fonts to be opened, which makes the icons on the toolbar cannot be loaded. Note that **Snipaste does not install any font into your system**. It just needs to open its internal ttf font. As to why ttf fonts are related to the system's firewall, well, I don't know either...
-* Fixed in v1.10.0
-
 ### After restarting Snipaste, the settings are automatically reset to the defaults
 * Reason: Snipaste cannont write into config.ini under the same folder as Snipaste.exe
 * The solution is thus straghtforward: make config.ini writable.
   * Do not put Snipaste into the C:\Program Files\ or C:\Program Files(x86\. Files in such directories need admin privilege for write permission.
   * Maybe there are some problem with your disk permissions (possibly caused by system upgrade). Please google it yourself because the situation depends.
   * If the problem still exists, running Snipaste as an Admin should do the trick.
-
-### ~~Cannot set the hotkey for snipping to <kbd>PrintScreen</kbd>~~
-* For the moment Snipaste does not support to capture <kbd>PrintScreen</kbd>. If you insist to use that key, please use third programs like [AutoHotkey](https://autohotkey.com/) to assist.
-* Supported since v1.8.5
 
 ### Cannot set the hotkey to some key combinations (e.g. keys with <kbd>Win</kbd>)
 * Some of the key combinations with <kbd>Win</kbd> are occupied by the system.
