@@ -1,5 +1,3 @@
-I have concluded some frequent errors the users may encounter when using Snipaste.
-
 ## Windows
 
 ### "The program can't start because **api-ms-win-crt-runtime-l1-1-0.dll** is missing"
