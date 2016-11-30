@@ -1,3 +1,14 @@
+## v1.10.3
+> 2016.12.01
+
+### Fixed:
+* When the system setting "Show indow contents while dragging" is not checked, the image windows cannot be moved
+* Cannot copy the text from a pasted file path
+* [#253](https://github.com/liulex/Snipaste-Feedback/issues/253)
+
+### Improved:
+* Cancel the moving operation for pencil / mosaic / eraser, to avoid unintended moving for continuous drawing
+
 ## v1.10.2
 > 2016.11.28
 
