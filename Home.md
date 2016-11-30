@@ -4,7 +4,7 @@
 
 > Hopefully it will boost your productivity when you get used to it.
 
-> Snipaste 也许是一个很好用的截图工具，但它的贴图功能更为强大。
+> Snipaste 或许是一个好用的截图工具，但它的贴图功能更为强大。
 
 > 善用贴图功能将改变你的工作方式、提升工作效率。
 
