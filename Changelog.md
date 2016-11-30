@@ -1,4 +1,4 @@
-# v1.10.2
+## v1.10.2
 > 2016.11.28
 
 ### New:
@@ -17,7 +17,7 @@
 ### Improved:
 * Various details improvement
 
-# v1.10.1
+## v1.10.1
 > 2016.11.22
 
 ### Fixed:
@@ -25,7 +25,7 @@
 * Incorrect display when replaying snipping history
 * The "Update Success" notification doesn't pop up after online update
 
-# v1.10.0
+## v1.10.0
 > 2016.11.22
 
 ### New:
@@ -58,7 +58,7 @@
 * Fast switching between image groups may cause no new images can be pasted [#199](https://github.com/liulex/Snipaste-Feedback/issues/199)
 * Many minor bugs
 
-# v1.9.2
+## v1.9.2
 > 2016.10.31
 
 ### Fixed:
@@ -72,7 +72,7 @@
 
 * Make the newly transferred image on top of other images
 
-# v1.9.1
+## v1.9.1
 > 2016.10.27
 
 ### Fixed:
@@ -83,7 +83,7 @@
 
 * Apply the file name pattern to the file save dialog (except for the suffix, which will be the same as your last saved image)
 
-# v1.9.0
+## v1.9.0
 > 2016.10.27
 
 ### New:
@@ -111,7 +111,7 @@
 * Remember the position and current tab for Preferences Dialog
 * Show animation when the size of Preferences Dialog is changed
 
-# v1.8.8
+## v1.8.8
 > 2016.10.16
 
 ### Fixed:
@@ -120,14 +120,14 @@
 * The previous arrow/text scaling is not restored after Snipaste is restarted
 * When the magnifier shows up, the first frame shows the old content
 
-# v1.8.7
+## v1.8.7
 > 2016.10.15
 
 ### Fixed:
 
 * Fail to play the sound effect
 
-# v1.8.6
+## v1.8.6
 > 2016.10.15
 
 ### New:
@@ -140,7 +140,7 @@
 * Auto switch to the corrseponding edit mode after "Redo", to make it easier for re-edit
 * Support relative path for Quick Save directory
 
-# v1.8.5
+## v1.8.5
 > 2016.10.13
 
 ### New:
@@ -151,7 +151,7 @@
 
 * Change the name of "Meta" key to "Win"
 
-# v1.8.4
+## v1.8.4
 > 2016.10.12
 
 ### New:
@@ -178,7 +178,7 @@
 * Even when "Auto detect UI elements" is not checked, you can press 'Tab' to start element detection
 * Images with small width/height can be easily moved now
 
-# v1.8.3
+## v1.8.3
 > 2016.10.02
 
 ### Fixed:
@@ -190,7 +190,7 @@
 
 * The theme color will now be applied to the shadow of the active image window
 
-# v1.8.2
+## v1.8.2
 > 2016.09.30
 
 ### New:
@@ -207,7 +207,7 @@
 * Remove "Restart" from enhanced tray mene
 * Check and remove unused group folders in the history directory on startup
 
-# v1.8.1
+## v1.8.1
 > 2016.09.29
 
 ### Fixed:
@@ -219,7 +219,7 @@
 
 * Show notification if config.ini is not writable
 
-# v1.8
+## v1.8
 > 2016.09.28
 
 ### New:
@@ -241,7 +241,7 @@
 
 * The alpha value is now saved for small colors buttons too
 
-# v1.7.3
+## v1.7.3
 > 2016.09.19
 
 ### Fixed:
@@ -256,7 +256,7 @@
 * Ignore transparent window from window detection
 * (XP) Remove window animation for the first snipping after started
 
-# v1.7.2
+## v1.7.2
 > 2016.09.17
 
 ### Fixed:
@@ -265,7 +265,7 @@
 * Cursor shape is not updated as it should when snipping
 * Image window attaching is not working (by holding Shift key, then move the image window to align to another window and then release the mouse button)
 
-# v1.7.1
+## v1.7.1
 > 2016.09.15
 
 ### Fixed:
@@ -275,7 +275,7 @@
 ### Improved:
 * Remove the delay for directly pasting the screenshot to the screen
 
-# v1.7
+## v1.7
 > 2016.09.15
 
 ### New:
@@ -329,7 +329,7 @@
 * When you text box is empty, double click on it will also trigger a screenshot
 * The magnifier will auto adjust its size according to the screen DPI
 
-# v1.6
+## v1.6
 > 2016.08.10
 
 ### New:
@@ -348,7 +348,7 @@
 
 * Some of the icons have been updated (Thanks to **shejimiao**)
 
-# v1.5
+## v1.5
 > 2016.08.08
 
 ### New:
@@ -386,7 +386,7 @@
 * User arrow keys (instead of `WASD`) to move the image window, in order to be consistent with the behavior of snipping area control
 * Use the same color board as mspaint's
 
-# v1.4
+## v1.4
 > 2016.08.01
 
 ### New:
@@ -399,7 +399,7 @@
 ### Fixed:
 * Negative numbers appear when using `Shift` + `Arrow keys` to shrink the snipping area
 
-# v1.3
+## v1.3
 > 2016.07.29
 
 ### New:
@@ -413,14 +413,14 @@
 * When in dual-screen, the detected area for a fullscreen program outbounds its screen
 * Press `Alt` and double-click the image window, the window is hidden but the magnifier is still visible
 
-# v1.2
+## v1.2
 > 2016.07.29
 
 ### Fixed:
 * Cannot snip in dual-screen (the primary on the right)
 * The tray icon tooltip is not updated after the interface language is changed
 
-# v1.0
+## v1.0
 > 2016.07.28
 
 * First public release
