@@ -1,12 +1,14 @@
-# Snipaste Wiki
+# Snipaste
 
-> Snipaste may be good as a snipping tool, but it is even more professional in 'paste'.
+> Snipaste may be good as a snipping tool, but it is even more professional in 'paste'!
 
 > Hopefully it will boost your productivity when you get used to it.
 
-> Snipaste 或许是一个好用的截图工具，但它的贴图功能更为强大。
+> Snipaste 或许是一个好用的截图工具，但其实它的贴图功能更为强大！
 
 > 善用贴图功能将改变你的工作方式、提升工作效率。
+
+Hi, check out our new [documentation site](https://docs.snipaste.com)!
 
 ## Getting Started
 * English: [[Getting Started]]
@@ -56,4 +58,4 @@ macOS 版本 及 Linux 版本 正在开发中，请耐心等待。
 
 [Telegram 中文群](https://telegram.me/joinchat/BGyWwD9ZNqE3pLbhXc-VgQ) | [Telegram 中文频道](https://telegram.me/snipaste) | [微博 @Snipaste](https://weibo.com/snipaste)
 
-Email: <snipaste.app@gmail.com>
+<snipaste.app@gmail.com>
