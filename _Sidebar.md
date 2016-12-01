@@ -1,6 +1,6 @@
 [[Home]] 
 
-[docs.snipaste.com](docs.snipaste.com)
+[docs.snipaste.com](https://docs.snipaste.com)
 
 **Getting Started**
 * English: [[Getting Started]]
