@@ -1,7 +1,7 @@
 ## v1.10.3
 > 2016.12.01
 
-### New
+### New:
 * Check out our brand new [documentation site](https://docs.snipaste.com)!
   * Generated using [docsify](https://docsify.js.org/)
 
