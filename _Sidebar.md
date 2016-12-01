@@ -1,5 +1,7 @@
 [[Home]] 
 
+[docs.snipaste.com](docs.snipaste.com)
+
 **Getting Started**
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
