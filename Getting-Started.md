@@ -92,6 +92,9 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 #### Rotate the image window
 * <kbd>1</kbd> <kbd>2</kbd>
 
+#### Horizontal/Vertical flip
+* <kbd>3</kbd> <kbd>4</kbd>
+
 #### Scale the image window
 * <kbd>Mouse scroll</kbd>
 * <kbd>+</kbd> <kbd>-</kbd>
