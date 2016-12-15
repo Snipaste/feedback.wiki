@@ -1,4 +1,4 @@
-Snipaste consists of three major functionalities: `Snip`, `Image annotation` and `Paste`.
+Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and `Paste`.
 
 ## Snip
 
