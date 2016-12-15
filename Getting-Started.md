@@ -1,4 +1,4 @@
-Snipaste consists of three major functionalities: `Snip`, `Image edit` and `Paste`.
+Snipaste consists of three major functionalities: `Snip`, `Image annotation` and `Paste`.
 
 ## Snip
 
@@ -12,7 +12,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and `Past
 * Paste to screen ( ![](https://www.snipaste.com/img/pin16.svg) / <kbd>Ctrl</kbd> + <kbd>T</kbd>)
 * Quick Save (<kbd>Shift</kbd> + ![](https://www.snipaste.com/img/save16.svg) / <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>)
 
-#### When will the snipping abort
+#### How to abort snipping
 * Press <kbd>Esc</kbd> at any moment
 * Click the `X` button at any moment
 * Right click when you are not in edit mode
@@ -41,7 +41,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image edit` and `Past
 * Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd> to paste it as a color card, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste it into other programs
 * You can press <kbd>Shift</kbd> to toggle the color format
 
-## Image Edit
+## Image Annotation
 #### How to finish editing the current shape manually
 * <kbd>Right click</kbd>
 
