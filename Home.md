@@ -8,10 +8,6 @@
 
 > 善用贴图功能将改变你的工作方式、提升工作效率。
 
-Hi, check out our new [documentation site](https://docs.snipaste.com)!
-
-欢迎访问我们全新的[文档页面](https://docs.snipaste.com/zh-cn)!
-
 ## Getting Started
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
