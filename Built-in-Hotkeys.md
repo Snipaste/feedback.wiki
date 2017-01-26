@@ -7,6 +7,7 @@
 | C | Copy the color value if the magnifier is visible |
 | W S A D | Move the cursor by 1 pixel |
 | ↑ ← ↓ → | Move the snipping area/image window by 1 pixel if not editing |
+| Space | Show/Hide the paint bar |
 | Ctrl + Z | Undo the last edit (can be redone later) |
 | Ctrl + Shift + Z | emove all edits (cannot be undone) |
 | Ctrl + C | Copy the image |
