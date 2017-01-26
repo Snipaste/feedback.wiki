@@ -9,7 +9,7 @@
 | ↑ ← ↓ → | Move the snipping area/image window by 1 pixel if not editing |
 | Space | Show/Hide the paint bar |
 | Ctrl + Z | Undo the last edit (can be redone later) |
-| Ctrl + Shift + Z | emove all edits (cannot be undone) |
+| Ctrl + Shift + Z | Remove all edits (cannot be undone) |
 | Ctrl + C | Copy the image |
 | Ctrl + Y | Restore the next edit |
 | Ctrl + S | Save the image as a file |
