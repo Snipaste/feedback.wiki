@@ -18,13 +18,13 @@
 * English: [[Advanced Configs]]
 * 简体中文：[[高级设置]]
 
-**FAQ**
-* English: [[FAQ]]
-* 简体中文：[[常见问题]]
-
 **Troubleshooting**
 * English: [[Troubleshooting]]
 * 简体中文：[[故障排除]]
+
+**FAQ**
+* English: [[FAQ]]
+* 简体中文：[[常见问题]]
 
 **Changelog**
 * English: [[Changelog]]
