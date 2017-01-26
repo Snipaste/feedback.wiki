@@ -6,10 +6,6 @@
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
 
-**Built-in Hotkeys**
-* English: [[Built-in Hotkeys]]
-* 简体中文：[[内置快捷键]]
-
 **Advanced Tips**
 * English: [[Advanced Tips]]
 * 简体中文：[[高级技巧]]
@@ -29,6 +25,10 @@
 **FAQ**
 * English: [[FAQ]]
 * 简体中文：[[常见问题]]
+
+**Built-in Hotkeys**
+* English: [[Built-in Hotkeys]]
+* 简体中文：[[内置快捷键]]
 
 **Changelog**
 * English: [[Changelog]]
