@@ -36,6 +36,10 @@ Hi, check out our new [documentation site](https://docs.snipaste.com)!
 * English: [[Changelog]]
 * 简体中文：[[更新日志]]
 
+## FAQ
+* English: [[FAQ]]
+* 简体中文：[[常见问题]]
+
 ## Feedback
 If you find a bug or have a feature request, please submit an [issue](https://github.com/liulex/Snipaste-Feedback/issues).
 
