@@ -1,4 +1,4 @@
-# Common
+## Common
 
 | Key | Command |
 | --- | --- |
@@ -17,7 +17,7 @@
 | Ctrl + P | Send the image to the printer |
 | Mouse right-click | Finish editing current shape when in edit mode |
 
-# Snip Only
+## Snip Only
 
 | Key | Command |
 | --- | --- |
@@ -34,7 +34,7 @@
 | Esc | Abort snipping |
 | Mouse right-click | Re-decide the snipping area / abort snipping |
 
-# Paste Only
+## Paste Only
 
 | Key | Command |
 | --- | --- |
