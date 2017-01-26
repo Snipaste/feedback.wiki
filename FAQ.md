@@ -36,7 +36,7 @@
 
 1. The tray icon looks like broken! Is it a bug?
 
-  ![snipaste_clickthough](https://cloud.githubusercontent.com/assets/2010459/22288703/11785b44-e333-11e6-9ed0-d4f14e6852b1.png) This icon means you have enabled the click-through mode, i.e. all image windows will be unclickable by the mouse.
+  ![snipaste_clickthough](https://cloud.githubusercontent.com/assets/2010459/22327737/aaaa2fa2-e3f3-11e6-87eb-791d913d1f4f.png) This icon means you have enabled the click-through mode, i.e. all image windows will be unclickable by the mouse.
 
   The default hotkey is <kbd>F4</kbd>. Press it again to turn off the click-through mode.
 
@@ -84,7 +84,7 @@
 
   Open the tray menu and find the name of the image group and right click on it.
 
-  ![snipaste_close_group](https://cloud.githubusercontent.com/assets/2010459/22325939/a0cc37d0-e3eb-11e6-9119-f62731474767.png)
+  ![snipaste_close_group](https://cloud.githubusercontent.com/assets/2010459/22327735/aa575ff2-e3f3-11e6-9736-305c9afa3133.png)
 
 1. Can I drag the image window beyond the top border of the screen?
 
