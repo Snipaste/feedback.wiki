@@ -1,0 +1,13 @@
+- Guide
+  - [Getting Started](/getting-started)
+  - [Built-in Hotkeys](/built-in-hotkeys)
+  - [FAQ](/faq)
+  - [Troubleshooting](/troubleshooting)
+- Advanced
+  - [Advanced Tips](/advanced-tips)
+  - [Advanced Configs](/advanced-configs)
+  - [Command Line Options](/command-line-options)
+- More
+  - [Official Site](https://snipaste.com)
+  - [Download](/download)
+  - [Changelog](/changelog)
