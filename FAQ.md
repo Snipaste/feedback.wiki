@@ -16,9 +16,9 @@
 
    The general 'paste' means grab content from the clipboard and present it in another way. The way the content is presented should depend on the application.
 
-   For an text editor, paste means to insert the content to the editor.
+   For an text editor, 'paste' means to insert the content to the editor.
 
-   In Snipaste, however, paste means to (try to) convert the content into an image and make it an topmost floating window. This functionality has great potential to help you work more efficiently, after you get familiar with it.
+   In Snipaste, however, 'paste' means to (try to) convert the content into an image and make it an topmost floating window. This functionality has great potential to help you work more efficiently, after you get familiar with it.
 
 1. There are too many options and I don't know what each means.
 
@@ -36,11 +36,14 @@
 
 1. The tray icon looks like broken! Is it a bug?
 
-  ![snipaste_clickthough](https://cloud.githubusercontent.com/assets/2010459/22327737/aaaa2fa2-e3f3-11e6-87eb-791d913d1f4f.png) This icon means you have enabled the click-through mode, i.e. all image windows will be unclickable by the mouse.
+  ![snipaste_clickthough](https://cloud.githubusercontent.com/assets/2010459/22327737/aaaa2fa2-e3f3-11e6-87eb-791d913d1f4f.png) ~~This icon means you have enabled the click-through mode, i.e. all image windows will be unclickable by the mouse.~~
 
-  The default hotkey is <kbd>F4</kbd>. Press it again to turn off the click-through mode.
+  The default hotkey is <kbd>F4</kbd>. ~~Press it again to turn off the click-through mode.~~
 
   For example, you can use this feature to start copying a painting, by making the image window semi-transparent first, then enabling click-through.
+
+  Note: Since v1.12, Snipaste supports setting an individual image window to be mouse click-through, by pressing <kbd>X</kbd> on the active image window. Meanwhile, we remove the functionality to set ALL images unclickable, and the original global hotkey is now used to `cancel the click-through mode of the image under the cursor;
+if no image window is under the cursor, all unclickable images will be made clickable`.
 
 1. All the image windows cannot be moved. The context menu also cannot show up.
 
