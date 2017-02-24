@@ -1,7 +1,6 @@
 Command line options are supported since v1.10.0, which can be used to call some of the functions of Snipaste.
 
 Note: `Snip Options` and `Paste Options` are effective if Snipaste is already running in the background.
-
 In other words, if Snipaste is not running, those options will be ignored.
 
 # Usage
@@ -48,7 +47,7 @@ In other words, if Snipaste is not running, those options will be ignored.
                                       (double quote the name if it contains any space)
     --no-click-through                Make all unclickable image windows clickable (since v1.12)
 
-# 其他选项
+# Other Options
 
     --config=/path/to/config.ini      Specify the path (absolute/relative) to the config file (since v1.12)
                                       (double quote the path if it contains any space)
