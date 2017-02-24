@@ -1,6 +1,6 @@
 Command line options are supported since v1.10.0, which can be used to call some of the functions of Snipaste.
 
-Note: `Snip Options' and 'Paste Options' are effective if Snipaste is already running in the background.
+Note: `Snip Options` and `Paste Options` are effective if Snipaste is already running in the background.
 
 In other words, if Snipaste is not running, those options will be ignored.
 
