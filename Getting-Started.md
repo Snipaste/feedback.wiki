@@ -104,9 +104,10 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * <kbd>Ctrl</kbd> + <kbd>Mouse scroll</kbd>
 * <kbd>Ctrl</kbd> + <kbd>+</kbd> <kbd>-</kbd>
 
-#### Make all images be mouse click-through
-* By hotkey (default <kbd>F4</kbd>)
- * Notice the change in the tray icon ;-)
+#### Make the image unclickable (mouse click-through)
+* Press <kbd>X</kbd> after the image is activated (since v1.12)
+* Use <kbd>F4</kbd> (default) to make the image under the cursor clickable again
+ * If no image window is under the cursor, all unclickable images will be made clickable
 
 #### Reset the image to be 100% size and 100% opaque
 * <kbd>Middle click</kbd>
