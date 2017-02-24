@@ -1,8 +1,15 @@
-- Windows
-  - 64-bit: [Bitbucket](https://dl.snipaste.com/win-x64) [Coding](https://dl.snipaste.com/win-x64-cn)
-  - 32-bit: [Bitbucket](https://dl.snipaste.com/win-x86) [Coding](https://dl.snipaste.com/win-x86-cn)
-  - XP: [Bitbucket](https://dl.snipaste.com/win-xp) [Coding](https://dl.snipaste.com/win-xp-cn)
-- macOS
-  - Alpha testing...
-- Linux
-  - Working on it...
+## Windows
+- Hosted on [bitbucket.org](https://bitbucket.org)
+  - [64-bit](https://dl.snipaste.com/win-x64)
+  - [32-bit](https://dl.snipaste.com/win-x86)
+  - [XP](https://dl.snipaste.com/win-xp)
+- Hosted on [coding.net](https://coding.net)
+  - [64-bit](https://dl.snipaste.com/win-x64-cn)
+  - [32-bit](https://dl.snipaste.com/win-x86-cn)
+  - [XP](https://dl.snipaste.com/win-xp-cn)
+
+## macOS
+- Alpha testing...
+
+## Linux
+- Working on it...
