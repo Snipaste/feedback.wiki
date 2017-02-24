@@ -66,3 +66,35 @@ These are settings without user interface. Please use them with caution.
     ; Windows ONLY
 
 **crashes=a.exe, b.exe**
+
+## [Update]
+
+    ; Fake software version (since v1.12)
+    ; Only for debug purpose
+    ; You can fake a lower version to force the download of the latest version when checking for updates
+    ; You can also fake a high version to skip several version (for example, if specified to 1.99, Snipaste will be updated only when its version reaches 1.99)
+
+**fake_version=1.11.0**
+
+
+## [Log]
+
+    ; Specify the log file name (since v1.12)
+
+**file=splog.txt**
+
+    ; The flush interval of logs (in seconds) (since v1.12)
+    ; The default value is 0, which means it will automatically be flushed whenever it sees fit to achieve good performance
+
+**flush_interval=2**
+
+    ; Set the log rotate (since v1.12)
+    ; 0 means no rotate
+    ; The default value is 1
+
+**rotate=1**
+
+    ; The the maximum log file size for rotation (since v1.12)
+    ; The default value is 2.0 (MB)
+
+**rotate_size_mb=2.0**
