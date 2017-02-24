@@ -23,6 +23,7 @@
 | 2 | Rotate the image counter-clockwise by 90 degrees |
 | 3 | Flip the image horizontally |
 | 4 | Flip the image vertically |
+| X | Make the image unclickable |
 | Mouse scroll or +/- | Scale the image |
 | Ctrl + Mouse scroll or Ctrl + +/- | Increase/Decrease the translucency of the image window |
 | Esc | Hide the paint bar or close the image window |
