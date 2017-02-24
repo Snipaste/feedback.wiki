@@ -1,8 +1,8 @@
-Command line options is supported since v1.10.0, which can be used to call some of the functions of Snipaste.
+Command line options are supported since v1.10.0, which can be used to call some of the functions of Snipaste.
 
-Since 'Paste' is Snipaste's major feature, currently all options require a Snipaste instance running in background.
+Note: `Snip Options' and 'Paste Options' are effective if Snipaste is already running in the background.
 
-In other words, if Snipaste is not running in the background, all the command line options will be ignored. After Snipaste is started, start another Snipaste instance (which will exit right away) with the command line options, then the corresponding functions will be executed.
+In other words, if Snipaste is not running, those options will be ignored.
 
 # Usage
     snipaste.exe [OPTION]
@@ -32,9 +32,9 @@ In other words, if Snipaste is not running in the background, all the command li
 
     --paste                           Paste the clipboard content as an image window
     --paste-text TEXT                 Treat TEXT as plain text and paste it to the screen
-                                      (double quote the text if it contains spaces)
+                                      (double quote the text if it contains any space)
     --paste-html TEXT                 Treat TEXT as HTML and paste it to the screen
-                                      (double quote the text if it contains spaces)
+                                      (double quote the text if it contains any space)
     --paste-files FILE1 FILE2 ...     Paste image file FILE1, FILE2... to the screen
     --paste-files FOLDER1 FILE1       Paste image file FILE1, FILE2, FILE3... to the screen 
       FILE2 FOLDER2 FILE3 ...         If FILE1 is a relative path, then it it relative to
@@ -45,8 +45,10 @@ In other words, if Snipaste is not running in the background, all the command li
     --images-hide                     Hide al image windows
     --switch-next                     Switch to the next image group
     --switch GROUPNAME                Switch to the first group named GROUPNAME
-                                      (double quote the name if it contains spaces)
-    --click-through-toggle            Enable/Disable the click-through mode for image windows
-    --click-through-enable            Enable the click-through mode for image windows
-    --click-through-disable           Disable the click-through mode for image windows
+                                      (double quote the name if it contains any space)
+    --no-click-through                Make all unclickable image windows clickable (since v1.12)
 
+# 其他选项
+
+    --config=/path/to/config.ini      Specify the path (absolute/relative) to the config file (since v1.12)
+                                      (double quote the path if it contains any space)
