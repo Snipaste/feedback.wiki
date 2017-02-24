@@ -72,7 +72,7 @@ These are settings without user interface. Please use them with caution.
     ; Fake software version (since v1.12)
     ; Only for debug purpose
     ; You can fake a lower version to force the download of the latest version when checking for updates
-    ; You can also fake a high version to skip several version (for example, if specified to 1.99, Snipaste will be updated only when its version reaches 1.99)
+    ; You can also fake a higher version to skip certain versions (for example, if specified to 1.99, Snipaste will be updated only when its version reaches 1.99)
 
 **fake_version=1.11.0**
 
@@ -83,7 +83,7 @@ These are settings without user interface. Please use them with caution.
 
 **file=splog.txt**
 
-    ; The flush interval of logs (in seconds) (since v1.12)
+    ; Set the flush interval of logs (in seconds) (since v1.12)
     ; The default value is 0, which means it will automatically be flushed whenever it sees fit to achieve good performance
 
 **flush_interval=2**
@@ -94,7 +94,7 @@ These are settings without user interface. Please use them with caution.
 
 **rotate=1**
 
-    ; The the maximum log file size for rotation (since v1.12)
+    ; Set the maximum log file size for rotation (since v1.12)
     ; The default value is 2.0 (MB)
 
 **rotate_size_mb=2.0**
