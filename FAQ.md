@@ -73,7 +73,9 @@ if no image window is under the cursor, all unclickable images will be made clic
 
   When you save the image as PNG, `-1` is a good choice. If you set it to `100`, the file would be too large.
 
-  For JPG, however, `-1` could result in a blurred image. In this case, you set it to `100`, or just find a suitable value yourself (by saving the same image with different values).
+  ~~For JPG, however, `-1` could result in a blurred image.~~ (Fixed in v1.12) 
+
+  You can also find a suitable value yourself (by saving the same image with different quality values).
 
   As for the image copied to the clipboard, there is no way to tweak its quality yet.
 
