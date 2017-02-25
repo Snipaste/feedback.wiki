@@ -8,6 +8,7 @@
   * Accordingly, removed command line options `--click-through-toggle`, `--click-through-enable` and `--click-through-disable`, added `--no-click-through`
 * Option: Auto save all screenshots to a specified directory
 * Option: Log level
+  * Not including the XP version
 * [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): --config
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Update/fake_version
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Log/file, Log/flush_interval, Log/rotate, Log/rotate_size_mb
@@ -25,6 +26,7 @@
 * Updated the cursor shapes of some annotations [#352](https://github.com/liulex/Snipaste-Feedback/issues/352)
 * Some improvements to the UI
 * Updated the Qt version to 5.8
+  * Not including the XP version
 
 ## v1.11.3
 > 2017.01.27
