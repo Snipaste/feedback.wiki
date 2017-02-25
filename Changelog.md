@@ -2,15 +2,15 @@
 > 2017.02.25
 
 ### New:
-* Allow to make an individual image window mouse click-through (press <kbd>X</kbd> on an activated image）
+* Allow to make an individual image window mouse click-through (press <kbd>X</kbd> on an activated image)
   * Meanwhile, removed the functionality to set ALL images unclickable
   * The original global hotkey is now used to `cancel the click-through mode of the image under the cursor; if no image window is under the cursor, all unclickable images will be made clickable`
   * Accordingly, removed command line options `--click-through-toggle`, `--click-through-enable` and `--click-through-disable`, added `--no-click-through`
 * Option: Auto save all screenshots to a specified directory
 * Option: Log level
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)：--config
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs)：Update/fake_version
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs)：Log/file, Log/flush_interval, Log/rotate, Log/rotate_size_mb
+* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): --config
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Update/fake_version
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Log/file, Log/flush_interval, Log/rotate, Log/rotate_size_mb
 * French translation (thanks to **rico-sos**)
 
 ### Fixed:
