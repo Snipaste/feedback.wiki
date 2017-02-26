@@ -17,7 +17,7 @@
 ### Fixed:
 * Unchecking the option "Quit snipping if any other window is activated" has no effect
 * Interaction bugs when making some annotations [#351](https://github.com/liulex/Snipaste-Feedback/issues/351)
-* When Snipaste is placed in a sync folder of Dropbox, online updater may fail [#333](https://github.com/liulex/Snipaste-Feedback/issues/333)
+* When Snipaste is inside a sync folder of Dropbox, online updater may fail [#333](https://github.com/liulex/Snipaste-Feedback/issues/333)
 * Flipping the image window does not affect the existing annotations
 
 ### Improved:
