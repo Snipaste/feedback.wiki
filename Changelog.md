@@ -1,3 +1,19 @@
+## v1.12 Beta2
+> 2017.03.03
+
+### New:
+* Option: Page margin for text to image conversion
+
+### Fixed:
+* Incorrect display for snipping (under certain config of multi-screen)
+* Incorrect region display for thumbnail mode
+* Incorrect cursor on HiDPI screens
+* Possible incorrect font when converting HTML to image
+
+### Improved:
+* Auto accelerate when hold <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> for cursor moving
+* Added several hint icons for Preferences Dialog
+
 ## v1.12 Beta1
 > 2017.02.25
 
