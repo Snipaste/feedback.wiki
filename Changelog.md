@@ -12,7 +12,7 @@
 
 ### Improved:
 * Auto acceleration when holding <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> for cursor moving
-* Added several hint icons for Preferences Dialog
+* Added several hint icons in Preferences Dialog
 
 ## v1.12 Beta1
 > 2017.02.25
