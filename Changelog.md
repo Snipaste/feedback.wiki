@@ -11,7 +11,7 @@
 * Possible incorrect font when converting HTML to image
 
 ### Improved:
-* Auto accelerate when hold <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> for cursor moving
+* Auto acceleration when holding <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> for cursor moving
 * Added several hint icons for Preferences Dialog
 
 ## v1.12 Beta1
