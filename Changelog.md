@@ -33,6 +33,7 @@
 * Support <kbd>Ctrl</kbd> + <kbd>V</kbd> on image windows
 * Added "Restart" entry in the enhanced tray menu
 * Added several hint icons in Preferences Dialog
+* More efficient image blur
 * Some improvements to the UI
 * Updated the Qt version to 5.8
   * Not including the XP version
