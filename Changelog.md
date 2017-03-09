@@ -1,5 +1,5 @@
 ## v1.12
-> Soon
+> 2017.03.09
 
 ### New:
 * Allow to make an individual image window mouse click-through (press <kbd>X</kbd> on an activated image)
