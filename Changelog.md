@@ -38,52 +38,6 @@
 * Updated the Qt version to 5.8
   * Not including the XP version
 
-## v1.12 Beta2
-> 2017.03.03
-
-### New:
-* Option: Page margin for text to image conversion
-
-### Fixed:
-* Incorrect display for snipping (under certain config of multi-screen)
-* Incorrect region display for thumbnail mode
-* Incorrect cursor on HiDPI screens
-* Possible incorrect font when converting HTML to image
-
-### Improved:
-* Auto acceleration when holding <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> for cursor moving
-* Added several hint icons in Preferences Dialog
-
-## v1.12 Beta1
-> 2017.02.25
-
-### New:
-* Allow to make an individual image window mouse click-through (press <kbd>X</kbd> on an activated image)
-  * Meanwhile, removed the functionality to set ALL images unclickable
-  * The original global hotkey is now used to `cancel the click-through mode of the image under the cursor; if no image window is under the cursor, all unclickable images will be made clickable`
-  * Accordingly, removed command line options `--click-through-toggle`, `--click-through-enable` and `--click-through-disable`, added `--no-click-through`
-* Option: Auto save all screenshots to a specified directory
-* Option: Log level
-  * Not including the XP version
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): --config
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Update/fake_version
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Log/file, Log/flush_interval, Log/rotate, Log/rotate_size_mb
-* French translation (thanks to **rico-sos**)
-
-### Fixed:
-* Unchecking the option "Quit snipping if any other window is activated" has no effect
-* Interaction bugs when making some annotations [#351](https://github.com/liulex/Snipaste-Feedback/issues/351)
-* When Snipaste is inside a sync folder of Dropbox, online updater may fail [#333](https://github.com/liulex/Snipaste-Feedback/issues/333)
-* Flipping the image window does not affect the existing annotations
-
-### Improved:
-* Improved the image quality of JPG under default settings [#311](https://github.com/liulex/Snipaste-Feedback/issues/311)
-* Now you can press the global hotkey of pasting when snipping
-* Updated the cursor shapes of some annotations [#352](https://github.com/liulex/Snipaste-Feedback/issues/352)
-* Some improvements to the UI
-* Updated the Qt version to 5.8
-  * Not including the XP version
-
 ## v1.11.3
 > 2017.01.27
 
