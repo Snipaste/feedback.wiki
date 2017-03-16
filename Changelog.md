@@ -77,7 +77,7 @@
 * Improvements to many details :)
 
 
-## v1.11.0
+## v1.11
 > 2017.01.01
 
 ### New:
@@ -171,7 +171,7 @@
 * Incorrect display when replaying snipping history
 * The "Update Success" notification doesn't pop up after online update
 
-## v1.10.0
+## v1.10
 > 2016.11.22
 
 ### New:
@@ -209,7 +209,7 @@
 
 ### Fixed:
 
-* After transferring an image to another group, the images in that group are lost (a bug of v1.9.0 and v1.9.1)
+* After transferring an image to another group, the images in that group are lost (a bug of v1.9 and v1.9.1)
 * After transferring an image to another group created by an much earlier version of Snipaste, the application crashes
   * **After this update, please switch into each image group to ensure history records are upgraded**
 * Possible incorrect image counts after an image is transferred
@@ -229,7 +229,7 @@
 
 * Apply the file name pattern to the file save dialog (except for the suffix, which will be the same as your last saved image)
 
-## v1.9.0
+## v1.9
 > 2016.10.27
 
 ### New:
