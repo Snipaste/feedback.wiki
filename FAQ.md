@@ -78,7 +78,7 @@
 
    Open the tray menu and find the name of the image group and right click on it.
 
-   ![snipaste_close_group](https://cloud.githubusercontent.com/assets/2010459/24077928/9d786e48-0c98-11e7-82fe-adafcfaac894.png)
+   ![snipaste_close_group](https://cloud.githubusercontent.com/assets/2010459/24077974/99ee5a70-0c99-11e7-97c9-4b36d09010b0.png)
 
 1. Can I drag the image window beyond the top border of the screen?
 
