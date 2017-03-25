@@ -50,3 +50,4 @@
 | Ctrl + Shift + S | Save the image to the Quick Save folder |
 | Ctrl + P | Send the image to the printer |
 | Mouse right-click | Finish editing current shape when in edit mode |
+| Mouse scroll or 1/2 | Decrease/Increase the pen width when in edit mode |
