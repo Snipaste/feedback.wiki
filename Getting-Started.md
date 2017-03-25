@@ -52,7 +52,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and
 #### I would like to use my own color instead of those in the color board
 * Press the bigger color button
 
-#### How to adjust the arrow size
+#### How to change the pen width
 * <kbd>Mouse scroll</kbd>
 * <kbd>1</kbd> <kbd>2</kbd>
 
