@@ -101,7 +101,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * Drag the border of the window
 
 #### Set the transparency of the image window
-* <kbd>Ctrl</kbd> + <kbd>Mouse scroll</kbd>
+* <kbd>Ctrl</kbd> + <kbd>Mouse scroll</kbd> 
 * <kbd>Ctrl</kbd> + <kbd>+</kbd> <kbd>-</kbd>
 
 #### Make the image unclickable (mouse click-through)
@@ -118,8 +118,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
  * Customizable since v1.8.4
 
 #### Hide an image window
-* <kbd>Esc</kbd>
-* <kbd>Double click</kbd>
+* <kbd>Esc</kbd> / <kbd>Double click</kbd>
  * Customizable since v1.8.4
 * The hidden image can be recovered by another pasting, unless the max hidden number is reached
 * The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
@@ -130,8 +129,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * Hiding images in this way is **completely different** from the above Single-Image-Hiding, which means hiding all images will not affect the hidden image counting.
 
 #### Destroy the image
-* <kbd>Shift</kbd> + <kbd>Esc</kbd>
-* Choose `Destroy` in the image window's context menu
+* <kbd>Shift</kbd> + <kbd>Esc</kbd> / Choose `Destroy` in the image window's context menu
 * A destroyed image will not be recovered by another pasting
   * But it still comes out if I paste again!
     * It is because there is content in your clipboard. Snipaste just pastes it as a new image.
