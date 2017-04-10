@@ -4,7 +4,7 @@
 ### New:
 * Allow to make an individual image window mouse click-through (press <kbd>X</kbd> on an activated image)
   * Meanwhile, removed the functionality to set ALL images unclickable
-  * The original global hotkey is now used to `cancel the click-through mode of the image under the cursor; if no image window is under the cursor, all unclickable images will be made clickable`
+  * The original global hotkey (<kbd>F4</kbd> by default) is now used to `cancel the click-through mode of the image under the cursor; if no image window is under the cursor, all unclickable images will be made clickable`
   * Accordingly, removed command line options `--click-through-toggle`, `--click-through-enable` and `--click-through-disable`, added `--no-click-through`
 * Option: Auto save all screenshots to a specified directory
 * Option: Page margin for text to image conversion [#359](https://github.com/liulex/Snipaste-Feedback/issues/359)
