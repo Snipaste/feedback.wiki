@@ -85,6 +85,7 @@ These are settings without user interface. Please use them with caution.
 
     ; Set the flush interval of logs (in seconds) (since v1.12)
     ; The default value is 0, which means it will automatically be flushed whenever it sees fit to achieve good performance
+    ; Note: When the log level is 'Debug', the flush interval is fixed to 1s. This setting has no effect.
 
 **flush_interval=2**
 
