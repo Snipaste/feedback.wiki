@@ -22,8 +22,8 @@ In other words, if Snipaste is not running, those options will be ignored.
     --snip-full                       Start snipping with the snipping area set to fullscreen
     --snip-last                       Start snipping with the snipping area being the same as
                                       the last successful snipping
-    --snip-whiteboard                 Enter whiteboard mode (Note: the toolbar will be
-                                      automatically hidden, press Space key if you need it)
+    --snip-whiteboard                 Enter whiteboard mode (Note: 'Esc to quit snipping' will be disabled;
+                                      the toolbar will be automatically hidden, press Space key if you need it)
     --snip-delay                      Start delayed snipping
     --snip-delay TIME                 Start snipping after TIME seconds
 
@@ -43,7 +43,7 @@ In other words, if Snipaste is not running, those options will be ignored.
     --images-show                     Show all image windows
     --images-hide                     Hide al image windows
     --switch-next                     Switch to the next image group
-    --switch GROUPNAME                Switch to the first group named GROUPNAME
+    --switch-to GROUPNAME             Switch to the first group named GROUPNAME (before v1.13, use --switch)
                                       (double quote the name if it contains any space)
     --no-click-through                Make all unclickable image windows clickable (since v1.12)
 
