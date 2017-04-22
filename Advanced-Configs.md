@@ -44,9 +44,9 @@ These are settings without user interface. Please use them with caution.
     ; If set to 100, the anchors will be automatically hidden when the width or height
     ; of the snipping area is larger than 100 pixels
     ; Use 0 to disable automatically hiding the anchors
-    ; The default value is 40 * DPI scale factor
+    ; The default value is 80 * DPI scale factor
 
-**anchors_threshold=40**
+**anchors_threshold=80**
 
     ; Do not omit sythesized key 'C' (since v1.8.4)
     ; Some of the dictionary programs sends synthesized Ctrl + C when mouse left button is released,
