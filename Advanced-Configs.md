@@ -98,12 +98,12 @@ These are settings without user interface. Please use them with caution.
 
 ## [Misc]
 
-    ; The error threshold for path simplification of the pencil tool (since 1.13)
+    ; The error tolerance for path simplification of the pencil tool (since 1.13)
     ; This value indicates the maximum distance (in pixels) that the simplified path
     ; is allowed to deviate from the original path
     ; The default value is 2.5 * DPI scale factor
 
-**path_simpliy_threshold=2.5**
+**path_simply_tolerance=2.5**
 
 ## [Log]
 
