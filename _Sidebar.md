@@ -26,7 +26,7 @@
 * English: [[FAQ]]
 * 简体中文：[[常见问题]]
 
-**Built-in Hotkeys**
+**Key Bindings**
 * English: [[Key Bindings]]
 * 简体中文：[[内置快捷键]]
 
