@@ -40,6 +40,14 @@ These are settings without user interface. Please use them with caution.
 
 ## [Snip]
 
+    ; The threshold to hide anchors automatically (since v1.13)
+    ; If set to 100, the anchors will be automatically hidden when the width or height
+    ; of the snipping area is larger than 100 pixels
+    ; Use 0 to disable automatically hiding the anchors
+    ; The default value is 40 * DPI scale factor
+
+**anchors_threshold=40**
+
     ; Do not omit sythesized key 'C' (since v1.8.4)
     ; Some of the dictionary programs sends synthesized Ctrl + C when mouse left button is released,
     ; so Snipaste needs to omit the synthesized 'C' to make snipping work properly.
@@ -61,7 +69,7 @@ These are settings without user interface. Please use them with caution.
     ; Use another interface element detection algorithm for the windows of specific programs (since 1.10.2)
     ; Detecting the interface elements of some programs may cause Snipaste to be unresponsive or even crash
     ; To avoid this, you can put their program names here, Snipaste will use another algorithm for them,
-    ; which is not likely to cause a crash, with the disadvantage of less detected elements
+    ; which is less likely to cause a crash, with the disadvantage of less detected elements
     ; Use comma to separate the program names
     ; Windows ONLY
 
@@ -76,6 +84,26 @@ These are settings without user interface. Please use them with caution.
 
 **fake_version=1.11.0**
 
+## [Hotkey2]
+
+    ; Exchange the functions of W A S D keys and arrow keys (since 1.13)
+    ; The default value is 'false', which means WASD keys are for moving the cursor,
+    ; and the arrow keys will move the snipping area or the image windows
+    ; If set to 'true', their functions will be changed
+    ; Note: Keys with modifiers are not affected,
+    ; i.e. 'Ctrl + →' (Exand to right border of the snipping area) is still 'Ctrl + →'
+    ; Valid values: true, false
+
+**exchange_wasd_and_arrow_keys=true**
+
+## [Misc]
+
+    ; The error threshold for path simplification of the pencil tool (since 1.13)
+    ; This value indicates the maximum distance (in pixels) that the simplified path
+    ; is allowed to deviate from the original path
+    ; The default value is 2.5 * DPI scale factor
+
+**path_simpliy_threshold=2.5**
 
 ## [Log]
 
