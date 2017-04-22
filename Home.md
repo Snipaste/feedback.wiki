@@ -1,7 +1,7 @@
 # Snipaste
 
 > Snipaste is not just a snipping tool. It can boost your productivity if you get used to its 'paste'!
-
+>
 > Snipaste 不只是截图，善用贴图功能将帮助你提升工作效率！
 
 ## Getting Started
