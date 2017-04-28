@@ -1,4 +1,48 @@
 ## v1.13 Beta1
+> Coming soon
+
+### New:
+* Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276) ❗
+* A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
+* When editing text, use <kbd>Mouse mid-button</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
+* A more convenient way to rotate the text
+  * **In the meantime, remove <kbd>Ctrl</kbd> + <kbd>Dragging corners</kbd> to rotate the text**
+* Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Snip/anchors_threshold
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): HotKey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/path_simply_tolerance [#371](https://github.com/liulex/Snipaste-Feedback/issues/371)
+* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--switch` renamed to `--switch-to`
+* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): use `--at` to specify the screen position for pinning the image
+
+### Improved:
+* Performance optimization
+* Update some icons
+* To avoid false operation, the short for click-through mode is changed to <kbd>X</kbd> double-tap (previously <kbd>X</kbd>)
+* Now you can tell whether you are in mosaic or Gaussian blur mode by the shape of the slider handle
+* Merge all the help docs to a single window
+* Let the shadow frame and thumbnail frame be detectable by snipping
+* The range of S, V, L, I in HSV, HSL, HSI is changed from [0, 255] to [0, 100] [#418](https://github.com/liulex/Snipaste-Feedback/issues/418) ❗
+* Scaling problem for some HiDPI settings [#372](https://github.com/liulex/Snipaste-Feedback/issues/372)
+* Automatically cancel annotations that are falsely added by double click [#383](https://github.com/liulex/Snipaste-Feedback/issues/383)
+* Allow to change the opacity of images when in thumbnail mode [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
+* 窗口选取状态时，使用 <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> 或 方向键 都能移动光标
+* 允许在编辑状态使用快捷键对截屏区域进行调整
+* When in window detection mode, use <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys alike can move the cursor
+* Allow adjusting the snipping area by hotkeys when in edit mode
+* Apply the opacity setting to the frame of thumbnail [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
+* Disable other global hotkeys when snipping
+* Disable '<kbd>Esc</kbd> to quit snipping' when in whiteboard mode
+* Resolve symbolic links when enforcing single instance application
+
+### Fixed:
+* Some crash bugs
+* Incorrect format when converting some HTML to images [#366](https://github.com/liulex/Snipaste-Feedback/issues/403) [#403](https://github.com/liulex/Snipaste-Feedback/issues/403)
+* When Cortana is active, the snipping window is below the taskbar
+* Incorrect toolbar position for some dual-screen settings
+* Possible incorrect image size when restoring the image windows
+* Some other minor bugs [#389](https://github.com/liulex/Snipaste-Feedback/issues/389)
+
+## v1.13 Beta1
 > 2017.04.22
 
 ### New:
