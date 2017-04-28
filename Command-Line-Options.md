@@ -30,17 +30,19 @@ In other words, if Snipaste is not running, those options will be ignored.
 # Paste Options
 
     --paste [--at X,Y]                Paste the clipboard content as an image window
-                                      Optionaly, you can use '--at X,Y' to specify the screen position,
-                                      e.g. '--paste --at 100,200' will paste the image at (100,200).
+                                      Optionally (since v1.13), you can use '--at X,Y' to specify to screen position of
+                                      the topleft corner of the image, e.g. '--paste --at 100,200' will
+                                      paste the image at (100,200).
                                       Note: no space is allowed before or after the comma.
-    --paste-text TEXT                 Treat TEXT as plain text and paste it to the screen
+    --paste-text TEXT [--at X,Y]     Treat TEXT as plain text and paste it to the screen
                                       (double quote the text if it contains any space)
-    --paste-html TEXT                 Treat TEXT as HTML and paste it to the screen
+    --paste-html TEXT [--at X,Y]                 Treat TEXT as HTML and paste it to the screen
                                       (double quote the text if it contains any space)
     --paste-files FILE1 FILE2 ...     Paste image file FILE1, FILE2... to the screen
+      [--at X,Y]
     --paste-files FOLDER1 FILE1       Paste image file FILE1, FILE2, FILE3... to the screen 
       FILE2 FOLDER2 FILE3 ...         If FILE1 is a relative path, then it it relative to
-                                      FOLDER1, while FILE3 is relative to FOLDER2.
+      [--at X,Y]                      FOLDER1, while FILE3 is relative to FOLDER2.
                                       A FOLDER path should end with '/' or '\'.
     --images-toggle                   Show/Hide all image windows
     --images-show                     Show all image windows
