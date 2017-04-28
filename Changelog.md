@@ -1,4 +1,4 @@
-## v1.13 Beta1
+## v1.13
 > Coming soon
 
 ### New:
