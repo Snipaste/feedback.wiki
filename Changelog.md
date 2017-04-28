@@ -25,8 +25,6 @@
 * Scaling problem for some HiDPI settings [#372](https://github.com/liulex/Snipaste-Feedback/issues/372)
 * Automatically cancel annotations that are falsely added by double click [#383](https://github.com/liulex/Snipaste-Feedback/issues/383)
 * Allow to change the opacity of images when in thumbnail mode [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
-* 窗口选取状态时，使用 <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> 或 方向键 都能移动光标
-* 允许在编辑状态使用快捷键对截屏区域进行调整
 * When in window detection mode, use <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys alike can move the cursor
 * Allow adjusting the snipping area by hotkeys when in edit mode
 * Apply the opacity setting to the frame of thumbnail [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
