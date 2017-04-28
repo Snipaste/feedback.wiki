@@ -2,7 +2,7 @@
 > Coming soon
 
 ### New:
-* Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
+* **Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd>** [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
 * A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
 * When editing text, use <kbd>Mouse mid-button</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
 * A more convenient way to rotate the text
