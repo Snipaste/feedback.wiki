@@ -9,8 +9,8 @@
   * **In the meantime, remove <kbd>Ctrl</kbd> + <kbd>Dragging corners</kbd> to rotate the text**
 * Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Snip/anchors_threshold
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): HotKey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/path_simply_tolerance [#371](https://github.com/liulex/Snipaste-Feedback/issues/371)
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/path_simplify_tolerance [#371](https://github.com/liulex/Snipaste-Feedback/issues/371)
 * [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--switch` renamed to `--switch-to`
 * [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): use `--at` to specify the screen position for pinning the image
 
@@ -49,7 +49,7 @@
 * When editing text, use <kbd>Mouse mid-button</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
 * Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Snip/anchors_threshold
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): HotKey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/path_simply_tolerance [#371](https://github.com/liulex/Snipaste-Feedback/issues/371)
 * [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--switch` renamed to `--switch-to`
 
