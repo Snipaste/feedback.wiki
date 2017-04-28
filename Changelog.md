@@ -2,7 +2,7 @@
 > Coming soon
 
 ### New:
-* Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276) ❗
+* Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
 * A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
 * When editing text, use <kbd>Mouse mid-button</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
 * A more convenient way to rotate the text
@@ -21,7 +21,7 @@
 * Now you can tell whether you are in mosaic or Gaussian blur mode by the shape of the slider handle
 * Merge all the help docs to a single window
 * Let the shadow frame and thumbnail frame be detectable by snipping
-* The range of S, V, L, I in HSV, HSL, HSI is changed from [0, 255] to [0, 100] [#418](https://github.com/liulex/Snipaste-Feedback/issues/418) ❗
+* The range of S, V, L, I in HSV, HSL, HSI is changed from [0, 255] to [0, 100] [#418](https://github.com/liulex/Snipaste-Feedback/issues/418)
 * Scaling problem for some HiDPI settings [#372](https://github.com/liulex/Snipaste-Feedback/issues/372)
 * Automatically cancel annotations that are falsely added by double click [#383](https://github.com/liulex/Snipaste-Feedback/issues/383)
 * Allow to change the opacity of images when in thumbnail mode [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
