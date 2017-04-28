@@ -103,7 +103,7 @@ These are settings without user interface. Please use them with caution.
     ; is allowed to deviate from the original path
     ; The default value is 2.5 * DPI scale factor
 
-**path_simply_tolerance=2.5**
+**path_simplify_tolerance=2.5**
 
 ## [Log]
 
