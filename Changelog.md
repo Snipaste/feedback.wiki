@@ -7,6 +7,7 @@
 * A more convenient way to rotate the text
   * **In the meantime, remove <kbd>Ctrl</kbd> + <kbd>Dragging corners</kbd> to rotate the text**
 * When editing text, use <kbd>Mouse mid-click</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
+* Global hotkey: snip and copy (defualt <kbd>Ctrl</kbd> + <kbd>F1</kbd>)
 * Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Snip/anchors_threshold
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
