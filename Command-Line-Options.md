@@ -36,7 +36,7 @@ In other words, if Snipaste is not running, those options will be ignored.
                                       Note: no space is allowed before or after the comma.
     --paste-text TEXT [--at X,Y]      Treat TEXT as plain text and paste it to the screen
                                       (double quote the text if it contains any space)
-    --paste-html TEXT [--at X,Y]                 Treat TEXT as HTML and paste it to the screen
+    --paste-html TEXT [--at X,Y]      Treat TEXT as HTML and paste it to the screen
                                       (double quote the text if it contains any space)
     --paste-files FILE1 FILE2 ...     Paste image file FILE1, FILE2... to the screen
       [--at X,Y]
