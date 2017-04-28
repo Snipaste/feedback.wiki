@@ -17,7 +17,7 @@
 ### Improved:
 * Performance optimization
 * Update some icons
-* To avoid false operation, the short for click-through mode is changed to <kbd>X</kbd> double-tap (previously <kbd>X</kbd>)
+* To avoid false operation, the shortcut for click-through mode is changed to <kbd>X</kbd> double-tap (previously <kbd>X</kbd>)
 * Now you can tell whether you are in mosaic or Gaussian blur mode by the shape of the slider handle
 * Merge all the help docs to a single window
 * Let the shadow frame and thumbnail frame be detectable by snipping
