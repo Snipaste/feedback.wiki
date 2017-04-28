@@ -29,7 +29,10 @@ In other words, if Snipaste is not running, those options will be ignored.
 
 # Paste Options
 
-    --paste                           Paste the clipboard content as an image window
+    --paste [--at X,Y]                Paste the clipboard content as an image window
+                                      Optionaly, you can use '--at X,Y' to specify the screen position,
+                                      e.g. '--paste --at 100,200' will paste the image at (100,200).
+                                      Note: no space is allowed before or after the comma.
     --paste-text TEXT                 Treat TEXT as plain text and paste it to the screen
                                       (double quote the text if it contains any space)
     --paste-html TEXT                 Treat TEXT as HTML and paste it to the screen
