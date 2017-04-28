@@ -4,7 +4,7 @@
 ### New:
 * **Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd>** [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
 * A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
-* When editing text, use <kbd>Mouse mid-button</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
+* When editing text, use <kbd>Mouse mid-click</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
 * A more convenient way to rotate the text
   * **In the meantime, remove <kbd>Ctrl</kbd> + <kbd>Dragging corners</kbd> to rotate the text**
 * Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
@@ -46,7 +46,7 @@
 ### New:
 * Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276) ❗
 * A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
-* When editing text, use <kbd>Mouse mid-button</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
+* When editing text, use <kbd>Mouse mid-click</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
 * Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Snip/anchors_threshold
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
