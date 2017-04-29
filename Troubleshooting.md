@@ -45,8 +45,12 @@
 
 ### The code has syntax highlight in the code editor, but after pasted by Snipaste, the syntax highlight is lost in the image window
 * It is because the code you copied is pure text and not in HTML format.
-* If you want the text be syntax highlighted, please use code editors that support HTML copy.
- * I personally recommend using Visual Studio. With "Productivity Power Tools" extension installed and the extension's "HTML Copy" feature enabled, the pasted image shall be rendered the same as the editor.
+* If you want the text be syntax highlighted, please use code editors that support HTML copy, such as:
+  * Visual Studio
+    * Need `Productivity Power Tools` extension and enable its `HTML Copy` feature
+  * Visual Studio Code
+  * IntelliJ IDEA
+  * …… (If you know any other well supported editors, please tell me)
 
 ### The image window cannot be moved across the top border of the screen
  * `System Properties` - `Advanced` - `Performance settings` - `Visual effects` - Check `Show window contents while window dragging` - `OK`
