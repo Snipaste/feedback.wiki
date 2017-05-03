@@ -2,7 +2,7 @@
 > 2017.05.04
 
 ### New:
-* **Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd>** [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
+* **Adjust pen width continuously:** <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
 * A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
 * A more convenient way to rotate the text
   * **In the meantime, remove <kbd>Ctrl</kbd> + <kbd>Dragging corners</kbd> to rotate the text**
@@ -13,7 +13,7 @@
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
 * [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/path_simplify_tolerance [#371](https://github.com/liulex/Snipaste-Feedback/issues/371)
 * [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--switch` renamed to `--switch-to`
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): use `--at` to specify the screen position for pinning the image
+* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): Use `--at` to specify the screen position for pinning the image
 
 ### Improved:
 * Performance optimization
