@@ -1,5 +1,5 @@
 ## v1.13
-> Coming soon
+> 2017.05.04
 
 ### New:
 * **Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd>** [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
@@ -40,41 +40,6 @@
 * Incorrect toolbar position for some dual-screen settings
 * Possible incorrect image size when restoring the image windows
 * Some other minor bugs [#389](https://github.com/liulex/Snipaste-Feedback/issues/389)
-
-## v1.13 Beta1
-> 2017.04.22
-
-### New:
-* Adjust pen width continuously: <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276) ❗
-* A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
-* When editing text, use <kbd>Mouse mid-click</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
-* Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Snip/anchors_threshold
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/path_simply_tolerance [#371](https://github.com/liulex/Snipaste-Feedback/issues/371)
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--switch` renamed to `--switch-to`
-
-### Fixed:
-* Some crash bugs
-* Incorrect format when converting some HTML to images [#366](https://github.com/liulex/Snipaste-Feedback/issues/403) [#403](https://github.com/liulex/Snipaste-Feedback/issues/403)
-* Possible incorrect image size when restoring the image windows
-* Some other minor bugs [#389](https://github.com/liulex/Snipaste-Feedback/issues/389)
-
-### Improved:
-* Performance optimization
-* Update some icons
-* Now you can tell whether you are in mosaic or Gaussian blur mode by the shape of the slider handle ❤
-* Merge all the help docs to a single window
-* Let the shadow frame and thumbnail frame be detectable by snipping
-* The range of S, V, L, I in HSV, HSL, HSI is changed from [0, 255] to [0, 100] [#418](https://github.com/liulex/Snipaste-Feedback/issues/418) ❗
-* Scaling problem for some HiDPI settings [#372](https://github.com/liulex/Snipaste-Feedback/issues/372)
-* Automatically cancel annotations that are falsely added by double click [#383](https://github.com/liulex/Snipaste-Feedback/issues/383)
-* Allow to change the opacity of images when in thumbnail mode [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
-* Apply the opacity setting to the frame of thumbnail [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
-* Disable other global hotkeys when snipping
-* Disable '<kbd>Esc</kbd> to quit snipping' when in whiteboard mode
-* Resolve symbolic links when enforcing single instance application
-
 
 ## v1.12
 > 2017.03.09
