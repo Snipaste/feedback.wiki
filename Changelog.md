@@ -1,5 +1,5 @@
 ## v1.13
-> 2017.05.04
+> 2017.05.??
 
 ### New:
 * **Adjust pen width continuously:** <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
