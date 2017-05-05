@@ -4,7 +4,7 @@ These are settings without user interface. Please use them with caution.
 
 1. Close Snipaste.
 1. Open config.ini with any text editor.
-1. Add corresponding lines of settings under the correct group (the name in between square brackets).
+1. Add corresponding lines of settings under *the correct group* (the name in between square brackets).
    * Note: Text behind the semicolon is only comments.
 1. Save and close config.ini.
 1. Open Snipaste.
