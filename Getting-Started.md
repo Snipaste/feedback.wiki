@@ -105,7 +105,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * <kbd>Ctrl</kbd> + <kbd>+</kbd> <kbd>-</kbd>
 
 #### Make the image unclickable (mouse click-through)
-* Press <kbd>X</kbd> after the image is activated (since v1.12)
+* Double tap <kbd>X</kbd> on the image window (since v1.13)
 * Use <kbd>F4</kbd> (default) to make the image under the cursor clickable again
  * If no image window is under the cursor, all unclickable images will be made clickable
 
