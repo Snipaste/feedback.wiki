@@ -2,7 +2,7 @@
 > 2017.05.07
 
 ### Fixed:
-* The help dialog becomes invisible uder some conditions
+* The help dialog becomes invisible under some conditions
 * The anchors are not repainted correctly under some conditions
 * The cursor shapes when hovering on finished text annotation [#442](https://github.com/liulex/Snipaste-Feedback/issues/442)
 
