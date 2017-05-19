@@ -104,20 +104,6 @@ These are settings without user interface. Please use them with caution.
 
 **exchange_wasd_and_arrow_keys=true**
 
-## [Misc]
-
-    ; Use uppercase letters for Hex colors (since 1.13.2）
-    ; Valid vaules：true, false
-
-**uppercase_hex_color=true**
-
-    ; The error tolerance for path simplification of the pencil tool (since 1.13)
-    ; This value indicates the maximum distance (in pixels) that the simplified path
-    ; is allowed to deviate from the original path
-    ; The default value is 2.5 * DPI scale factor
-
-**path_simplify_tolerance=2.5**
-
 ## [Log]
 
     ; Specify the log file name (since v1.12)
@@ -140,3 +126,17 @@ These are settings without user interface. Please use them with caution.
     ; The default value is 2.0 (MB)
 
 **rotate_size_mb=2.0**
+
+## [Misc]
+
+    ; Use uppercase letters for Hex colors (since 1.13.2）
+    ; Valid vaules：true, false
+
+**uppercase_hex_color=true**
+
+    ; The error tolerance for path simplification of the pencil tool (since 1.13)
+    ; This value indicates the maximum distance (in pixels) that the simplified path
+    ; is allowed to deviate from the original path
+    ; The default value is 2.5 * DPI scale factor
+
+**path_simplify_tolerance=2.5**
