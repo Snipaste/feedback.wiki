@@ -12,7 +12,7 @@ These are settings without user interface. Please use them with caution.
 
 ## [General]
 
-    ; Set the history directory (since 1.8.2)
+    ; Set the history directory (since v1.8.2)
     ; Snipaste will not create the folder for you. Please make sure it exists, otherwise "./history" will be used
     ; Slash should be / or \\
     ; No need to use quotes if there exists spaces in the path; do not support non-English characters
@@ -26,7 +26,7 @@ These are settings without user interface. Please use them with caution.
 
 **history_dir=c:/abc**
 
-    ; Hide the tray icon (since 1.8)
+    ; Hide the tray icon (since v1.8)
     ; After hidden, if you want to open the Preferences Dialog, just press Ctrl + Shift + P on the image window
     ; Valid vaules: true, false
 
@@ -57,7 +57,7 @@ These are settings without user interface. Please use them with caution.
 
 **do_not_omit_synthesized_c=true**
 
-    ; Exclude the windows of specific programs from window detection (since 1.10.2)
+    ; Exclude the windows of specific programs from window detection (since v1.10.2)
     ; For example, when we use LICEcap for screen recording, the window of LICEcap will be detected and
     ; prevents Snipaste from detecting the window / interface elements beneath the LICEcap window.
     ; You can append 'licecap.exe' (case-insensitive) here to avoid the situation
@@ -94,7 +94,7 @@ These are settings without user interface. Please use them with caution.
 
 ## [Hotkey2]
 
-    ; Exchange the functions of W A S D keys and arrow keys (since 1.13)
+    ; Exchange the functions of W A S D keys and arrow keys (since v1.13)
     ; The default value is 'false', which means WASD keys are for moving the cursor,
     ; and the arrow keys will move the snipping area or the image windows
     ; If set to 'true', their functions will be changed
@@ -129,7 +129,7 @@ These are settings without user interface. Please use them with caution.
 
 ## [Misc]
 
-    ; Use uppercase letters for Hex colors (since 1.13.2）
+    ; Use uppercase letters for Hex colors (since v1.13.2）
     ; Valid vaules：true, false
 
 **uppercase_hex_color=true**
