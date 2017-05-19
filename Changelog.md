@@ -5,8 +5,8 @@
 * Use the arrow keys to move the annotations
 * Crash dump
 * New log level: Trace
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Paste/force_html_wrap
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/uppercase_hex_color
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Paste/force_html_wrap
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/uppercase_hex_color
 
 ### Fixed:
 * Some bugs that cause crashes and many other minor bugs
@@ -17,7 +17,7 @@
 ### Fixed:
 * The help dialog becomes invisible under some conditions
 * The anchors are not repainted correctly under some conditions
-* The cursor shapes when hovering on finished text annotation [#442](https://github.com/liulex/Snipaste-Feedback/issues/442)
+* The cursor shapes when hovering on finished text annotation [#442](https://github.com/Snipaste/feedback/issues/442)
 
 ### Improved:
 * Update some translations
@@ -26,18 +26,18 @@
 > 2017.05.05
 
 ### New:
-* **Adjust pen width continuously:** <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/liulex/Snipaste-Feedback/issues/276)
-* A new way to switch between image groups [#390](https://github.com/liulex/Snipaste-Feedback/issues/390)
+* **Adjust pen width continuously:** <kbd>Mouse scroll</kbD> or <kbd>1</kbd> / <kbd>2</kbd> [#276](https://github.com/Snipaste/feedback/issues/276)
+* A new way to switch between image groups [#390](https://github.com/Snipaste/feedback/issues/390)
 * A more convenient way to rotate the text
   * **In the meantime, remove <kbd>Ctrl</kbd> + <kbd>Dragging corners</kbd> to rotate the text**
-* When editing text, use <kbd>Mouse mid-click</kbd> to paste [#410](https://github.com/liulex/Snipaste-Feedback/issues/410)
+* When editing text, use <kbd>Mouse mid-click</kbd> to paste [#410](https://github.com/Snipaste/feedback/issues/410)
 * **Global hotkey: snip and copy (default <kbd>Ctrl</kbd> + <kbd>F1</kbd>)**
-* Option: Anchors for snipping area [#391](https://github.com/liulex/Snipaste-Feedback/issues/391)
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Snip/anchors_threshold
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/liulex/Snipaste-Feedback/issues/417)
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/path_simplify_tolerance [#371](https://github.com/liulex/Snipaste-Feedback/issues/371)
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--switch` renamed to `--switch-to`
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): Use `--at` to specify the screen position for pinning the image
+* Option: Anchors for snipping area [#391](https://github.com/Snipaste/feedback/issues/391)
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Snip/anchors_threshold
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Hotkey2/exchange_wasd_and_arrow_keys [#417](https://github.com/Snipaste/feedback/issues/417)
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/path_simplify_tolerance [#371](https://github.com/Snipaste/feedback/issues/371)
+* [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): `--switch` renamed to `--switch-to`
+* [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): Use `--at` to specify the screen position for pinning the image
 
 ### Improved:
 * Performance optimization
@@ -46,24 +46,24 @@
 * Now you can tell whether you are in mosaic or Gaussian blur mode by the shape of the slider handle
 * Merge all the help docs to a single window
 * Let the shadow frame and thumbnail frame be detectable by snipping
-* The range of S, V, L, I in HSV, HSL, HSI is changed from [0, 255] to [0, 100] [#418](https://github.com/liulex/Snipaste-Feedback/issues/418)
-* Scaling problem for some HiDPI settings [#372](https://github.com/liulex/Snipaste-Feedback/issues/372)
-* Automatically cancel annotations that are falsely added by double click [#383](https://github.com/liulex/Snipaste-Feedback/issues/383)
-* Allow to change the opacity of images when in thumbnail mode [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
+* The range of S, V, L, I in HSV, HSL, HSI is changed from [0, 255] to [0, 100] [#418](https://github.com/Snipaste/feedback/issues/418)
+* Scaling problem for some HiDPI settings [#372](https://github.com/Snipaste/feedback/issues/372)
+* Automatically cancel annotations that are falsely added by double click [#383](https://github.com/Snipaste/feedback/issues/383)
+* Allow to change the opacity of images when in thumbnail mode [#425](https://github.com/Snipaste/feedback/issues/425)
 * When in window/element detection mode, use <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys alike can move the cursor
 * Allow adjusting the snipping area by hotkeys when in edit mode
-* Apply the opacity setting to the frame of thumbnail [#425](https://github.com/liulex/Snipaste-Feedback/issues/425)
+* Apply the opacity setting to the frame of thumbnail [#425](https://github.com/Snipaste/feedback/issues/425)
 * Disable other global hotkeys when snipping
 * Disable '<kbd>Esc</kbd> to quit snipping' when in whiteboard mode
 * Resolve symbolic links when enforcing single instance application
 
 ### Fixed:
 * Some crash bugs
-* Incorrect format when converting some HTML to images [#366](https://github.com/liulex/Snipaste-Feedback/issues/403) [#403](https://github.com/liulex/Snipaste-Feedback/issues/403)
+* Incorrect format when converting some HTML to images [#366](https://github.com/Snipaste/feedback/issues/403) [#403](https://github.com/Snipaste/feedback/issues/403)
 * When Cortana is active, the snipping window is below the taskbar
 * Incorrect toolbar position for some dual-screen settings
 * Possible incorrect image size when restoring the image windows
-* Some other minor bugs [#389](https://github.com/liulex/Snipaste-Feedback/issues/389)
+* Some other minor bugs [#389](https://github.com/Snipaste/feedback/issues/389)
 
 ## v1.12
 > 2017.03.09
@@ -74,28 +74,28 @@
   * The original global hotkey (<kbd>F4</kbd> by default) is now used to `cancel the click-through mode of the image under the cursor; if no image window is under the cursor, all unclickable images will be made clickable`
   * Accordingly, removed command line options `--click-through-toggle`, `--click-through-enable` and `--click-through-disable`, added `--no-click-through`
 * Option: Auto save all screenshots to a specified directory
-* Option: Page margin for text to image conversion [#359](https://github.com/liulex/Snipaste-Feedback/issues/359)
+* Option: Page margin for text to image conversion [#359](https://github.com/Snipaste/feedback/issues/359)
 * Option: Log level
   * Not including the XP version
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): --config
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Update/fake_version
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Log/file, Log/flush_interval, Log/rotate, Log/rotate_size_mb
+* [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): --config
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Update/fake_version
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Log/file, Log/flush_interval, Log/rotate, Log/rotate_size_mb
 * French translation (thanks to **rico-sos**)
 
 ### Fixed:
 * Unchecking the option "Quit snipping if any other window is activated" has no effect
-* Interaction bugs when making some annotations [#351](https://github.com/liulex/Snipaste-Feedback/issues/351)
-* When Snipaste is inside a sync folder of Dropbox, online updater may fail [#333](https://github.com/liulex/Snipaste-Feedback/issues/333)
+* Interaction bugs when making some annotations [#351](https://github.com/Snipaste/feedback/issues/351)
+* When Snipaste is inside a sync folder of Dropbox, online updater may fail [#333](https://github.com/Snipaste/feedback/issues/333)
 * Flipping the image window does not affect the existing annotations
-* Too much space for an empty line when converting HTML to image [#366](https://github.com/liulex/Snipaste-Feedback/issues/366)
+* Too much space for an empty line when converting HTML to image [#366](https://github.com/Snipaste/feedback/issues/366)
 * Possible incorrect font used when converting HTML to image
-* Incorrect cursor used under certain conditions  [#363](https://github.com/liulex/Snipaste-Feedback/issues/363)
+* Incorrect cursor used under certain conditions  [#363](https://github.com/Snipaste/feedback/issues/363)
 
 ### Improved:
-* Improved the image quality of JPG under default settings [#311](https://github.com/liulex/Snipaste-Feedback/issues/311)
+* Improved the image quality of JPG under default settings [#311](https://github.com/Snipaste/feedback/issues/311)
 * Now you can press the global hotkey of pasting when snipping
-* Support environment variables in paths (Quick Save / Auto Save) [#367](https://github.com/liulex/Snipaste-Feedback/issues/367)
-* Updated the cursor shapes of some annotations [#352](https://github.com/liulex/Snipaste-Feedback/issues/352)
+* Support environment variables in paths (Quick Save / Auto Save) [#367](https://github.com/Snipaste/feedback/issues/367)
+* Updated the cursor shapes of some annotations [#352](https://github.com/Snipaste/feedback/issues/352)
 * Auto acceleration when holding <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> for cursor moving
 * Support <kbd>Ctrl</kbd> + <kbd>V</kbd> on image windows
 * Added "Restart" entry in the enhanced tray menu
@@ -109,18 +109,18 @@
 > 2017.01.27
 
 ### New:
-* [FAQ](https://github.com/liulex/Snipaste-Feedback/wiki/FAQ)
+* [FAQ](https://github.com/Snipaste/feedback/wiki/FAQ)
 * Vietnamese translation (thanks to **evildeepblue**)
 
 ### Fixed:
-* Rendering error when "Auto detect widnows" is disabled [#317](https://github.com/liulex/Snipaste-Feedback/issues/317)
+* Rendering error when "Auto detect widnows" is disabled [#317](https://github.com/Snipaste/feedback/issues/317)
 * Some minor bugs
 
 ## v1.11.2
 > 2017.01.17
 
 ### Fixed:
-* Sometimes the updater dialog does not appear when an update is available [#298](https://github.com/liulex/Snipaste-Feedback/issues/298)
+* Sometimes the updater dialog does not appear when an update is available [#298](https://github.com/Snipaste/feedback/issues/298)
 
 ## v1.11.1
 > 2017.01.15
@@ -134,11 +134,11 @@
 * Possible restart failure after version update, when startup as admin (thanks to **Fubuki**)
 * Short-time interface freeze when checking for update for the first time since launched
 * Text of some widgets in the Preferences Dialog is not updated after switching languages
-* Problems on the image borders after mirroring the image [#248](https://github.com/liulex/Snipaste-Feedback/issues/248)
+* Problems on the image borders after mirroring the image [#248](https://github.com/Snipaste/feedback/issues/248)
 
 ### Improved:
 * Faster response for the first snipping since launched
-* Instant response for moving the image window by holding the mouse left button and pressing <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> [#315](https://github.com/liulex/Snipaste-Feedback/issues/315)
+* Instant response for moving the image window by holding the mouse left button and pressing <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> [#315](https://github.com/Snipaste/feedback/issues/315)
   * Note: this operation has problems on Windows XP
 * Translated the color dialog, font dialog, etc.
 * Improvements to many details :)
@@ -148,21 +148,21 @@
 > 2017.01.01
 
 ### New:
-* Remember more than one snipped area [#249](https://github.com/liulex/Snipaste-Feedback/issues/249)
+* Remember more than one snipped area [#249](https://github.com/Snipaste/feedback/issues/249)
   * Switch between them by pressing multiple times of <kbd>R</kbd> or <kbd>Shift</kbd> + <kbd>R</kbd>
   * The number is the same as the max number of history snipping records
 * Add an alternative update feed source
 * Add a "Recheck" button in the updater dialog
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--snip-whiteboard` whiteboard mode
+* [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): `--snip-whiteboard` whiteboard mode
 * Option: Customize the action of <kbd>Enter</kbd> for snipping
-* Option: Zoom at mouse cursor [#277](https://github.com/liulex/Snipaste-Feedback/issues/277)
-* Option: 'Reset image' also works in thumbnail mode [#280](https://github.com/liulex/Snipaste-Feedback/issues/280)
+* Option: Zoom at mouse cursor [#277](https://github.com/Snipaste/feedback/issues/277)
+* Option: 'Reset image' also works in thumbnail mode [#280](https://github.com/Snipaste/feedback/issues/280)
 * Option: Preserve the original image window for drag-and-drop
 * Dutch translation (thanks to **Stephan Paternotte**)
 
 ### Fixed:
-* Detecting elements in Nsight causes its crash [#290](https://github.com/liulex/Snipaste-Feedback/issues/290)
-* Under certain conditions, the <kbd>Win</kbd> key is not unhooked after snipping is finished [#272](https://github.com/liulex/Snipaste-Feedback/issues/272)
+* Detecting elements in Nsight causes its crash [#290](https://github.com/Snipaste/feedback/issues/290)
+* Under certain conditions, the <kbd>Win</kbd> key is not unhooked after snipping is finished [#272](https://github.com/Snipaste/feedback/issues/272)
 * The first press of <kbd>Tab</kbd> has no effect
 * Some logical errors when checking for updates
 
@@ -178,9 +178,9 @@
 * Add HSV and HSI to the color card
 
 ### Fixed:
-* Text copied from Chrome has rendering problems after pasted to the text edit [#257](https://github.com/liulex/Snipaste-Feedback/issues/257)
-* Text copied from Android Studio loses its format after converted to an image [#266](https://github.com/liulex/Snipaste-Feedback/issues/266)
-* Cannot capture topmost windows if Snipaste is started under some special conditions [#269](https://github.com/liulex/Snipaste-Feedback/issues/269)
+* Text copied from Chrome has rendering problems after pasted to the text edit [#257](https://github.com/Snipaste/feedback/issues/257)
+* Text copied from Android Studio loses its format after converted to an image [#266](https://github.com/Snipaste/feedback/issues/266)
+* Cannot capture topmost windows if Snipaste is started under some special conditions [#269](https://github.com/Snipaste/feedback/issues/269)
 * Sometimes the z-orders of image windows are not correctly restored
 
 ### Improved:
@@ -190,8 +190,8 @@
 > 2016.12.05
 
 ### Fixed:
-* Adding/Removing screens is not detected under some conditions [#233](https://github.com/liulex/Snipaste-Feedback/issues/233)
-* Drag-and-drop operation for GIF files [#260](https://github.com/liulex/Snipaste-Feedback/issues/260)
+* Adding/Removing screens is not detected under some conditions [#233](https://github.com/Snipaste/feedback/issues/233)
+* Drag-and-drop operation for GIF files [#260](https://github.com/Snipaste/feedback/issues/260)
 * Missing magnifier under some conditions
 * Infinite update notification under some conditions
 
@@ -206,7 +206,7 @@
 * When the system setting "Show indow contents while dragging" is not enabled, the image windows cannot be moved
 * Cannot copy the text from a pasted file path
 * Hold <kbd>Shift</kbd> and drag the anchor of line shapes has no shifted effect
-* [#253](https://github.com/liulex/Snipaste-Feedback/issues/253)
+* [#253](https://github.com/Snipaste/feedback/issues/253)
 
 ### Improved:
 * Cancel the moving operation for pencil / mosaic / eraser, to avoid unintended moving for continuous drawing
@@ -217,15 +217,15 @@
 ### New:
 * Easy text re-edit
 * Allow to move shapes as a whole, including line strip / pencil / mosaic / eraser
-* Hold <kbd>Mouse left button</kbd> + <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to move the image window by pixel [#211](https://github.com/liulex/Snipaste-Feedback/issues/211)
-* [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options): `--paste-files` accepts directories now
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): snip/exclude_from_detection
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): snip/crashes
+* Hold <kbd>Mouse left button</kbd> + <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to move the image window by pixel [#211](https://github.com/Snipaste/feedback/issues/211)
+* [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): `--paste-files` accepts directories now
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): snip/exclude_from_detection
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): snip/crashes
 
 ### Fixed:
-* After startup on system boot, a manual update check will cause the Preferences Dialog unresponsive [#242](https://github.com/liulex/Snipaste-Feedback/issues/242)
-* If elevated, Snipaste cannot respond to command line options [#240](https://github.com/liulex/Snipaste-Feedback/issues/240)
-* Window detection is not working if snipping is started under some special condition [#123](https://github.com/liulex/Snipaste-Feedback/issues/123)
+* After startup on system boot, a manual update check will cause the Preferences Dialog unresponsive [#242](https://github.com/Snipaste/feedback/issues/242)
+* If elevated, Snipaste cannot respond to command line options [#240](https://github.com/Snipaste/feedback/issues/240)
+* Window detection is not working if snipping is started under some special condition [#123](https://github.com/Snipaste/feedback/issues/123)
 
 ### Improved:
 * Various details improvement
@@ -242,14 +242,14 @@
 > 2016.11.22
 
 ### New:
-* Support [Command Line Options](https://github.com/liulex/Snipaste-Feedback/wiki/Command-Line-Options)
-* When snipping, allow to adjust the snipping area when in edit mode [#211](https://github.com/liulex/Snipaste-Feedback/issues/211)
+* Support [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options)
+* When snipping, allow to adjust the snipping area when in edit mode [#211](https://github.com/Snipaste/feedback/issues/211)
 * All edit shapes now support <kbd>Shift</kbd> toggling
 * "Line strip" now has a "Line" mode: click and hold <kbd>Mouse left button</kbd>, then move the mouse to draw a single line
 * "Help" menu in the tray menu
 * Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> on the image window to directly copy the plain text (if this image is converted from text)
-* Click the balloon after a Quick Save to reveal the file in Windows Explorer [#220](https://github.com/liulex/Snipaste-Feedback/issues/220)
-* "Show in folder" action in the context menu of image window [#223](https://github.com/liulex/Snipaste-Feedback/issues/223)
+* Click the balloon after a Quick Save to reveal the file in Windows Explorer [#220](https://github.com/Snipaste/feedback/issues/220)
+* "Show in folder" action in the context menu of image window [#223](https://github.com/Snipaste/feedback/issues/223)
 * Option: Startup as admin on system boot
   * So that you can use hotkeys even if the active window is run as admin
 * Option: Proxy server settings
@@ -267,8 +267,8 @@
 * Better adjustment strategy for the position of the resolution label when snipping
 
 ### Fixed:
-* In the enhanced tray menu, "Show/Hide all images" performs an incorrect action [#202](https://github.com/liulex/Snipaste-Feedback/issues/202)
-* Fast switching between image groups may cause no new images can be pasted [#199](https://github.com/liulex/Snipaste-Feedback/issues/199)
+* In the enhanced tray menu, "Show/Hide all images" performs an incorrect action [#202](https://github.com/Snipaste/feedback/issues/202)
+* Fast switching between image groups may cause no new images can be pasted [#199](https://github.com/Snipaste/feedback/issues/199)
 * Many minor bugs
 
 ## v1.9.2
@@ -301,10 +301,10 @@
 
 ### New:
 
-* Allow to customize the pattern of image file names [#98](https://github.com/liulex/Snipaste-Feedback/issues/98)
-* Delayed snip [#181](https://github.com/liulex/Snipaste-Feedback/issues/181)
-* When the magnifier is visible, press <kbd>Shift</kbd> to toggle the color formats [#187](https://github.com/liulex/Snipaste-Feedback/issues/187)
-* When dragging to resize the snipping area, hold <kbd>Space</kbd> to move the area [#192](https://github.com/liulex/Snipaste-Feedback/issues/192)
+* Allow to customize the pattern of image file names [#98](https://github.com/Snipaste/feedback/issues/98)
+* Delayed snip [#181](https://github.com/Snipaste/feedback/issues/181)
+* When the magnifier is visible, press <kbd>Shift</kbd> to toggle the color formats [#187](https://github.com/Snipaste/feedback/issues/187)
+* When dragging to resize the snipping area, hold <kbd>Space</kbd> to move the area [#192](https://github.com/Snipaste/feedback/issues/192)
 * Brazilian Portuguese translation（thanks to **Igor Rückert**）
 * Polish translation（thanks to **Wirus deleted my username**）
 
@@ -375,8 +375,8 @@
 * Option: Customize the output image quality
 * The Internal Hotkeys Dialog is updated and added with a 'Copy' button
 * Press Ctrl+Shift+P on an image window to open the Preferences Dialog
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): General/high_process_priority
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): snip/do_not_omit_synthesized_c
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): General/high_process_priority
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): snip/do_not_omit_synthesized_c
 * Japanese translation (Thanks to **鳳凰院カミ**)
 
 ### Fixed:
@@ -408,7 +408,7 @@
 
 ### New:
 
-* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): General/history_dir 
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): General/history_dir 
 
 ### Fixed:
 
@@ -498,31 +498,31 @@
 * Press <kbd>3</kbd> <kbd>4</kbd> to flip the image on an image window
 * Option: General: Enhanced tray menu
 * Option: Snip: Capture the cursor (You can also press <kbd>`</kbd> to toggle when you are snipping)
-* Option: Snip: Pin to screen by clicking the mid-button [#63](https://github.com/liulex/Snipaste-Feedback/issues/63)
-* Option: Snip & Paste: Copy as Windows Bitmap [#20](https://github.com/liulex/Snipaste-Feedback/issues/20)
+* Option: Snip: Pin to screen by clicking the mid-button [#63](https://github.com/Snipaste/feedback/issues/63)
+* Option: Snip & Paste: Copy as Windows Bitmap [#20](https://github.com/Snipaste/feedback/issues/20)
   * If you cannot paste the image into some apps (like Skype and UWP Wechat), check it. But in the meantime the alpha channel is lost
 * Option: Snip: Border width
 * Option: Snip: Show mask in the magnifier
 * Option: Snip: Show border in the magnifier
 * Option: Snip: Auto show cross lines
 * Option: Snip: Quit snipping if any other window is activated
-* Option: Paste: Default opacity [#96](https://github.com/liulex/Snipaste-Feedback/issues/96)
+* Option: Paste: Default opacity [#96](https://github.com/Snipaste/feedback/issues/96)
 * Option: Paste: Mnemonics on the context menu
 * Option: Paste: Flash after switching to another group
 
 ### Fixed:
 
-* The conflict with some translation programs (Tested on Bing Dictionary, Youdao Dictionary and QTranslate) [#64](https://github.com/liulex/Snipaste-Feedback/issues/64)
-* Snipaste becomes unresponsive when detecting some UI elements [#95](https://github.com/liulex/Snipaste-Feedback/issues/95) [#116](https://github.com/liulex/Snipaste-Feedback/issues/116)
-* UI element detection is not working for some users [#61](https://github.com/liulex/Snipaste-Feedback/issues/61)
-* Failed to obtain keyboard focus on entering snipping, under certain conditions [#114](https://github.com/liulex/Snipaste-Feedback/issues/114)
-* Possible crashes when pasting the screenshot to the screen directly [#119](https://github.com/liulex/Snipaste-Feedback/issues/119)
-* Slowing down the machine when trying to paste a huge file as an image window [#102](https://github.com/liulex/Snipaste-Feedback/issues/102)
+* The conflict with some translation programs (Tested on Bing Dictionary, Youdao Dictionary and QTranslate) [#64](https://github.com/Snipaste/feedback/issues/64)
+* Snipaste becomes unresponsive when detecting some UI elements [#95](https://github.com/Snipaste/feedback/issues/95) [#116](https://github.com/Snipaste/feedback/issues/116)
+* UI element detection is not working for some users [#61](https://github.com/Snipaste/feedback/issues/61)
+* Failed to obtain keyboard focus on entering snipping, under certain conditions [#114](https://github.com/Snipaste/feedback/issues/114)
+* Possible crashes when pasting the screenshot to the screen directly [#119](https://github.com/Snipaste/feedback/issues/119)
+* Slowing down the machine when trying to paste a huge file as an image window [#102](https://github.com/Snipaste/feedback/issues/102)
 * Unable to snip with fingers on a touch screen
-* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> sometimes has no effect [#42](https://github.com/liulex/Snipaste-Feedback/issues/42)
-* Press <kbd>Shift</kbd> when drawing an rectangle or ellipse, the icons on the paint bar are not consistent [#53](https://github.com/liulex/Snipaste-Feedback/issues/53)
-* Blurry image on some HiDPI screens with some settings [#74](https://github.com/liulex/Snipaste-Feedback/issues/74)
-* Incorrect scaling on image windows for some HiDPI screens with some settings [#74](https://github.com/liulex/Snipaste-Feedback/issues/74)
+* <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> sometimes has no effect [#42](https://github.com/Snipaste/feedback/issues/42)
+* Press <kbd>Shift</kbd> when drawing an rectangle or ellipse, the icons on the paint bar are not consistent [#53](https://github.com/Snipaste/feedback/issues/53)
+* Blurry image on some HiDPI screens with some settings [#74](https://github.com/Snipaste/feedback/issues/74)
+* Incorrect scaling on image windows for some HiDPI screens with some settings [#74](https://github.com/Snipaste/feedback/issues/74)
 * Incorrect rendering for semi-transparent text
 * Incorrect rendering for eraser and mosaic on semi-transparent background
 * Duplicated image windows under certain conditions
