@@ -6,7 +6,7 @@
 
 ### The 64-bit Snipaste suffers from occasional crashes
 * The cause is still unclear, but you may try out the 32-bit Snipaste. The problem should disappear.
-* If the 32-bit version still crashes, please don't hesitate to file an [issue](https://github.com/liulex/Snipaste-Feedback/issues).
+* If the 32-bit version still crashes, please don't hesitate to file an [issue](https://github.com/Snipaste/feedback/issues).
 
 ### "Not a valid 32-bit application" when running on Windows XP 32-bit
 * Please [download](https://www.snipaste.com/download.html) the pack for XP.
