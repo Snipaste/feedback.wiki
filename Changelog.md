@@ -1,3 +1,16 @@
+## v1.13.2
+> 2017.05.20
+
+### New:
+* Use the arrow keys to move the annotations
+* Crash dump
+* New log level: Trace
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Paste/force_html_wrap
+* [Advanced Configs](https://github.com/liulex/Snipaste-Feedback/wiki/Advanced-Configs): Misc/uppercase_hex_color
+
+### Fixed:
+* Some bugs that cause crashes and many other minor bugs
+
 ## v1.13.1
 > 2017.05.07
 
