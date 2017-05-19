@@ -1,10 +1,10 @@
 1. Snipaste cannot start / crashes / is not responding / settings are not saved ……
 
-   Please refer to [troubleshooting](https://github.com/liulex/Snipaste-Feedback/wiki/Troubleshooting).
+   Please refer to [troubleshooting](https://github.com/Snipaste/feedback/wiki/Troubleshooting).
 
 1. Mac version / Linux version / scrolling capture / GIF recording ……
 
-   The progresses are updated [here](https://github.com/liulex/Snipaste-Feedback/issues/282).
+   The progresses are updated [here](https://github.com/Snipaste/feedback/issues/282).
 
 1. Does Snipaste have to stay in the background? Can it be run only when I need to take a screenshot and exit automatically afterwards?
 
@@ -58,7 +58,7 @@
 
 1. What is the difference between "Close" and "Destroy" for an image window?
 
-   Please find the explanation here: [Getting Started](https://github.com/liulex/Snipaste-Feedback/wiki/Getting-Started).
+   Please find the explanation here: [Getting Started](https://github.com/Snipaste/feedback/wiki/Getting-Started).
 
 1. How to choose the quality of the output image?
 
