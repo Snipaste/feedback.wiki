@@ -78,6 +78,7 @@ These are settings without user interface. Please use them with caution.
 [Paste]
 
     ; Force line wrap when converting HTML to image (since v1.13.2)
+    ; So that the resulted image satisfies the 'Max width' setting for text-to-image conversion
     ; Valid values: true, false
 
 **force_html_wrap=true**
