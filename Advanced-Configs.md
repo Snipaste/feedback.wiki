@@ -75,6 +75,13 @@ These are settings without user interface. Please use them with caution.
 
 **crashes=a.exe, b.exe**
 
+[Paste]
+
+    ; Force line wrap when converting HTML to image (since v1.13.2)
+    ; Valid values: true, false
+
+**force_html_wrap=true**
+
 ## [Update]
 
     ; Fake software version (since v1.12)
@@ -97,6 +104,11 @@ These are settings without user interface. Please use them with caution.
 **exchange_wasd_and_arrow_keys=true**
 
 ## [Misc]
+
+    ; Use uppercase letters for Hex colors (since 1.13.2）
+    ; Valid vaules：true, false
+
+**uppercase_hex_color=true**
 
     ; The error tolerance for path simplification of the pencil tool (since 1.13)
     ; This value indicates the maximum distance (in pixels) that the simplified path
