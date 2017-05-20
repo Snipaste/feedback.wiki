@@ -2,7 +2,7 @@ These are settings without user interface. Please use them with caution.
 
 ## Usage
 
-1. Close Snipaste.
+1. Quit Snipaste.
 1. Open config.ini with any text editor.
 1. Add corresponding lines of settings under *the correct group* (the name in between square brackets).
    * Note: Text behind the semicolon is only comments.
