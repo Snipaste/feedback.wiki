@@ -1,3 +1,19 @@
+## v1.13.3
+> 2017.06.02
+
+### 新增：
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Add `process_priority`; remove `high_process_priority`
+  * The default process priority will be 'Above normal'
+
+### Fixed:
+* On the image window, the rendering of mosaic/Gaussian blur is incorrect 
+* On rotated image windows, the directions are incorrect when moving the annotations by arrow keys
+* Other minor bugs
+
+### Improved:
+* Update to Qt 5.9
+* Minor improvements
+
 ## v1.13.2
 > 2017.05.20
 
