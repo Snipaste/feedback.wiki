@@ -3,10 +3,10 @@ These are settings without user interface. Please use them with caution.
 ## Usage
 
 1. Quit Snipaste.
-1. Open config.ini with any text editor.
+1. Open `config.ini` with any text editor.
 1. Add corresponding lines of settings under *the correct group* (the name in between square brackets).
    * Note: Text behind the semicolon is only comments.
-1. Save and close config.ini.
+1. Save and close `config.ini`.
 1. Open Snipaste.
 
 
@@ -32,11 +32,14 @@ These are settings without user interface. Please use them with caution.
 
 **hide_tray_icon=true**
 
-    ; Run with high process priority (since v1.8.4)
+    ; Set the process priority (since v1.13.3)
+    ; Valid values:
+    ; 0: Normal 1: Above normal  2: High 3: Realtime
+    ; If this option is not present or has an invalid value, the default value will be used:
+    ; if the number of CPU cores is no less than 2, the default value is 1, otherwise it is 0
     ; Windows ONLY
-    ; Valid values：true, false
 
-**high_process_priority=true**
+**process_priority=2**
 
 ## [Snip]
 
