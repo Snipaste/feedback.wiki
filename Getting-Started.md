@@ -78,8 +78,8 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 #### When can I paste
 * There is an image in the clipboard
 * There is color information in the clipboard
- * RGB：three 0~255 integers or three 0~1 float numbers
- * HEX：a valid hex color value starting with #
+ * RGB: three 0~255 integers or three 0~1 float numbers
+ * HEX: a valid hex color value starting with #
 * There is text in the clipboard
  * Pure text
  * HTML text
