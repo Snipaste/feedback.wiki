@@ -1,7 +1,7 @@
 ## v1.13.4
 > 2017.06.06
 
-### New
+### New:
 * Tray menu item: Disable hotkeys [#171](https://github.com/Snipaste/feedback/issues/171)
 
 ### Fixed:
