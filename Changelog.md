@@ -1,3 +1,17 @@
+## v1.13.4
+> 2017.06.06
+
+### New
+* Tray menu item: Disable hotkeys [#171](https://github.com/Snipaste/feedback/issues/171)
+
+### Fixed:
+* DPI problems for the snipping window [#481](https://github.com/Snipaste/feedback/issues/481) [#482](https://github.com/Snipaste/feedback/issues/482)
+* Fail to start because of conflicted environment variable [#457](https://github.com/Snipaste/feedback/issues/457) [#480](https://github.com/Snipaste/feedback/issues/480)
+* Using the Tab key during snipping cannot switch between element detection and window detection [#479](https://github.com/Snipaste/feedback/issues/479)
+
+### Improved:
+* Lag after snipping (due to auto saving of snipping history)
+
 ## v1.13.3
 > 2017.06.02
 
