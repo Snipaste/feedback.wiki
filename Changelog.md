@@ -1,3 +1,9 @@
+## v1.13.6
+> 2017.06.09
+
+### Fixed:
+* Unable to annotate when snipping, for some multi-screen users [#487](https://github.com/Snipaste/feedback/issues/487)
+
 ## v1.13.5
 > 2017.06.08
 
