@@ -1,3 +1,15 @@
+## v1.13.5
+> 2017.06.08
+
+### Improved:
+* The 'Rectangle' and 'Ellipse' are merged in the toolbar
+* The mosaic effect and blur effect have independent levels now
+
+### Fixed:
+* Snipping unexpectedly quits when clicking on some of the widgets in the toolbar [#485](https://github.com/Snipaste/feedback/issues/485)
+* Copying or saving annotated gray-scale images losts the colors
+* The flickering of the toolip on the image window
+
 ## v1.13.4
 > 2017.06.06
 
