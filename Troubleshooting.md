@@ -15,7 +15,7 @@
 * It's usually due to lack of libeay32.dll and ssleay32.dll in the Snipaste directory. Please download the full pack and unzip it completely.
 
 ### After restarting Snipaste, the settings are automatically reset to the defaults
-* Reason: Snipaste cannont write into config.ini under the same folder as Snipaste.exe
+* Reason: Snipaste cannont write into `config.ini` under the same folder as Snipaste.exe
 * The solution is thus straghtforward: make config.ini writable.
   * Do not put Snipaste into the `C:\Program Files\` or `C:\Program Files (x86)\`. Such directories need admin privilege for write permission.
   * Maybe there are some problems with your disk permissions (possibly caused by system upgrade). Please google it yourself because the situation varies.
