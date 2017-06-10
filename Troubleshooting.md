@@ -1,7 +1,7 @@
 ## Windows
 
 ### "The program can't start because **api-ms-win-crt-runtime-l1-1-0.dll** is missing"
-* Please install the correct version (32-bit/64-bit) of `Visual C++ Redistributable for VS 2015`: [32位](https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe) | [64位](https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x64.exe)
+* Please download and install the correct version of `Visual C++ Redistributable for VS 2015`: [32-bit](https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe) | [64-bit](https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x64.exe)
 * If for some reason you are unable to install VC2015, you can also download this zip file ([32-bit](https://dl.snipaste.com/vc2015-dll-x86) | [64-bit](https://dl.snipaste.com/vc2015-dll-x64)). Unzip it and put all the dll files into the Snipaste folder.
 
 ### The 64-bit Snipaste suffers from occasional crashes
