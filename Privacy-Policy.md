@@ -4,7 +4,7 @@ All screenshots and images processed by Snipaste are kept local, under the `hist
 
 ### About Network Access
 * For Windows Store versions, Snipaste does not require network access.
-* For other versions, Snipaste will connect to network only when it checks for updates. At that time, Snipaste will collect the following information:
+* For other versions, Snipaste will connect to network only when it checks for updates. At that time, Snipaste will telemetry the following information:
   * Snipaste's version (e.g. `Snipaste 1.10 x64`)
   * Snipaste's UI language (e.g. `zh_cn`)
   * OS version (e.g. `Windows NT 10.0`)
