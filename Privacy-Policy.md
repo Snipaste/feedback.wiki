@@ -10,7 +10,7 @@ All screenshots and images processed by Snipaste are kept local, under the `hist
   * OS version (e.g. Windows NT 10.0)
   * CPU architecture (e.g. x86_64)
   * System language (e.g. zh_CN)
-> These information helps me understand which machines Snipaste are running on.<br/>
+> These information helps me understand which machines Snipaste is running on.<br/>
 > If you still don't like it, you can turn off update checking in the preferences. Then Snipaste will never try to access the network.
 
 
