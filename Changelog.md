@@ -1,3 +1,23 @@
+## v1.14
+> 2017.08.0?
+
+### New:
+* Some usage tips (indicated by red dots)
+* Support symbolic link for config.ini [#494](https://github.com/Snipaste/feedback/issues/494)
+* Show two more auxiliary lines when holding <kbd>Alt</kbd> during snipping [#513](https://github.com/Snipaste/feedback/issues/513)
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/reload_image_plugins_timer
+* Russian translation (thanks to [vanja-san](https://github.com/vanja-san))
+* Arabic translation (thanks to MFMDawdeh)
+
+### Fixed:
+* UI element detection for Windows Explorer
+* On HDD, after Snipaste being idle for a while, the first time to drag and move any of the image windows may fail to respond instantly
+* Some bugs that cause crashes and many other minor bugs
+
+### Improved:
+* Refresh the tray icon when DPI changes [#512](https://github.com/Snipaste/feedback/issues/512)
+* Some default values of options
+
 ## v1.13.6
 > 2017.06.09
 
