@@ -147,7 +147,7 @@ These are settings without user interface. Please use them with caution.
     ; Set up a timer to reload Qt's image plugins (since >= v1.14)
     ; This is for testing and may be removed in future versions
     ; It attempts to solve the problem that Snipaste fails to starting snipping right away
-    ; after it has been idle for some time
+    ; after it has been idle for some time (issue#498)
     ; If you happen to have this problem, please turn this on and tell me whether it helps
     ; This value is in minutes, e.g. 60 means reloading occurs every hour
 
