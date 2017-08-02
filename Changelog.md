@@ -3,7 +3,7 @@
 
 ### New:
 * Some usage tips (indicated by red dots)
-* Support symbolic link for config.ini [#494](https://github.com/Snipaste/feedback/issues/494)
+* Support symbolic link for `config.ini` [#494](https://github.com/Snipaste/feedback/issues/494)
 * Show two more auxiliary lines when holding <kbd>Alt</kbd> during snipping [#513](https://github.com/Snipaste/feedback/issues/513)
 * [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/reload_image_plugins_timer
 * Russian translation (thanks to [vanja-san](https://github.com/vanja-san))
