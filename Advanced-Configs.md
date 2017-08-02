@@ -107,29 +107,6 @@ These are settings without user interface. Please use them with caution.
 
 **exchange_wasd_and_arrow_keys=true**
 
-## [Log]
-
-    ; Specify the log file name (since v1.12)
-
-**file=splog.txt**
-
-    ; Set the flush interval of logs (in seconds) (since v1.12)
-    ; The default value is 0, which means it will automatically be flushed whenever it sees fit to achieve good performance
-    ; Note: If the log level is 'Trace' or 'Debug', this setting has no effect.
-
-**flush_interval=2**
-
-    ; Set the log rotate (since v1.12)
-    ; 0 means no rotate
-    ; The default value is 1
-
-**rotate=1**
-
-    ; Set the maximum log file size for rotation (since v1.12)
-    ; The default value is 2.0 (MB)
-
-**rotate_size_mb=2.0**
-
 ## [Misc]
 
     ; Use uppercase letters for Hex colors (since v1.13.2）
@@ -152,3 +129,26 @@ These are settings without user interface. Please use them with caution.
     ; This value is in minutes, e.g. 60 means reloading occurs every hour
 
 **reload_image_plugins_timer=60**
+
+## [Log]
+
+    ; Specify the log file name (since v1.12)
+
+**file=splog.txt**
+
+    ; Set the flush interval of logs (in seconds) (since v1.12)
+    ; The default value is 0, which means it will automatically be flushed whenever it sees fit to achieve good performance
+    ; Note: If the log level is 'Trace' or 'Debug', this setting has no effect.
+
+**flush_interval=2**
+
+    ; Set the log rotate (since v1.12)
+    ; 0 means no rotate
+    ; The default value is 1
+
+**rotate=1**
+
+    ; Set the maximum log file size for rotation (since v1.12)
+    ; The default value is 2.0 (MB)
+
+**rotate_size_mb=2.0**
