@@ -1,5 +1,5 @@
 ## v1.14
-> 2017.08.0?
+> 2017.08.04
 
 ### New:
 * Some usage tips (indicated by red dots)
