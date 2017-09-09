@@ -50,9 +50,12 @@
 * If you want the text be syntax highlighted, please use code editors that support HTML copy, such as:
   * Visual Studio
     * Need `Productivity Power Tools` extension and enable its `HTML Copy` feature
+  * Sublime Text 3
+    * Install [CopyAsHtml](https://github.com/liulex/CopyAsHtml)
   * Visual Studio Code
   * IntelliJ IDEA
-  * …… (If you know any other well supported editors, please tell me)
+  * PyCharm
+  * …… (If you are aware of any other well supported editors, please tell me)
 
 ### The image window cannot be moved across the top border of the screen
  * `System Properties` - `Advanced` - `Performance settings` - `Visual effects` - Check `Show window contents while window dragging` - `OK`
