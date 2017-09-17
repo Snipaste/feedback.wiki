@@ -36,6 +36,7 @@
 * If you checked 'Run on system startup' and 'As administrator' (in the Preference Dialog of Snipaste) **on Win 7**, and then you upgraded to Win 10 or Win 8, Snipaste may fail to start on boot. There are two solutions for this situation:
   * Open 'Task scheduler', find the task whose name starts with 'Snipaste', delete it, then check 'Run on system startup' and 'As administrator' again.
   * Quit Snipaste, open `config.ini`, change the line 'startup_fix=true' to 'startup_fix=false', save it and quit, then open Snipaste and check 'Run on system startup' and 'As administrator' again.
+* For the Windows Store version, it runs on system boot by default and does not offer a switch for the moment. If you need to turn it off, please go to 'Task Manager' - 'Startup', find 'Snipaste' and disable it.
 
 ### UI elements in the Chrome browser cannot be automatically detected when snipping
 * Please enable the `Global accessibility mode` in `chrome://accessibility/`.
