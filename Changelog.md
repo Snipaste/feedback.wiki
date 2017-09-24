@@ -17,19 +17,19 @@
 * Turkish translation（thanks to [thrylmz](https://github.com/thrylmz)）
 
 ### Fixed:
-* (Windows Store) App not restarted after update
+* (Windows Store) App does not restart after update
 * Deviation of the position of the rectangle annotation
 * Window detection problems related to the taskbar area [#584](https://github.com/Snipaste/feedback/issues/584)
 * Hotkey problems when `Auto backup` is disabled [#499](https://github.com/Snipaste/feedback/issues/499)
 * Possible crash caused by clicking on the red dots
-* Some crash bugs related to image groups
+* Crashes related to image groups
 
 ### Improved:
 * The default font style for text annotation becomes not outlined
-* When in the fill mode of mosaic/Gaussian blur, you can scroll your mouse wheel to adjust the blur level
+* When in the fill mode of mosaic/Gaussian blur, you can scroll the mouse wheel to adjust the blur level
 * Better visibility of the cursor when annotating [#544](https://github.com/Snipaste/feedback/issues/544)
 * End text edit instead of quitting snipping, when you press <kbd>Esc</kbd> during text annotation [#562](https://github.com/Snipaste/feedback/issues/562)
-* Stay at the current group when activating the hotkey for group switching, unless you press the hotkey again [#556](https://github.com/Snipaste/feedback/issues/556)
+* Stay at the current group when activating the hotkey for group switching (press the hotkey more times to switch to other groups) [#556](https://github.com/Snipaste/feedback/issues/556)
 * Simplify `config.ini` by removing settings that are using default values
 
 ## v1.14
