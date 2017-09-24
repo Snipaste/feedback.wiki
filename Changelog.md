@@ -1,3 +1,37 @@
+## v1.15
+> 2017.09.25
+
+### New:
+* Snipaste is now available in [Windows Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx) 🎉
+* (Windows Store) Support command line options
+  * For example, `snipaste.exe --snip-full --output clipboard`. Yes, no need to specify the path to the executable file
+* Hold <kbd>Shift</kbd> to make a square screenshot when snipping
+* The way for enabling/disabling mouse click-through has changed again:
+  * The double-tap <kbd>X</kbd> way is removed
+  * To prevent misoperation, no default hotkey is bounded for this feature. If you understand it and need it, please go to `Preferences` - `Hotkey` - `Toggle mouse click-through` and set a hotkey for it
+  * Be sure to click on the `i` icon to learn the usage
+* You can now change the location of the configuration file in the Preferences Dialog
+  * Not fully tested. Please provide feedback if you find any bugs
+* Support specifying the [output](https://github.com/Snipaste/feedback/wiki/Command-Line-Options#screenshot-outputs) of screenshots via CLI
+  * Not fully tested. Please provide feedback if you find any bugs
+* Turkish translation（thanks to [thrylmz](https://github.com/thrylmz)）
+
+### Fixed:
+* (Windows Store) App not restarted after update
+* Deviation of the position of the rectangle annotation
+* Window detection problems related to the taskbar area [#584](https://github.com/Snipaste/feedback/issues/584)
+* Hokey problems when `Auto backup` is disabled [#499](https://github.com/Snipaste/feedback/issues/499)
+* Possible crash caused by clicking on the red dots
+* Some crash bugs related to image groups
+
+### Improved:
+* The default font style for text annotation becomes not outlined
+* When in the fill mode of mosaic/Gaussian blur, you can scroll your mouse wheel to adjust the blur level
+* Better visibility of the cursor when annotating [#544](https://github.com/Snipaste/feedback/issues/544)
+* End text edit instead of quitting snipping, when you press <kbd>Esc</kbd> during text annotation [#562](https://github.com/Snipaste/feedback/issues/562)
+* Stay at the current group when activating the hotkey for group switching, unless you press the hotkey again [#556](https://github.com/Snipaste/feedback/issues/556)
+* Simplify `config.ini` by removing settings that are using default values
+
 ## v1.14
 > 2017.08.04
 
