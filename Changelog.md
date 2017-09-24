@@ -20,7 +20,7 @@
 * (Windows Store) App not restarted after update
 * Deviation of the position of the rectangle annotation
 * Window detection problems related to the taskbar area [#584](https://github.com/Snipaste/feedback/issues/584)
-* Hokey problems when `Auto backup` is disabled [#499](https://github.com/Snipaste/feedback/issues/499)
+* Hotkey problems when `Auto backup` is disabled [#499](https://github.com/Snipaste/feedback/issues/499)
 * Possible crash caused by clicking on the red dots
 * Some crash bugs related to image groups
 
