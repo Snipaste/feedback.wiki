@@ -8,7 +8,7 @@
 * Hold <kbd>Shift</kbd> to make a square screenshot when snipping
 * The way for enabling/disabling mouse click-through has changed again:
   * The double-tap <kbd>X</kbd> way is removed
-  * To prevent misoperation, no default hotkey is assigned for this feature. If you understand it and need it, please go to `Preferences` - `Hotkey` - `Toggle mouse click-through` and set a hotkey for it
+  * To prevent misoperation, no hotkey is assigned for this feature by default. If you understand it and need it, please go to `Preferences` - `Hotkey` - `Toggle mouse click-through` and set a hotkey for it
   * Be sure to click on the `i` icon to learn the usage
 * You can now change the location of the configuration file in the Preferences Dialog
   * Not fully tested. Please provide feedback if you find any bugs
