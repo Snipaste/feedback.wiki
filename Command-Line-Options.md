@@ -1,16 +1,16 @@
 Command line options are supported since v1.10.0, which can be used to call some of the functions of Snipaste.
 
-Note: `Snip Options` and `Paste Options` will be effective only if Snipaste is already running in the background.
+Note: `Snip Options` and `Paste Options` will be effective only when Snipaste is already running in the background.
 In other words, if Snipaste is not running, these options will be ignored.
 
 # Usage
     snipaste.exe [OPTION]
 
 > For example：
-
+>
 > Set the target of a shortcut (.lnk) to `/path/to/your/Snipaste.exe --snip-full`, or just run the command from another program, Snipaste will enter fullscreen capture mode.
-
-> Note: Combining the 'Snip Options' and 'Paste Options' are not supported for the moment.
+>
+> Note: Since v1.15, the Windows Store version supports CLI commands like `Snipaste.exe --snip-full`, i.e. you don't need to write the path to the executable file.
 
 # Snip Options
 
@@ -26,6 +26,31 @@ In other words, if Snipaste is not running, these options will be ignored.
                                       the toolbar will be automatically hidden, press Space key if you need it)
     --snip-delay                      Start delayed snipping
     --snip-delay TIME                 Start snipping after TIME seconds
+
+### Screenshot outputs
+*Since v1.15*
+>
+> Following options can combine with `--output pin|clipboard|quicksave|file-dialog|printer|success` to specify the output of the screenshot:
+>
+> * `--snip`
+> * `--snip-full`
+> * `--snip-last`
+> * `--snip-delay`
+>
+> For example,
+>
+> `snipaste.exe --snip --output clipboard` means to copy the screenshot once you release the left mouse button when snipping, and
+>
+> `snipaste.exe --snip-last -pin` means to take a screenshot of your last snipped area and pin it to the screen.
+
+    --output pin                     Pin the screenshot to the screen
+    --output clipboard               Copy the screenshot
+    --output quicksave               Save the screenshot to the Quick Save folder
+    --output file-dialog             Show the file save dialog after the screenshot
+    --output printer                 Send the screenshot to the printer
+    --output success                 Save the screenshot to nowhere, but mark it as success
+                                     A successful screenshot will be recorded (and can be reviewed)
+                                     and can invoke Auto Save (if you have enabled that in the Preferences)
 
 # Paste Options
 
