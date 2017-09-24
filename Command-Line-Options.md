@@ -41,7 +41,7 @@ In other words, if Snipaste is not running, these options will be ignored.
 >
 > `snipaste.exe --snip --output clipboard` means to copy the screenshot once you release the left mouse button when snipping, and
 >
-> `snipaste.exe --snip-last -pin` means to take a screenshot of your last snipped area and pin it to the screen.
+> `snipaste.exe --snip-last --output pin` means to take a screenshot of your last snipped area and pin it to the screen.
 
     --output pin                     Pin the screenshot to the screen
     --output clipboard               Copy the screenshot
