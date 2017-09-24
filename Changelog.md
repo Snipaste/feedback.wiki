@@ -4,7 +4,7 @@
 ### New:
 * Snipaste is now available in [Windows Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx) 🎉
 * (Windows Store) Support command line options
-  * For example, `snipaste.exe --snip-full --output clipboard`. Yes, no need to specify the path to the executable file
+  * For example, `snipaste.exe --snip-full --output clipboard`(yes, no need to specify the path to the executable file)
 * Hold <kbd>Shift</kbd> to make a square screenshot when snipping
 * The way for enabling/disabling mouse click-through has changed again:
   * The double-tap <kbd>X</kbd> way is removed
