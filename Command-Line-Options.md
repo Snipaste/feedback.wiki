@@ -27,7 +27,7 @@ In other words, if Snipaste is not running, these options will be ignored.
     --snip-delay                      Start delayed snipping
     --snip-delay TIME                 Start snipping after TIME seconds
 
-### Screenshot outputs
+### Screenshot Output Options
 *Since v1.15*
 >
 > Following options can combine with `--output pin|clipboard|quicksave|file-dialog|printer|success` to specify the output of the screenshot:
