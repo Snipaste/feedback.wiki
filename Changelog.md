@@ -1,5 +1,5 @@
 ## v1.15
-> 2017.09.25
+> 2017.09.26
 
 ### New:
 * Snipaste is now available in [Windows Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx) 🎉
