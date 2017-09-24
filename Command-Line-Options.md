@@ -37,7 +37,7 @@ In other words, if Snipaste is not running, these options will be ignored.
 > * `--snip-last`
 > * `--snip-delay`
 >
-> For example,
+> For example:
 >
 > `snipaste.exe --snip --output clipboard` means to copy the screenshot once you release the left mouse button when snipping, and
 >
