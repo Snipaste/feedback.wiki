@@ -12,7 +12,7 @@
   * Be sure to click on the `i` icon to learn the usage
 * You can now change the location of the configuration file in the Preferences Dialog
   * Not fully tested. Please provide feedback if you find any bugs
-* Support specifying the [output](https://github.com/Snipaste/feedback/wiki/Command-Line-Options#screenshot-outputs) of screenshots via CLI
+* Support specifying the [output](https://github.com/Snipaste/feedback/wiki/Command-Line-Options#screenshot-output-options) of screenshots via CLI
   * Not fully tested. Please provide feedback if you find any bugs
 * Turkish translation（thanks to [thrylmz](https://github.com/thrylmz)）
 
