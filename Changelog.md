@@ -1,3 +1,9 @@
+## v1.15.1
+> 2017.09.27
+
+### Fixed:
+* Errors (file name pattern, Quick Save, etc.) caused by `config.ini` simplification 
+
 ## v1.15
 > 2017.09.26
 
