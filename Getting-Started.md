@@ -59,10 +59,10 @@ Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and
 #### How to scale the text
 * Drag the corners of the text box
 
-#### How to scale the text and also rotate it
- * Hold <kbd>Ctrl</kbd> before you drag the corners of the text box
+#### How to rotate the text
+* Drag the dot icon above the text box
 
-#### How to make rotated text to be horizontal again
+#### How to make rotated text horizontal
 * Hold <kbd>Shift</kbd> before you drag the corners of the text box
 
 ## Paste
