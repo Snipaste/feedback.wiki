@@ -117,16 +117,16 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * <kbd>Shift</kbd> + <kbd>Double click</kbd> on the image window
  * Customizable since v1.8.4
 
-#### Hide an image window
+#### Close an image window
 * <kbd>Esc</kbd> / <kbd>Double click</kbd>
  * Customizable since v1.8.4
-* The hidden image can be recovered by another pasting, unless the max hidden number is reached
-* The max hidden number for pasting can be set in the option dialog (default/recommended to be **1**）
+* A closed image can be recovered by pressing the paste hotkey one or more times, unless the max closed number is reached
+* The max recoverable closed number for pasting can be set in the Preferences Dialog (default/recommended to be **1**）
 
 #### Hide all image windows
 * By hotkey (default <kbd>Shift</kbd> + <kbd>F3</kbd>)
 * Press the hotkey again to show all image windows
-* Hiding images in this way is **completely different** from the above Single-Image-Hiding, which means hiding all images will not affect the hidden image counting.
+* Images hidden in this way are not closed, which means it will not affect the closed image counting
 
 #### Destroy the image
 * <kbd>Shift</kbd> + <kbd>Esc</kbd> / Choose `Destroy` in the image window's context menu
