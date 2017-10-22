@@ -32,7 +32,7 @@
   * Or, run Snipaste as admin too.
 
 ### "Run on system startup" fails
-# Windows desktop version:
+* Windows desktop version:
   * Do not check "Run this program as an administrator" in the Properties Dialog of Snipaste.exe.
   * If you checked 'Run on system startup' and 'As administrator' (in the Preference Dialog of Snipaste) **on Win 7**, and then you upgraded to Win 10 or Win 8, Snipaste may fail to start on boot. There are two solutions for this situation:
     * Open 'Task scheduler', find the task whose name starts with 'Snipaste', delete it, then check 'Run on system startup' and 'As administrator' again.
