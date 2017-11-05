@@ -10,7 +10,7 @@
 * Good news: Snipaste for Mac (public beta) is coming soon 😉
 
 ### Fixed:
-* Snipaste disappears after the laptop is unplugged, for some users [#522](https://github.com/Snipaste/feedback/issues/522)
+* Snipaste is closed after the laptop is unplugged, for some users [#522](https://github.com/Snipaste/feedback/issues/522)
 * Outdated documentation
 
 ### Improved:
