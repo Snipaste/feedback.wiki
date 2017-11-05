@@ -1,3 +1,24 @@
+## v1.15.2
+> 2017.11.06
+
+### New:
+* (Windows Store) Enable the switch for `Run on system startup`
+  * After Windows 10 Fall Creators Update (1709), the system will try to run Snipaste on startup if Snipaste is running when the OS shuts down, regardless of the status of this option. If it causes Snipaste to have two tray icons, you may turn this option off to work around it.
+* Hold <kbd>Shift</kbd> and drag the snipping area or the annotation to move it horizontally or vertically
+  * Not for the text annotation yet
+* Option: Disable mouse scrolling for pen width adjustment when snipping
+* Good news: Public beta for macOS is coming soon 😉
+
+### Fixed:
+* Snipaste disappears after the laptop is unplugged, for some users [#522](https://github.com/Snipaste/feedback/issues/522)
+* Outdated documentation
+
+### Improved:
+* Better highlighting for marker pen [#580](https://github.com/Snipaste/feedback/issues/580) [#596](https://github.com/Snipaste/feedback/issues/596) [#616](https://github.com/Snipaste/feedback/issues/616)
+* Allow text re-edit only when the text icon is selected [#590](https://github.com/Snipaste/feedback/issues/590)
+* `history_dir` now supports environment variables
+* Other minor improvements
+
 ## v1.15.1
 > 2017.09.27
 
