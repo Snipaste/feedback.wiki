@@ -7,7 +7,7 @@
 * Hold <kbd>Shift</kbd> and drag the snipping area or the annotation to move it horizontally or vertically
   * Not for the text annotation yet
 * Option: Disable mouse scrolling for pen width adjustment when snipping
-* Good news: Public beta for macOS is coming soon 😉
+* Good news: Snipaste for Mac (public beta) is coming soon 😉
 
 ### Fixed:
 * Snipaste disappears after the laptop is unplugged, for some users [#522](https://github.com/Snipaste/feedback/issues/522)
