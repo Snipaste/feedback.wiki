@@ -43,8 +43,7 @@
 
 ### UI elements in the Chrome browser cannot be automatically detected when snipping
 * Please enable the `Native accessibility API support` in `chrome://accessibility/`.
-  * This flag is not permanent. It will be cleared after Chrome is closed.
-  * If you wish to enable `Global accessibility mode` automatically, you can launch Chrome with the `--force-renderer-accessibility` flag.
+  * This flag is not permanent. It will be cleared after Chrome is closed. If you wish to enable `Global accessibility mode` automatically, you can launch Chrome with the `--force-renderer-accessibility` flag.
   * When DPI is not 100%, the detection may not be accurate. It's Chrome's problem...
 * For Firefox and IE, no extra settings are required.
 * Detecting webpage elements in Microsoft Edge is not supported for the moment.
