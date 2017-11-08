@@ -24,7 +24,7 @@
 | 3 | Flip the image horizontally |
 | 4 | Flip the image vertically |
 | X | ~~Make the image unclickable (v1.12)~~ |
-| Double tap X | Make the image unclickable (since v1.13) |
+| Double tap X | ~~Make the image unclickable (since v1.13)~~ |
 | Mouse scroll or +/- | Scale the image |
 | Ctrl + Mouse scroll or Ctrl + +/- | Increase/Decrease the translucency of the image window |
 | Esc | Hide the paint bar or close the image window |
