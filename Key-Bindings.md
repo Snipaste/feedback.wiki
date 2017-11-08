@@ -3,7 +3,7 @@
 | Key | Command |
 | --- | --- |
 | Tab | Toggle between window detection and element detection |
-| ` | Show/Hide the captured cursor |
+| ` | Show/Hide the captured mouse cursor |
 | Ctrl + A | Set the snipping area to fullscreen |
 | R | Set the snipping area to the same as your last successful snip |
 | , | Switch to the previous snip record |
