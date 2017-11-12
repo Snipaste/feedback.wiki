@@ -1,8 +1,23 @@
+## v1.15.3
+> 2017.11.12
+
+### New:
+* (Microsoft Store) Add logging option
+
+### Fixed:
+* (Microsoft Store) App crashes on exit and then restarts automatically
+* (Microsoft Store) Cannot open the config file from the Preferences Dialog
+* Some annotations cannot be moved correctly if the image window is scaled or rotated
+
+### Improved:
+* Now you can use the `$` and `%` symbols in folder path or file name [#626](https://github.com/Snipaste/feedback/issues/626)
+* Other minor improvements, e.g. [#621](https://github.com/Snipaste/feedback/issues/621)
+
 ## v1.15.2
 > 2017.11.06
 
 ### New:
-* (Windows Store) Enable the switch for `Run on system startup`
+* (Microsoft Store) Enable the switch for `Run on system startup`
   * After Windows 10 Fall Creators Update (1709), the system will try to run Snipaste on startup if Snipaste is running when the OS shuts down, regardless of the status of this option. If it causes Snipaste to have two tray icons, you may turn this option off to work around it.
 * Hold <kbd>Shift</kbd> and drag the snipping area or the annotation to move it horizontally or vertically
   * Not for the text annotation yet
