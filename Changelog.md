@@ -1,6 +1,11 @@
 ## v1.15.3
 > 2017.11.12
 
+### NOTE:
+* I am so sorry that there is a bug in <b>the Microsoft Store version</b> which would reset your settings and image history.
+
+  To bring them back, please first close Snipaste, then copy the files in `%LOCALAPPDATA%\Packages\45479liulios.17062D84F7C46_p7pnf6hceqser\LocalCache\Local\snipaste.com\Snipaste` to `%LOCALAPPDATA%\Packages\45479liulios.17062D84F7C46_p7pnf6hceqser\LocalState` and restart Snipaste.
+
 ### New:
 * (Microsoft Store) Add logging option
 
