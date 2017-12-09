@@ -25,7 +25,7 @@ Since Snipaste 1.16, some operations of the image window have changed:
 
 Note:
 
-* In order to detect the UI elements during snipping, Snipaste requires the Accessibility permission, therefore this feature is disabled by default. If you need element detection, please enable it in the Preference Dialog of Snipaste. It will then prompt you how to grant the permission.
+* In order to detect the UI elements during snipping, Snipaste requires the Accessibility permission, therefore this feature is disabled by default. If you need element detection, please enable it in the Preferences Dialog of Snipaste. It will then prompt you how to grant the permission.
 
 If you come across any problems when using Snipaste, please refer to this documentation first. I will gradually enrich contents that are specific to the Mac version.
 
