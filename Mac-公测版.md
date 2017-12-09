@@ -19,7 +19,7 @@
 * 多屏（不同 DPI）情况下，涂鸦工具栏的图标显示有问题
 * 其他多屏问题
 
-此外，Snipaste 1.16 对贴图操作进行一些改变：
+此外，Snipaste 1.16 对贴图操作做了一些调整：
 
 * 贴图缩放：<kbd>Cmd</kbd> + <kbd>鼠标滚轮</kbd>
 * 改变贴图透明度：<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>鼠标滚轮</kbd>
