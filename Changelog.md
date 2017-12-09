@@ -1,3 +1,8 @@
+## v1.16 Beta for Mac
+> 2017.12.09
+
+* First public release
+
 ## v1.15.3
 > 2017.11.12
 
