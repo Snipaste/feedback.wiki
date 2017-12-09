@@ -18,10 +18,10 @@ Known bugs：
 * Under multiple screens with different DPIs, the icons on the painting toolbar may be drawn incorrectly
 * Other problems related to multi-screen
 
-Since Snipaste 1.16, some operations of the image window has changed:
+Since Snipaste 1.16, some operations of the image window have changed:
 
 * Zooming: <kbd>Cmd</kbd> + <kbd>Mouse scroll</kbd>
-* Change opacity：<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>Mouse scroll</kbd>
+* Changing the opacity：<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>Mouse scroll</kbd>
 
 Note:
 
