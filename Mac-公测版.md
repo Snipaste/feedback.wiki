@@ -28,6 +28,6 @@
 
 * 截图时对界面元素的检测需要授予 Snipaste 辅助权限，因此默认未启用。需要该功能的用户请到 Snipaste 的首选项窗口手动勾选，勾选后会有相关操作提示。
 
-使用过程中如有任何疑问，请先翻阅此文档，我也会逐步完善文档中针对 Mac 版的相关说明。
+使用过程中如有任何疑问，请先查阅此文档，我也会逐步完善文档中针对 Mac 版的相关说明。
 
 如发现了未被列出的 bug，欢迎提交一个 [issue](https://github.com/Snipaste/feedback/issues) 或[加群](https://t.me/joinchat/BGyWwFNlR8y15ZonCxH_yg)讨论。
