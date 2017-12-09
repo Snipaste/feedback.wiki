@@ -21,7 +21,7 @@
 此外，Snipaste 1.16 对贴图操作进行一些改变：
 
 * 贴图缩放：<kbd>Cmd</kbd> + <kbd>鼠标滚轮</kbd>
-* 改变贴图透明度：<kbd>Cmd</kbd> + <kdb>Shift</kbd> + <kbd>鼠标滚轮</kbd>
+* 改变贴图透明度：<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>鼠标滚轮</kbd>
 
 此外，截图时对窗口元素的检测需要授予 Snipaste 辅助权限，因此默认未勾选，需要该功能的用户请到 Snipaste 的首选项窗口手动开启，勾选后会有相关提示。
 
