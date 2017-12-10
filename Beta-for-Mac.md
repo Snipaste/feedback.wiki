@@ -14,6 +14,7 @@ Known bugs：
 * Problems related to Multiple Desktops have not been handled yet
 * The image converted from text may be clamped incorrectly
 * Performance of Gaussian blur annotation needs improvement
+* Performance of cross lines needs improvement
 * Cross-screen snipping is not supported
 * Under multiple screens with different DPIs, the icons on the painting toolbar may be drawn incorrectly
 * Other problems related to multi-screen
