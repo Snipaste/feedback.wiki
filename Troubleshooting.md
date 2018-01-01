@@ -41,13 +41,13 @@
   * Before v1.15.2, by default Snipaste runs on system boot and does not offer a switch for the moment. If you need to turn it off, please go to 'Task Manager' - 'Startup', find 'Snipaste' and disable it.
   * Since v1.15.2, you can toggle this option in the Preferences Dialog. However, if you ever disabled the startup task in Task Manager and now wish to turn it on, you would need to manually enable the task in the Task Manager once.
 
-### UI elements in a Web browser cannot be automatically detected when snipping
-* If you are using Google Chrome, please open the page `chrome://accessibility/`, then enable `Native accessibility API support` and `Web accessibility`.
+### UI elements in the web browser cannot be automatically detected when snipping
+* For Google Chrome, please open the page `chrome://accessibility/`, then enable `Native accessibility API support` and `Web accessibility`.
   * These flags are not permanent. They will be cleared after Chrome is closed. If you wish to enable them automatically, you can launch Chrome with the `--force-renderer-accessibility` flag.
   * When DPI is not 100%, the detection may not be accurate. It's Chrome's problem...
-* For Firefox and IE, no extra settings are required.
-  * If you find this ineffective in Firefox, please:
-    * open `about:config`, ensure value of `accessibility.force_disabled` is set to 0. Or,
+* For Firefox and IE, no extra settings are required by default.
+  * If you find it ineffective in Firefox, please:
+    * open `about:config`, ensure the value of `accessibility.force_disabled` is set to 0. Or,
     * open `about:preferences#privacy`, uncheck `Prevent accessibility services from accessing your browser`.
 * Detecting webpage elements in Microsoft Edge is not supported for the moment.
 
