@@ -47,8 +47,8 @@
   * When DPI is not 100%, the detection may not be accurate. It's Chrome's problem...
 * For Firefox and IE, no extra settings are required by default.
   * If you find it ineffective in Firefox, please:
-    * open `about:config`, ensure the value of `accessibility.force_disabled` is set to 0. Or,
-    * open `about:preferences#privacy`, uncheck `Prevent accessibility services from accessing your browser`.
+    * open `about:preferences#privacy`, uncheck `Prevent accessibility services from accessing your browser`. Or,
+    * open `about:config`, ensure the value of `accessibility.force_disabled` is set to 0.
 * Detecting webpage elements in Microsoft Edge is not supported for the moment.
 
 ### The code has syntax highlight in the code editor, but after pasted by Snipaste, the syntax highlight is lost in the image window
