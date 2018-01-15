@@ -58,7 +58,7 @@ The above snip options can be combine with `--output` or `-o` to specify the out
                                       FOLDER1, while FILE3 is relative to FOLDER2.
                                       A FOLDER path should end with '/' or '\'.
 
-The above snip options can be combine with `--output` or `-o` to specify the output of the screenshot:
+The above paste options can be combine with `--pos` to specify the screen position of the floating window:
 
     --pos X Y                         specify the screen position of the top left corner of the image
 
