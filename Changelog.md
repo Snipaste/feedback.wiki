@@ -2,7 +2,7 @@
 > 2018.01.\_\_
 
 ### New:
-* Option: Customizable hotkey for image window zooming and opacity adjustment
+* Option: Customizable hotkeys for image window zooming and opacity adjustment
 * Option: Disable cursor capture forever (to improve response time on entering snipping)
 * Option: Disable the notification for quick save [#636](https://github.com/Snipaste/feedback/issues/636)
 * [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/squeeze_memory
