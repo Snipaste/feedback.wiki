@@ -67,7 +67,7 @@ The above paste options can be combine with `--pos` to specify the screen positi
     toggle-images                     Show/Hide all image windows
     show-images                       Show all image windows
     hide-images                       Hide al image windows
-    switch-groups                     Switch to the next image group
+    switch-groups                     Show the list of image groups
     switch-group GROUPNAME            Switch to the first group named GROUPNAME
                                       (double quote the name if it contains any space)
     no-click-through                  Turn off the mouse-through mode of image windows
