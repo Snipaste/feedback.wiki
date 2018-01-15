@@ -1,3 +1,28 @@
+## v1.16
+> 2018.01.\_\_
+
+### New:
+* Option: Customizable hotkey for image window zooming and opacity adjustment
+* Option: Disable cursor capture forever (to improve response time on entering snipping)
+* Option: Disable the notification for quick save [#636](https://github.com/Snipaste/feedback/issues/636)
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/squeeze_memory
+  * Enable it to reduce memory cost, but it could also harm the response time on entering snipping
+* Press <kbd>V</kbd> to copy the size of snipping area [#633](https://github.com/Snipaste/feedback/issues/633)
+* 33.3% scale is now available in the context menu of the image window
+* Support <kbd>Ctrl</kbd> + <kbd>C</kbd> for non-Latin keyboard [#689](https://github.com/Snipaste/feedback/issues/689)
+* Support <kbd>Ctrl</kbd> + <kbd>Insert</kbd> to copy screenshot/image
+* Rewritten [Command line options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options)
+* Serbian translation (thanks to [ozzii.translate](mailto:ozzii.translate@gmail.com))
+
+### Fixed:
+* Sometimes the caret is not removed after text annotation
+* Previewing sound effect for snipping mistakenly opens the sound file with associated program [#647](https://github.com/Snipaste/feedback/issues/647)
+* Logging fails to update instantly under trace/debug mode
+
+### Improved:
+* Use the corresponding color for thumbnailed color card [#630](https://github.com/Snipaste/feedback/issues/630)
+* Add dropdown shadow for text annotation
+
 ## v1.16 Beta for Mac
 > 2017.12.09
 
