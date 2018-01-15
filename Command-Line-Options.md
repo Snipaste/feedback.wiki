@@ -59,6 +59,7 @@ The above snip options can be combine with `--output` or `-o` to specify the out
                                       A FOLDER path should end with '/' or '\'.
 
 The above snip options can be combine with `--output` or `-o` to specify the output of the screenshot:
+
     --pos X Y                         specify the screen position of the top left corner of the image
 
 # Other Options
