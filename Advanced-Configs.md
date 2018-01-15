@@ -130,6 +130,12 @@ These are settings without user interface. Please use them with caution.
 
 **reload_image_plugins_timer=60**
 
+    ; Reduce memory cost, but it could also increase the response time on entering snipping
+    ; The default value is 'false'
+    ; Valid vaules：true, false
+
+**squeeze_memory=true**
+
 ## [Log]
 
     ; Specify the log file name (since v1.12)
