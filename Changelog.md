@@ -1,5 +1,5 @@
 ## v1.16
-> 2018.01.\_\_
+> 2018.01.16
 
 ### New:
 * Option: Customizable hotkeys for image window zooming and opacity adjustment
