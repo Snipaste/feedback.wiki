@@ -2,7 +2,7 @@ Command line options can be used to call some of the functions of Snipaste, but 
 
 In other words, if Snipaste is not running, these options will be ignored.
 
-> This document only applies to **Snipaste 1.16**. For older versions, please refer to the built-in manual.
+> This document only applies to **Snipaste 1.16** and above. For older versions, please refer to the built-in manual.
 
 # Usage
     snipaste.exe [OPTION]
