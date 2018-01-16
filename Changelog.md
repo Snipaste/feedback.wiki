@@ -1,3 +1,9 @@
+## v1.16.1
+> 2018.01.17
+
+### Fixed:
+* Mosaic/Guassian blur may not work during snipping [#789](https://github.com/Snipaste/feedback/issues/789)
+
 ## v1.16
 > 2018.01.16
 
