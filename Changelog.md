@@ -3,6 +3,8 @@
 
 ### Fixed:
 * Mosaic/Guassian blur may not work during snipping [#789](https://github.com/Snipaste/feedback/issues/789)
+* Wi-Fi scannig issue [#788](https://github.com/Snipaste/feedback/issues/788) [QTBUG-40332](https://bugreports.qt.io/browse/QTBUG-40332)
+
 
 ## v1.16
 > 2018.01.16
