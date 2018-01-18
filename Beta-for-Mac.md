@@ -19,15 +19,13 @@ Known bugs：
 * Under multiple screens with different DPIs, the icons on the painting toolbar may be drawn incorrectly
 * Other problems related to multi-screen
 
-Since Snipaste 1.16, some operations of the image window have changed:
-
-* Zooming: <kbd>Cmd</kbd> + <kbd>Mouse scroll</kbd>
-* Changing the opacity：<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>Mouse scroll</kbd>
-
 Note:
 
-* In order to detect the UI elements during snipping, Snipaste requires the Accessibility permission, therefore this feature is disabled by default. If you need element detection, please enable it in the Preferences Dialog of Snipaste. It will then prompt you how to grant the permission.
+* In order to detect the **UI elements** during snipping, Snipaste requires the Accessibility permission, therefore this feature is disabled by default. If you need element detection, please enable it in the Preferences Dialog of Snipaste. It will then prompt you how to grant the permission.
+  * If you only need window detection, the Accessibility permission is not required
 
-If you come across any problems when using Snipaste, please refer to this documentation first. I will gradually enrich contents that are specific to the Mac version.
+---
+
+If you come across any problems when using Snipaste, please refer to this documentation first, as this Mac version shares most features with the Windows version. I will also gradually enrich contents that are specific to the Mac version.
 
 If you find some unlisted bug(s), please file an [issue](https://github.com/Snipaste/feedback/issues) or [join the group](https://t.me/joinchat/BGyWwFNlR8y15ZonCxH_yg) for discussion.
