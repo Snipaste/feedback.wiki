@@ -1,5 +1,5 @@
 ## v1.16.2 Beta for Mac
-> 2017.01.\_\_
+> 2017.01.20
 
 ### Fixed:
 * Chinse IME problems [#686](https://github.com/Snipaste/feedback/issues/686)
