@@ -1,9 +1,10 @@
-## v1.16 Beta3 for Mac
+## v1.16.2 Beta for Mac
 > 2017.01.\_\_
 
 ### Fixed:
 * Chinse IME problems [#686](https://github.com/Snipaste/feedback/issues/686)
 * Unable to snip when both the menu bar and the Dock are automatically hidden [#687](https://github.com/Snipaste/feedback/issues/687)
+* The context menu of the image window cannot popup promptly
 * See the changelog of v1.16 and v1.16.1
 
 ## v1.16.1
