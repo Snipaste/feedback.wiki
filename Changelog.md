@@ -1,3 +1,10 @@
+## v1.16.2
+> 2018.01.22
+
+### Fixed:
+* Crash on changing configuration location
+* (Microsoft Store) App fails to launch after the user moves it to another drive
+
 ## v1.16.2 Beta for Mac
 > 2018.01.20
 
