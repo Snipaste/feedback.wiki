@@ -1,4 +1,3 @@
-> Help wanted: replace the following images with English ones...
 
 #### Quickly mark UI elements
 * When snipping, check Rectangle/Ellipse, or check the Fill mode of Marker pen/Mosaic/Gaussian blur. Then press <kbd>Right click</kbd> to auto mark the underlying UI elements.
