@@ -24,6 +24,7 @@ In other words, if Snipaste is not running, these options will be ignored.
     snip --last                      Start snipping with the snipping area being the same as
                                      the last successful snipping
     snip --delay-prompt              Start delayed snipping
+    snip --delay TIME                Start snipping after TIME milliseconds
 
 The above snip options can be combine with `--output` or `-o` to specify the output of the screenshot:
 
