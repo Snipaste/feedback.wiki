@@ -121,21 +121,6 @@ These are settings without user interface. Please use them with caution.
 
 **path_simplify_tolerance=2.5**
 
-    ; Set up a timer to reload Qt's image plugins (since v1.14)
-    ; This is for testing and may be removed in future versions
-    ; It attempts to solve the problem that Snipaste fails to starting snipping right away
-    ; after it has been idle for some time (issue#498)
-    ; If you happen to have this problem, please turn this on and tell me whether it helps
-    ; This value is in minutes, e.g. 60 means reloading occurs every hour
-
-**reload_image_plugins_interval_min=60**
-
-    ; Reduce memory cost, but it could also increase the response time on entering snipping
-    ; The default value is 'false'
-    ; Valid vaules：true, false
-
-**squeeze_memory=true**
-
 ## [Log]
 
     ; Specify the log file name (since v1.12)
