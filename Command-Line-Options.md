@@ -1,8 +1,12 @@
-Command line options can be used to call some of the functions of Snipaste, but require one instance of Snipaste already running in the background, except for commands marked with a `*` (e.g. `--config`).
+Command line options can be used to call some of the functions of Snipaste.
 
-In other words, if Snipaste is not running, these options will be ignored.
+However, except for commands marked with a `*` (e.g. `--config`), the commands will only be effective if Snipaste is already running in the background.
 
-> This document only applies to **Snipaste 1.16** and above. For older versions, please refer to the built-in manual.
+In other words, if Snipaste is not running, those options will be ignored.
+
+**The PRO version** enables you to bind any command to a global hotkey!
+
+> This document only applies to **Snipaste 2.0** and above. For older versions, please refer to its built-in manual.
 
 # Usage
     snipaste.exe [OPTION]
@@ -24,17 +28,25 @@ In other words, if Snipaste is not running, these options will be ignored.
     snip --last                      Start snipping with the snipping area being the same as
                                      the last successful snipping
     snip --delay-prompt              Start delayed snipping
+    snip --active-window             Start snipping with the snipping area set to the geometry of the active window
+    snip --custom                    Show Custom Snip Dialog, which allows to specify the 
+                                     position, size of the screenshot as well as the time to delay
 
-The above snip options can be combine with `--output` or `-o` to specify the output of the screenshot:
+The above snip options can be:
 
-    -o pin                           Pin the screenshot to the screen
-    -o clipboard                     Copy the screenshot
-    -o quick-save                    Save the screenshot to the Quick Save folder
-    -o file-dialog                   Show the file save dialog after the screenshot
-    -o printer                       Send the screenshot to the printer
-    -o success                       Save the screenshot to nowhere, but mark it as success
-                                     A successful screenshot will be recorded (and can be reviewed)
-                                     and can invoke Auto Save (if you have enabled that in the Preferences)
+1. combine with `--delay TIME` to specify the delay time (in seconds), e.g. `snipaste.exe snip --delay 1.5` will start snipping after 1.5 seconds.
+2. combine with `--output` or `-o` to specify the output of the screenshot:
+
+```
+-o pin                           Pin the screenshot to the screen
+-o clipboard                     Copy the screenshot
+-o quick-save                    Save the screenshot to the Quick Save folder
+-o file-dialog                   Show the file save dialog after the screenshot
+-o printer                       Send the screenshot to the printer
+-o success                       Save the screenshot to nowhere, but mark it as success
+                                 A successful screenshot will be recorded (and can be reviewed)
+                                 and can invoke Auto Save (if you have enabled that in the Preferences)
+```
 
 > For example:
 >
@@ -77,3 +89,18 @@ The above paste options can be combine with `--pos` to specify the screen positi
                                       the toolbar will be automatically hidden, press Space key if you need it)
     --config=/path/to/config.ini      *Specify the path (absolute/relative) to the config file
                                       (double quote the path if it contains any space)
+
+# PRO Options
+
+Besides above options, the PRO version additionally offers the following options:
+
+    external COMMAND                  Run an external program with arguments
+                                      e.g. external notepad c:/123.txt will open c:/123.txt with Notepad
+    switch-group-prev                 Switch to last active image group
+    disable-hotkeys                   Disable global hotkeys
+    enable-hotkeys                    Enable global hotkeys
+    toggle-hotkeys                    Disable/Enable global hotkeys
+    clear-snip-history                Clear the snip records
+    open-preferences                  Open the Preferences Dialog
+    docs                              Open the Help Dialog
+    exit                              Quit Snipaste
