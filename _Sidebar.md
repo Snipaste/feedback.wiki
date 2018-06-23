@@ -6,7 +6,7 @@
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
 
-** PRO Features**
+**PRO Features**
 * English: [[PRO]]
 * 简体中文: [[专业版]]
 
