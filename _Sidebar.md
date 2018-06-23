@@ -6,6 +6,10 @@
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
 
+** PRO Features**
+* English: [[PRO]]
+* 简体中文: [[专业版]]
+
 **Advanced Tips**
 * English: [[Advanced Tips]]
 * 简体中文：[[高级技巧]]
