@@ -1,3 +1,28 @@
+## v2.0
+> 2018.07.18
+
+### New:
+* **Snipaste 2.0 PRO** is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx)!
+* NOTE: Snipaste 2.x is free for PERSONAL USE only! For business use, please buy Snipaste 2.x PRO or use Snipaste 1.x
+* Option: Keep responsive [#19](https://github.com/Snipaste/feedback/issues/19)
+* Custom-Snip-Dialog (previously Delayed-Snip-Dialog), which allows you to specify the position, size and delay time of the next snipping
+
+### Fixed:
+* A few bugs that may cause crashes
+* Poor IO performance due to startup as admin [#19](https://github.com/Snipaste/feedback/issues/19)
+* Incorrect image DPI when copied as Window Bitmap [#811](https://github.com/Snipaste/feedback/issues/811)
+* Hotkeys for image zooming and opacity tuning are ineffective
+* Some other bugs: [#829](https://github.com/Snipaste/feedback/issues/829) [#839 ](https://github.com/Snipaste/feedback/issues/839) [#869](https://github.com/Snipaste/feedback/issues/869) [#931](https://github.com/Snipaste/feedback/issues/931)
+
+### Improved:
+* Updated command line options
+* Removed some unnecessary [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs)
+* Avoid interface element detection for unresponding windows
+* Restore the previous zooming level of the image window if reset twice [#323](https://github.com/Snipaste/feedback/issues/323)
+* When there is only one text annotation on the image window, you can copy the text via its context menu
+* Disable text shadow if the color is semi-transparent
+* Minor adjustments to the appearances of arrow annotations
+
 ## v1.16.2
 > 2018.01.22
 
