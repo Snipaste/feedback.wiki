@@ -2,7 +2,7 @@
 > 2018.07.18
 
 ### New:
-* **Snipaste 2.0 PRO** is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx)!
+* **Snipaste 2.0 PRO** is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx)! ([PRO Features](https://github.com/Snipaste/feedback/wiki/PRO))
 * NOTE: Snipaste 2.x is free for PERSONAL USE only! For business use, please buy Snipaste 2.x PRO or use Snipaste 1.x
 * Option: Keep responsive [#19](https://github.com/Snipaste/feedback/issues/19)
 * Custom-Snip-Dialog (previously Delayed-Snip-Dialog), which allows you to specify the position, size and delay time of the next snipping
