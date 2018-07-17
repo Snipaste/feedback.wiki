@@ -55,7 +55,7 @@ Please note that these versions are independent! Buying one won't activate the o
 
    It works like this:
 
-   ![paster_crop](https://user-images.githubusercontent.com/2010459/42833485-bf4b8426-8a26-11e8-8ee6-4a873c6d7c3b.gif)
+   ![paster_crop](https://user-images.githubusercontent.com/2010459/42834095-a90a6928-8a28-11e8-9460-d5a39f145d35.gif)
 
 3. Image multi-selection
 
