@@ -4,7 +4,7 @@
 > 
 
 The desktop and Steam versions will be released a bit later though. The differences are:
-* The Microsoft Store version binds to your Microsoft account. You can use it on all your Windows 10 devices.
+* The Microsoft Store version is bound to your Microsoft account. You can use it on all your Windows 10 devices.
 * The desktop version would be cross-platform, but can only be activated on limited number of devices.
 * The licensing strategy of the Steam version is undetermined yet.
 
