@@ -1,6 +1,8 @@
-~~Snipaste 2.0 PRO is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx).~~
+Snipaste 2.0 PRO is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx)!
+* Price: **$ 19.99 USD** (Limited-time special offer: **15.99 USD**, till end of June ⏱ )
+* If you have donated before or helped translations of Snipaste, please wait. I will soon send you emails and offer you a free license or additional discount. 😉
 
-> Snipaste 2.x is free for PERSONAL USE only! For business use, please buy Snipaste 2.x PRO or use Snipaste 1.x.
+> NOTE: Snipaste 2.x is free for PERSONAL USE only! For business use, please buy Snipaste 2.x PRO or use Snipaste 1.x.
 
 The desktop and Steam versions will be released a bit later though. The differences are:
 * The Microsoft Store version is bound to your Microsoft account. You can use it on all your Windows 10 devices.
