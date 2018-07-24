@@ -1,3 +1,16 @@
+## v2.0.1
+> 2018.07.25
+
+### Fixed:
+* Super-snip is not working after disabling hot corners
+* Super-snip cannot capture the start menu
+* Resizing an image window causes other selected image windows to move
+* Copying the image window of a paused GIF still gets the animated image
+* Other minor bugs
+
+### Improved:
+* Asynchronize auto-save and quick-save to prevent hangs
+
 ## v2.0
 > 2018.07.18
 
