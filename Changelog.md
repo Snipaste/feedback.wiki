@@ -1,6 +1,9 @@
 ## v2.0.1
 > 2018.07.25
 
+### ADD:
+* Spanish (Mexico) translation (thanks to [enriquedfa](https://github.com/enriquedfa))
+
 ### Fixed:
 * Super-snip is not working after disabling hot corners
 * Super-snip cannot capture the start menu
