@@ -1,7 +1,7 @@
 ## v2.0.1
 > 2018.07.25
 
-### ADD:
+### NEW:
 * Spanish (Mexico) translation (thanks to [enriquedfa](https://github.com/enriquedfa))
 
 ### Fixed:
