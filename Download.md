@@ -12,6 +12,7 @@
 
 ## macOS
 - [1.16.2 Beta](https://dl.snipaste.com/mac-beta)
+- Or install via **brew cast**: `brew cask install snipaste`
 
 ## Linux
 - Working on it...
