@@ -55,7 +55,8 @@ These are settings without user interface. Please use them with caution.
     ; Do not omit sythesized key 'C' (since v1.8.4)
     ; Some of the dictionary programs sends synthesized Ctrl + C when mouse left button is released,
     ; so Snipaste needs to omit the synthesized 'C' to make snipping work properly.
-    ; If this function, on the contrary, annoys you (for example, a GoldenDict user), you may set this option to true
+    ; If this function, on the contrary, annoys you (for example, a GoldenDict user, or Snipaste
+    ; is running in a virtual machine / controlled remotely by TeamViewer, etc.), you should set this option to true
     ; Windows ONLY
     ; Valid vaules：true, false
 
@@ -92,7 +93,8 @@ These are settings without user interface. Please use them with caution.
     ; Fake software version (since v1.12)
     ; Only for debug purpose
     ; You can fake a lower version to force the download of the latest version when checking for updates
-    ; You can also fake a higher version to skip certain versions (for example, if specified to 1.99, Snipaste will be updated only when its version reaches 1.99)
+    ; You can also fake a higher version to skip certain versions (for example, if specified to 1.99,
+    ; Snipaste will be updated only when its version reaches 1.99)
 
 **fake_version=1.11.0**
 
