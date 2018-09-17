@@ -3,7 +3,7 @@
 
 ### NEW:
 * [PRO] Support rotation of the rectangle/ellipse annotation
-* [PRO] Support custom zooming of paster
+* [PRO] Support custom zooming of the image window
 * [PRO] Support choosing a custom background color for the image window #953
 * [PRO] More preset commands
 * [PRO] [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/auto_download_max_image_size_mb
@@ -25,7 +25,7 @@
 * [PRO] Support expanding enviroment variables in running 'external' command
 * Allow smaller text annotations
 * Double tap Esc to quit whiteboard mode
-* Remove leading/trailing space when converting plain text to paster (the text source is untouched)
+* Remove leading/trailing space when converting plain text to an image (the text source is untouched)
 
 ## v2.0.1
 > 2018.07.25
