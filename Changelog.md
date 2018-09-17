@@ -24,7 +24,7 @@
 * [PRO] By dragging an image on a webpage to an image window, the original image will be automatically downloaded as long as its url starts with http/https (previouly the url format is much restricted)
 * [PRO] Support expanding enviroment variables in running 'external' command
 * Allow smaller text annotations
-* Double tap Esc to quit whiteboard mode
+* Double tap Esc to quit the whiteboard mode
 * Remove leading/trailing space when converting plain text to an image (the text source is untouched)
 
 ## v2.0.1
