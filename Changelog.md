@@ -1,3 +1,32 @@
+## v2.1
+> 2018.09.__
+
+### NEW:
+* [PRO] Support rotation of the rectangle/ellipse annotation
+* [PRO] Support custom zooming of paster
+* [PRO] Support choosing a custom background color for the image window #953
+* [PRO] More preset commands
+* [PRO] [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/auto_download_max_image_size_mb
+    * To restrict the maximum image size of auto download
+
+### Fixed:
+* [PRO] Multiple selected image windows cannot be moved together with arrow keys
+* Snipping may quit immediately if the start menu is previously active
+* Position jump when moving or resizing an annotation by dragging it
+* Snipping a full-screen browser which is playing a video then press Esc to quit snipping causes the video to quit full-screen
+* Another potential crash bug
+
+### Improved:
+* [PRO] Use Ctrl-Shift-C / Ctrl-Shift-V to copy/paste an annotation, avoiding conflicts with copying/pasting the image
+* [PRO] You can also clone the selected annotation by holding Ctrl and dragging it
+* [PRO] Even without checking 'Auto detect UI elements', you can scroll the mouse wheel to enter element detection mode
+* [PRO] Improve bulk move of image windows, ensuring that they will end up with the same move offset
+* [PRO] By dragging an image on a webpage to an image window, the original image will be automatically downloaded as long as its url starts with http/https (previouly the url format is much restricted)
+* [PRO] Support expanding enviroment variables in running 'external' command
+* Allow smaller text annotations
+* Double tap Esc to quit whiteboard mode
+* Remove leading/trailing space when converting plain text to paster (the text source is untouched)
+
 ## v2.0.1
 > 2018.07.25
 
@@ -5,9 +34,9 @@
 * Spanish (Mexico) translation (thanks to [enriquedfa](https://github.com/enriquedfa))
 
 ### Fixed:
-* Super-snip is not working after disabling hot corners
-* Super-snip cannot capture the start menu
-* Resizing an image window causes other selected image windows to move
+* [PRO] Super-snip is not working after disabling hot corners
+* [PRO] Super-snip cannot capture the start menu
+* [PRO] Resizing an image window causes other selected image windows to move
 * Copying the image window of a paused GIF still gets the animated image
 * Other minor bugs
 
