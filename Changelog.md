@@ -25,7 +25,7 @@
 * [PRO] Support expanding enviroment variables in running 'external' command
 * Allow smaller text annotations
 * Double tap Esc to quit the whiteboard mode
-* Remove leading/trailing space when converting plain text to an image (the text source is untouched)
+* Remove leading/trailing whitespace when converting plain text to an image (the text source is untouched)
 
 ## v2.0.1
 > 2018.07.25
