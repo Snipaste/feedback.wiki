@@ -4,10 +4,11 @@
 ### NEW:
 * [PRO] Support rotation of the rectangle/ellipse annotation
 * [PRO] Support custom zooming of the image window
-* [PRO] Support choosing a custom background color for the image window #953
+* [PRO] Support choosing a custom background color for the image window [#953](https://github.com/Snipaste/feedback/issues/953)
 * [PRO] More preset commands
 * [PRO] [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): Misc/auto_download_max_image_size_mb
     * To restrict the maximum image size of auto download
+* Support italic text annotation
 
 ### Fixed:
 * [PRO] Multiple selected image windows cannot be moved together with arrow keys
