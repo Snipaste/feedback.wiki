@@ -10,13 +10,6 @@
     * To restrict the maximum image size of auto download
 * Support italic text annotation
 
-### Fixed:
-* [PRO] Multiple selected image windows cannot be moved together with arrow keys
-* Snipping may quit immediately if the start menu is previously active
-* Position jump when moving or resizing an annotation by dragging it
-* Snipping a full-screen browser which is playing a video then press Esc to quit snipping causes the video to quit full-screen
-* Another potential crash bug
-
 ### Improved:
 * [PRO] Use Ctrl-Shift-C / Ctrl-Shift-V to copy/paste an annotation, avoiding conflicts with copying/pasting the image
 * [PRO] You can also clone the selected annotation by holding Ctrl and dragging it
@@ -27,6 +20,13 @@
 * Allow smaller text annotations
 * Double tap Esc to quit the whiteboard mode
 * Remove leading/trailing whitespace when converting plain text to an image (the text source is untouched)
+
+### Fixed:
+* [PRO] Multiple selected image windows cannot be moved together with arrow keys
+* Snipping may quit immediately if the start menu is previously active
+* Position jump when moving or resizing an annotation by dragging it
+* Snipping a full-screen browser which is playing a video then press Esc to quit snipping causes the video to quit full-screen
+* Another potential crash bug
 
 ## v2.0.1
 > 2018.07.25
