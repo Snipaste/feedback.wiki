@@ -124,6 +124,11 @@ These are settings without user interface. Please use them with caution.
 
 **path_simplify_tolerance=2.5**
 
+    ; Set the maximum image file size for auto download (by dragging an image on the webpage to an image window) (since v2.1)
+    ; The default value is 20.0 (MB)
+
+**auto_download_max_image_size_mb=20**
+
 ## [Log]
 
     ; Specify the log file name (since v1.12)
