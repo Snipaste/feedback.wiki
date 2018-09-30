@@ -11,13 +11,13 @@
 * Support italic text annotation
 
 ### Improved:
-* [PRO] Use Ctrl-Shift-C / Ctrl-Shift-V to copy/paste an annotation, avoiding conflicts with copying/pasting the image
 * [PRO] You can also clone the selected annotation by holding Ctrl and dragging it
 * [PRO] Even without checking 'Auto detect UI elements', you can scroll the mouse wheel to enter element detection mode
 * [PRO] Improve bulk move of image windows, ensuring that they will end up with the same move offset
 * [PRO] By dragging an image on a webpage to an image window, the original image will be automatically downloaded as long as its url starts with http/https (previouly the url format is much restricted)
 * [PRO] Support expanding enviroment variables in running 'external' command
 * [PRO] Disable 'Copy as file' by default
+* Use Ctrl-Shift-C / Ctrl-Shift-V to copy/paste an annotation, avoiding conflicts with copying/pasting the image
 * Allow smaller text annotations
 * Double tap Esc to quit the whiteboard mode
 * Remove leading/trailing whitespace when converting plain text to an image (the text source is untouched)
