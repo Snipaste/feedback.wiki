@@ -17,6 +17,7 @@
 * [PRO] Improve bulk move of image windows, ensuring that they will end up with the same move offset
 * [PRO] By dragging an image on a webpage to an image window, the original image will be automatically downloaded as long as its url starts with http/https (previouly the url format is much restricted)
 * [PRO] Support expanding enviroment variables in running 'external' command
+* [PRO] Disable 'Copy as file' by default
 * Allow smaller text annotations
 * Double tap Esc to quit the whiteboard mode
 * Remove leading/trailing whitespace when converting plain text to an image (the text source is untouched)
