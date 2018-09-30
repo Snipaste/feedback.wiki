@@ -1,5 +1,5 @@
 ## v2.1
-> 2018.09.__
+> 2018.10.01
 
 ### NEW:
 * [PRO] Support rotation of the rectangle/ellipse annotation
