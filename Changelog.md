@@ -1,3 +1,14 @@
+## v2.1.1
+> 2018.10.18
+
+### New:
+* **Support run as admin at startup**
+* Options to customize the functions of double-click and middle-click for snipping
+* [PRO] Support toggling shadow/topmostness for multiple selected image windows
+
+### Improved:
+* Various minor improvements
+
 ## v2.1
 > 2018.10.01
 
