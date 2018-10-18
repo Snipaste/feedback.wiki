@@ -1,3 +1,8 @@
+## v2.1.2
+> 2018.10.18
+
+* Fixed unable to launch after checking "run as admin at startup"
+
 ## v2.1.1
 > 2018.10.18
 
