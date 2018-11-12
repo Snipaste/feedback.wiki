@@ -117,13 +117,6 @@ These are settings without user interface. Please use them with caution.
 
 **uppercase_hex_color=true**
 
-    ; The error tolerance for path simplification of the pencil tool (since 1.13)
-    ; This value indicates the maximum distance (in pixels) that the simplified path
-    ; is allowed to deviate from the original path
-    ; The default value is 2.5 * DPI scale factor
-
-**path_simplify_tolerance=2.5**
-
     ; Set the maximum image file size for auto download (by dragging an image on the webpage to an image window) (since v2.1)
     ; The default value is 20.0 (MB)
 
