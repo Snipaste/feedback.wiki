@@ -1,11 +1,11 @@
 ## v2.1.3
 > 2018.11.12
 
-Fixed:
+### Fixed:
 * Various bugs of the annotation tools (thanks to StarryVoid)
 * Incorrect timestamp format under certain Region Format #969
 
-Improved:
+### Improved:
 * Much smoother lines for the Pencil tool
 * Better performance for freehand drawing (including pencil, eraser and mosaic tools)
 * Support the Menu key on image windows
