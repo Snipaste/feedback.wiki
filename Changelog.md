@@ -3,7 +3,7 @@
 
 ### Fixed:
 * Various bugs of the annotation tools (thanks to StarryVoid)
-* Incorrect timestamp format under certain Region Format #969
+* Incorrect timestamp format under certain Region Format [#969](https://github.com/Snipaste/feedback/issues/969)
 
 ### Improved:
 * Much smoother lines for the Pencil tool
