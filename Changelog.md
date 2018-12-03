@@ -1,3 +1,10 @@
+## v2.1.4
+> 2018.12.03
+
+### Fixed:
+* Incorrect cursor shapes on some boundary conditions in the annotation mode
+* Failing to start on some rare conditions
+
 ## v2.1.3
 > 2018.11.12
 
