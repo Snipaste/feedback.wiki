@@ -38,8 +38,7 @@
     * Open 'Task scheduler', find the task whose name starts with 'Snipaste', delete it, then check 'Run on system startup' and 'As administrator' again.
     * Quit Snipaste, open `config.ini`, change the line 'startup_fix=true' to 'startup_fix=false', save it and quit, then open Snipaste and check 'Run on system startup' and 'As administrator' again.
 * Windows Store version:
-  * Before v1.15.2, by default Snipaste runs on system boot and does not offer a switch for the moment. If you need to turn it off, please go to 'Task Manager' - 'Startup', find 'Snipaste' and disable it.
-  * Since v1.15.2, you can toggle this option in the Preferences Dialog. However, if you ever disabled the startup task in Task Manager and now wish to turn it on, you would need to manually enable the task in the Task Manager once.
+  * Go to 'Task Manager' - 'Startup', find 'Snipaste' and check if it is disabled.
 
 ### UI elements in the web browser cannot be automatically detected when snipping
 * For Google Chrome, please open the page `chrome://accessibility/`, then enable `Native accessibility API support` and `Web accessibility`.
