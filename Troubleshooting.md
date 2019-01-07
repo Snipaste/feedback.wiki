@@ -39,6 +39,7 @@
     * Quit Snipaste, open `config.ini`, change the line 'startup_fix=true' to 'startup_fix=false', save it and quit, then open Snipaste and check 'Run on system startup' and 'As administrator' again.
 * Windows Store version:
   * Go to 'Task Manager' - 'Startup', find 'Snipaste' and check if it is disabled.
+  * For some users, Snipaste will fail to run if 'As admin' is enabled. To fix it, please open 'config.ini' in '%LOCALAPPDATA%\Packages\45479liulios.17062D84F7C46_p7pnf6hceqser\LocalState`, delete the line `as_admin=true`, save the file and then restart Snipaste.
 
 ### UI elements in the web browser cannot be automatically detected when snipping
 * For Google Chrome, please open the page `chrome://accessibility/`, then enable `Native accessibility API support` and `Web accessibility`.
