@@ -31,11 +31,11 @@ Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and
 * Hold <kbd>Mouse left button</kbd> + <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> (**Recommended!** You can move, enlarge and shrink the area in this way.）
 * Move the area： <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
 * Enlarge the area：<kbd>Ctrl</kbd> + <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
-* Shrink the area：<kbd> Shift</kbd> + <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
+* Shrink the area：<kbd>Shift</kbd> + <kbd>↑</kbd> <kbd>←</kbd> <kbd>↓</kbd> <kbd>→</kbd>
 
 #### The magnifier
 * The magnifier will automatically appear when it should
-* If it is not visible when you need it, hold <kbd> Alt</kbd> 
+* If it is not visible when you need it, hold <kbd>Alt</kbd> 
 
 #### Pick and copy the color (in RGB/Hex)
 * Press <kbd>C</kbd> when the magnifier is visible. You can then press <kbd>F3</kbd> to paste it as a color card, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste it into other programs
