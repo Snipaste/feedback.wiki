@@ -41,7 +41,7 @@
 * If <kbd>Shift</kbd> key is held down when dropping image on image window, create an image window instead of replacing the underlying one
 
 ### Other solved issues:
-* [#833](https://github.com/Snipaste/feedback/issues/833) [#910](https://github.com/Snipaste/feedback/issues/910) # 981 [#1045](https://github.com/Snipaste/feedback/issues/1045) [#1050](https://github.com/Snipaste/feedback/issues/1050) [#1077](https://github.com/Snipaste/feedback/issues/1077) [#1080](https://github.com/Snipaste/feedback/issues/1080) [#1086](https://github.com/Snipaste/feedback/issues/1086) [#1098](https://github.com/Snipaste/feedback/issues/1098) [#1099](https://github.com/Snipaste/feedback/issues/1099) [#1103](https://github.com/Snipaste/feedback/issues/1103) [#1105](https://github.com/Snipaste/feedback/issues/1105)
+* [#833](https://github.com/Snipaste/feedback/issues/833) [#910](https://github.com/Snipaste/feedback/issues/910) [#981](https://github.com/Snipaste/feedback/issues/981) [#1045](https://github.com/Snipaste/feedback/issues/1045) [#1050](https://github.com/Snipaste/feedback/issues/1050) [#1077](https://github.com/Snipaste/feedback/issues/1077) [#1080](https://github.com/Snipaste/feedback/issues/1080) [#1086](https://github.com/Snipaste/feedback/issues/1086) [#1098](https://github.com/Snipaste/feedback/issues/1098) [#1099](https://github.com/Snipaste/feedback/issues/1099) [#1103](https://github.com/Snipaste/feedback/issues/1103) [#1105](https://github.com/Snipaste/feedback/issues/1105)
 * Thank you so much for your suggestions and bug reports
 
 ## v2.1.4
