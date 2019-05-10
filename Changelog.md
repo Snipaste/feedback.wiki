@@ -1,3 +1,49 @@
+## v2.2
+> 2019.05.??
+
+### Fixed:
+* [Mac] Dark mode support
+* [Mac] Support touchpad gestures
+   * Pinch/rotation/scroll/two-finger-double-tap
+* [Mac] Support image window resizing by dragging borders/corners
+* [PRO] Support copy/save image with shadow borders
+* [PRO] More arrow styles
+* [PRO] Support annotation in image window under thumbnail mode
+* [PRO] Support using variables in auto-save/quick-save paths
+   * So your screenshots can be put into different folders named by dates
+* [PRO] Support reedit for rectangle eraser
+* [PRO] Support rotation of mosaic/blur/marker-pen items
+* [PRO] Support modifier key customization for super-snip
+   * For Windows, you may also use super-snip to trigger a normal snip [#1085](https://github.com/Snipaste/feedback/issues/1085)
+* [PRO] Add option: Snip/default_shape
+* [PRO] Add CLI commands
+   * pick-color [#1096](https://github.com/Snipaste/feedback/issues/1096)
+   * paste-as-image
+* New menu entries for image window:
+  * Image processing (rotate/flip)
+  * Copy unscaled image [#1025](https://github.com/Snipaste/feedback/issues/1025)
+* New advanced option: Output/auto_alpha_channel_removal [#1077](https://github.com/Snipaste/feedback/issues/1077)
+* Support annotation shape switch with Ctrl+1/2/3... [#664](https://github.com/Snipaste/feedback/issues/664)
+
+### Fixed:
+* [Mac] Fix IME problems
+* [Mac] Fix image format, size and color profile for copying/saving [#836](https://github.com/Snipaste/feedback/issues/836) [#881](https://github.com/Snipaste/feedback/issues/881) [#946](https://github.com/Snipaste/feedback/issues/946) [#959](https://github.com/Snipaste/feedback/issues/959) [#971](https://github.com/Snipaste/feedback/issues/971)
+* [Mac] Fix window levels
+* [Mac] Fix image DPI when reading from clipboard/file [#1031](https://github.com/Snipaste/feedback/issues/1031)
+* [Mac] Fix occasionally high CPU usage [#787](https://github.com/Snipaste/feedback/issues/787)
+* [Mac] Fix compatibility with Eudic [#1012](https://github.com/Snipaste/feedback/issues/1012)
+* [Mac] Reduce sensitivity of scrolling gesture [#951](https://github.com/Snipaste/feedback/issues/951)
+* [UWP] Incapable of purchasing when launched as admin [#1059](https://github.com/Snipaste/feedback/issues/1059)
+
+### Improved:
+* [PRO] While dragging to thumbnail, click left button to cancel dragging
+* Improved outlined text rendering
+* If <kbd>Shift</kbd> key is held down when dropping image on image window, create an image window instead of replacing the underlying one
+
+### Other solved issues:
+* [#833](https://github.com/Snipaste/feedback/issues/833) [#910](https://github.com/Snipaste/feedback/issues/910) # 981 [#1045](https://github.com/Snipaste/feedback/issues/1045) [#1050](https://github.com/Snipaste/feedback/issues/1050) [#1077](https://github.com/Snipaste/feedback/issues/1077) [#1080](https://github.com/Snipaste/feedback/issues/1080) [#1086](https://github.com/Snipaste/feedback/issues/1086) [#1098](https://github.com/Snipaste/feedback/issues/1098) [#1099](https://github.com/Snipaste/feedback/issues/1099) [#1103](https://github.com/Snipaste/feedback/issues/1103) [#1105](https://github.com/Snipaste/feedback/issues/1105)
+* Thank you so much for your suggestions and bug reports
+
 ## v2.1.4
 > 2018.12.03
 
