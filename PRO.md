@@ -122,7 +122,7 @@ Please note that these versions are independent! Buying one won't activate the o
 
 1. Re-edit the annotations
 
-   You are allowed to re-edit the annotations of the selected type on the paint bar. You can also press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy a selected annotation and then press <kbd>Ctrl</kbd> + <kbd>V</kbd> to make a clone. Press <kbd>Del</kbd> to delete it.
+   You are allowed to re-edit the annotations of the selected type on the paint bar. You can also press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> to copy a selected annotation and then press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> to make a clone. Press <kbd>Del</kbd> to delete it.
 
    ![reedit](https://user-images.githubusercontent.com/2010459/42724511-601c23d4-87a6-11e8-8e97-564e8fcd9ddf.gif)
 
