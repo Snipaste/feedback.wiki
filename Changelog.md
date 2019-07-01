@@ -16,8 +16,7 @@
 * Better outlined text rendering
 * If <kbd>Shift</kbd> key is held down when dropping image on image window, create an image window instead of replacing the underlying one
 
-
-## New PRO Features
+### New PRO Features
 
 * Support copy/save image with shadow borders
 * More arrow styles
@@ -25,7 +24,7 @@
 * Support using variables in auto-save/quick-save paths
    * So screenshots can be put into different folders named by dates
 * Support reedit for rectangle eraser
-* Support rotation of most anootations
+* Support rotation of most annotations
 * Support modifier key customization for super-snip
 * Support super-snip to trigger a normal snip [#1085](https://github.com/Snipaste/feedback/issues/1085)
 * Add an option to choose default annotation for snipping
