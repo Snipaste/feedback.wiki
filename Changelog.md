@@ -34,6 +34,7 @@
    * pick-color [#1096](https://github.com/Snipaste/feedback/issues/1096)
    * transparent-whiteboard [#1155](https://github.com/Snipaste/feedback/issues/1155)
    * paste-as-image
+   * paste-as-plain-text
 * While dragging to thumbnail, click left button to cancel dragging
 * Imporve foreground application detection for hotkey blacklist
 
