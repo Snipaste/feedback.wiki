@@ -25,7 +25,7 @@
 * Support using variables in auto-save/quick-save paths
    * So screenshots can be put into different folders named by dates
 * Support reedit for rectangle eraser
-* Support rotation of mosaic/blur/marker-pen items
+* Support rotation of most anootations
 * Support modifier key customization for super-snip
 * Support super-snip to trigger a normal snip [#1085](https://github.com/Snipaste/feedback/issues/1085)
 * Add an option to choose default annotation for snipping
