@@ -6,7 +6,9 @@
   * Image processing (rotate/flip)
   * Copy unscaled image [#1025](https://github.com/Snipaste/feedback/issues/1025)
 * Support annotation shape switch with Ctrl+1/2/3... [#664](https://github.com/Snipaste/feedback/issues/664)
-* New advanced option: Output/auto_alpha_channel_removal [#1077](https://github.com/Snipaste/feedback/issues/1077)
+* New advanced option
+  * Output/auto_alpha_channel_removal [#1077](https://github.com/Snipaste/feedback/issues/1077)
+  * Annotate/auto_select_on_creation [#1126](https://github.com/Snipaste/feedback/issues/1126)
 
 ### Fixed:
 * [UWP] Incapable of purchasing when launched as admin [#1059](https://github.com/Snipaste/feedback/issues/1059)
