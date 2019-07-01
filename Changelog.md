@@ -26,7 +26,7 @@
 * Support reedit for rectangle eraser
 * Support rotation of most annotations
 * Support modifier key customization for super-snip
-* Support super-snip to trigger a normal snip [#1085](https://github.com/Snipaste/feedback/issues/1085)
+* Support super-snip to trigger a normal snip (Windows) [#1085](https://github.com/Snipaste/feedback/issues/1085)
 * Add an option to choose default annotation for snipping
 * Add more CLI commands (you can bind them to global hotkeys):
    * pick-color [#1096](https://github.com/Snipaste/feedback/issues/1096)
