@@ -110,6 +110,22 @@ These are settings without user interface. Please use them with caution.
 
 **exchange_wasd_and_arrow_keys=true**
 
+## [Annotate]
+
+    ; Automatically select the annoation after creating it (>= v2.2)
+    ; The default value is 
+    ; Valid vaules：true, false
+
+**auto_select_on_creation=true**
+
+## [Output]
+
+    ; When saving an image, examine if it has any translucent pixels. If no, remove its alpha channel to reduce the file size (>= v2.2)
+    ; The default value is true
+    ; Valid vaules：true, false
+
+**auto_alpha_channel_removal=true**
+
 ## [Misc]
 
     ; Use uppercase letters for Hex colors (since v1.13.2）
