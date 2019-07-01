@@ -43,6 +43,7 @@
 * Support dark mode
 * Support touchpad gestures for image windows
    * Pinch/rotation/scroll/two-finger-double-tap
+* Support CLI options
 * Support image window resizing by dragging borders/corners
 * Keep image windows visible on all desktops
 * Reduce sensitivity of scrolling gesture [#951](https://github.com/Snipaste/feedback/issues/951)
