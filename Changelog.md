@@ -28,13 +28,13 @@
 * Support rotation of mosaic/blur/marker-pen items
 * Support modifier key customization for super-snip
    * For Windows, you may also use super-snip to trigger a normal snip [#1085](https://github.com/Snipaste/feedback/issues/1085)
-* Add option to choose default annotation for snipping
+* Add an option to choose default annotation for snipping
 * Add more CLI commands (you can bind them to global hotkeys):
    * pick-color [#1096](https://github.com/Snipaste/feedback/issues/1096)
    * transparent-whiteboard [#1155](https://github.com/Snipaste/feedback/issues/1155)
    * paste-as-image
 * While dragging to thumbnail, click left button to cancel dragging
-* Imporved foreground application detection for hotkey blacklist
+* Imporve foreground application detection for hotkey blacklist
 
 ## v2.2 Beta for Mac
 
