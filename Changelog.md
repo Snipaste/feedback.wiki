@@ -19,23 +19,22 @@
 
 ## New PRO Features
 
-* [PRO] Support copy/save image with shadow borders
-* [PRO] More arrow styles
-* [PRO] Support annotation in image window under thumbnail mode
-* [PRO] Support using variables in auto-save/quick-save paths
+* Support copy/save image with shadow borders
+* More arrow styles
+* Support annotation in image window under thumbnail mode
+* Support using variables in auto-save/quick-save paths
    * So your screenshots can be put into different folders named by dates
-* [PRO] Support reedit for rectangle eraser
-* [PRO] Support rotation of mosaic/blur/marker-pen items
-* [PRO] Support modifier key customization for super-snip
+* Support reedit for rectangle eraser
+* Support rotation of mosaic/blur/marker-pen items
+* Support modifier key customization for super-snip
    * For Windows, you may also use super-snip to trigger a normal snip [#1085](https://github.com/Snipaste/feedback/issues/1085)
-* [PRO] Add option to choose default annotation for snipping
-* [PRO] Add more CLI commands (you can bind them to global hotkeys):
+* Add option to choose default annotation for snipping
+* Add more CLI commands (you can bind them to global hotkeys):
    * pick-color [#1096](https://github.com/Snipaste/feedback/issues/1096)
    * transparent-whiteboard [#1155](https://github.com/Snipaste/feedback/issues/1155)
    * paste-as-image
-* [PRO] While dragging to thumbnail, click left button to cancel dragging
-* [PRO] Foreground app detection for hotkey blacklist
-
+* While dragging to thumbnail, click left button to cancel dragging
+* Imporved foreground application detection for hotkey blacklist
 
 ## v2.2 Beta for Mac
 
