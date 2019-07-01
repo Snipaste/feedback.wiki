@@ -97,10 +97,10 @@ Besides above options, the PRO version additionally offers the following options
     external COMMAND                  Run an external program with arguments
                                       e.g. external notepad c:/123.txt will open c:/123.txt with Notepad
     pick-color                        Pick and copy a pixel value on the screen
-    paste-as-image                    Try to convert the content in the clipboard to an image and send Ctrl-V
-                                      (Windows Only)
+    paste-as-image                    Try to convert the content (e.g. text) in the clipboard to an image and send Ctrl-V
+                                      (Windows only)
     paste-as-plain-text               Convert the html text in the clipboard to plain text and send Ctrl-V
-                                      (Windows Only)
+                                      (Windows only)
     transparent-whiteboard            A speciall whiteboard mode with tranparent background instead of a static screenshot
     switch-group-prev                 Switch to last active image group
     disable-hotkeys                   Disable global hotkeys
