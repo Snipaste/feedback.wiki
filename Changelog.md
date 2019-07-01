@@ -25,8 +25,8 @@
 * Support annotation in image window under thumbnail mode
 * Support using variables in auto-save/quick-save paths
    * So screenshots can be put into different folders named by dates
-* Support reedit for rectangle eraser
 * Support rotation of most annotations
+* Support reedit for rectangular eraser
 * Support modifier key customization for super-snip
 * Support super-snip to trigger a normal snip (Windows) [#1085](https://github.com/Snipaste/feedback/issues/1085)
 * Add an option to choose default annotation for snipping
