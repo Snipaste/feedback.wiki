@@ -2,6 +2,7 @@
 > 2019.07.02
 
 ### Added:
+* Tray icon adapts to light theme of taskbar (Windows 10)
 * Support annotation shape switching with Ctrl+1/2/3... [#664](https://github.com/Snipaste/feedback/issues/664)
 * New menu entries for image window:
   * Image processing (rotate/flip)
