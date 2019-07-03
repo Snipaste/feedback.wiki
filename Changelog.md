@@ -1,7 +1,7 @@
 ## v2.2
 > 2019.07.02
 
-### Added:
+### New:
 * Tray icon adapts to light theme of taskbar (Windows 10)
 * Support annotation shape switching with Ctrl+1/2/3... [#664](https://github.com/Snipaste/feedback/issues/664)
 * New menu entries for image window:
@@ -93,7 +93,7 @@
 ## v2.1
 > 2018.10.01
 
-### NEW:
+### New:
 * [PRO] Support rotation of the rectangle/ellipse annotation
 * [PRO] Support custom zooming of the image window
 * [PRO] Support choosing a custom background color for the image window [#953](https://github.com/Snipaste/feedback/issues/953)
@@ -124,7 +124,7 @@
 ## v2.0.1
 > 2018.07.25
 
-### NEW:
+### New:
 * Spanish (Mexico) translation (thanks to [enriquedfa](https://github.com/enriquedfa))
 
 ### Fixed:
