@@ -1,3 +1,9 @@
+## v2.2.0.1
+> 2019.07.04
+
+### Fixed:
+* Incorrect default tray icon color for Windows versions earlier than Windows 10 (1903)
+
 ## v2.2
 > 2019.07.02
 
