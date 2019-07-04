@@ -58,7 +58,7 @@
 * Fix image format, size and color profile for copying/saving [#836](https://github.com/Snipaste/feedback/issues/836) [#881](https://github.com/Snipaste/feedback/issues/881) [#946](https://github.com/Snipaste/feedback/issues/946) [#959](https://github.com/Snipaste/feedback/issues/959) [#971](https://github.com/Snipaste/feedback/issues/971)
 * Fix window levels
 * Fix image DPI when reading from clipboard/file [#1031](https://github.com/Snipaste/feedback/issues/1031)
-* Fix occasionally high CPU usage [#787](https://github.com/Snipaste/feedback/issues/787)
+* Fix occasional high CPU usage [#787](https://github.com/Snipaste/feedback/issues/787)
 * Fix compatibility with Eudic [#1012](https://github.com/Snipaste/feedback/issues/1012)
 
 ## v2.1.4
