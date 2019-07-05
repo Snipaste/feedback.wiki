@@ -1,3 +1,9 @@
+## v2.2.1 Beta2
+> 2019.07.05
+
+### 修复：
+* [Windows Desktop] False positive by Windows Defender when `Startup as admin` is enabled [#1153](https://github.com/Snipaste/feedback/issues/1153)
+
 ## v2.2.1
 > 2019.07.04
 
