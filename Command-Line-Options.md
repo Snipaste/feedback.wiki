@@ -80,7 +80,8 @@ The above paste options can be combine with `--pos` to specify the screen positi
     show-images                       Show all image windows
     hide-images                       Hide al image windows
     switch-groups                     Show the list of image groups
-    switch-group [GROUPNAME]          Switch to the first group named GROUPNAME
+    create-group GROUPNAME            Create an image group named GROUPNAME
+    switch-group [GROUPNAME]          Switch to the first image group named GROUPNAME
                                       (double quote the name if it contains any space)
                                       If no group name is specified, the next group will be switched to
     no-click-through                  Turn off the mouse-through mode of image windows
