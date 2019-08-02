@@ -79,8 +79,8 @@ The above paste options can be combine with `--pos` to specify the screen positi
     toggle-images                     Show/Hide all image windows
     show-images                       Show all image windows
     hide-images                       Hide al image windows
-    switch-groups                     Show the list of image groups
     create-group GROUPNAME            Create an image group named GROUPNAME
+    switch-groups                     Show the list of image groups
     switch-group [GROUPNAME]          Switch to the first image group named GROUPNAME
                                       (double quote the name if it contains any space)
                                       If no group name is specified, the next group will be switched to
