@@ -72,7 +72,7 @@ The above snip options can be:
 
 The above paste options can be combine with `--pos` to specify the screen position of the floating window:
 
-    --pos X Y                         specify the screen position of the top left corner of the image
+    --pos X Y                         Specify the screen position of the top left corner of the image
 
 # Other Options
 
