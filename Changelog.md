@@ -1,3 +1,11 @@
+## v2.2.1 Beta (Mac)
+> 2019.08.03
+
+* Fix memory leaks
+* Fix background color of some widigets on systems earlier than macOS Mojave
+* Wheeling gesture from touch device repects the settings of image operations [#1193](https://github.com/Snipaste/feedback/issues/1193)
+* Minor UI improvements
+
 ## v2.2.1 Beta2
 > 2019.07.05
 
