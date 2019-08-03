@@ -13,9 +13,10 @@ In other words, if Snipaste is not running, those options will be ignored.
 
 > For example：
 >
-> Set the target of a shortcut (.lnk) to `/path/to/your/Snipaste.exe -snip --full`, or just run the command from another program, Snipaste will enter fullscreen capture mode.
->
-> Note: The Microsoft Store version does not require specifying the path to executable, which means you can use CLI commands like `Snipaste snip --full`.
+> Capture fullscreen and copy it to clipboard:
+> * For Windows desktop version：`X:/path/to/your/Snipaste.exe snip --full -o clipboard`
+> * For Windows Store version：`Snipaste snip --full -o clipboard`
+> * For macOS version：`/Applications/Snipaste.app/Contents/MacOS/Snipaste --full -o clipboard`
 
 # Snip Options
 
