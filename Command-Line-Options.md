@@ -103,7 +103,7 @@ Besides above options, the PRO version additionally offers the following options
                                       (Windows only)
     paste-as-plain-text               Convert the html text in the clipboard to plain text and send Ctrl-V
                                       (Windows only)
-    transparent-whiteboard            A speciall whiteboard mode with tranparent background instead of a static screenshot
+    transparent-whiteboard            A speciall whiteboard mode with tranparent background instead of a freeze screenshot
     switch-group-prev                 Switch to last active image group
     disable-hotkeys                   Disable global hotkeys
     enable-hotkeys                    Enable global hotkeys
