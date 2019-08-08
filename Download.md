@@ -11,8 +11,8 @@
   - [XP](https://dl.snipaste.com/win-xp-cn)
 
 ## macOS
-- [1.16.2 Beta](https://dl.snipaste.com/mac-beta)
-- Or install via **brew cast**: `brew cask install snipaste`
+- [2.2.0 Beta2](https://dl.snipaste.com/mac-beta)
+- Or install via **brew cask**: `brew cask install snipaste`
 
 ## Linux
 - Working on it...
