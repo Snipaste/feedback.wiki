@@ -87,6 +87,7 @@ The above paste options can be combine with `--pos` to specify the screen positi
                                       If no group name is specified, the next group will be switched to
     no-click-through                  Turn off the mouse-through mode of image windows
     toggle-click-through              Toggle the mouse-through mode of image windows
+    show-tray-menu                    Show the tray menu under the cursor
     whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snipping' will be disabled;
                                       the toolbar will be automatically hidden, press Space key if you need it)
     --config=/path/to/config.ini      *Specify the path (absolute/relative) to the config file
