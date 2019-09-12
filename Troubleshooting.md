@@ -67,3 +67,19 @@
  * `System Properties` - `Advanced` - `Performance settings` - `Visual effects` - Check `Show window contents while window dragging` - `OK`
 
   ![](https://cloud.githubusercontent.com/assets/2010459/20704971/25d64640-b65c-11e6-9287-b42309145359.png)
+
+## macOS
+
+### dmg cannot be installed
+* Please try right clicking on it and choose "Open".
+
+### Unable to start the App
+* Please try right clicking on it and choose "Open".
+* If nothing happens, try rebooting your system.
+* Still not working? Please file an [issue](https://github.com/Snipaste/feedback/issues) describing your situations and actions taken as detailed as possible (better with screenshots).
+
+### Unable to detect elements of user interface / Unable to move the cursor with W/A/S/D key
+* Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Accessibility`, remove Snipaste (if exists) and re-add Snipaste.
+
+### Only the desktop is shown when snipping starts
+* There comes a new privilege call 'Screen Recording' with macOS 10.15 Catalina. Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Accessibility`, remove Snipaste (if exists) and re-add Snipaste.
