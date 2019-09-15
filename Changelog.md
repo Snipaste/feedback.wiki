@@ -1,3 +1,22 @@
+## v2.2.2
+> 2019.09.16
+
+* [PRO] Support virtual desktops for image windows
+* [Microsoft Store] Fixed some users cannot enable "Run as admin" for boot on startup
+* New command line option: create-group
+* Support non-English keyboard layout for keybindings
+* Improved cross-DPI support
+* Improved behaviors of whiteboard mode and transparent whiteboard mode
+* Capable to detect webpage area for Chrome with Accessibility disabled
+* Fixed interface free when converting specific HTML to image window
+* Added Korean translation (Thanks to [박경태](https://github.com/parkkyeongtae))
+* Added Czech translation (Thanks to Štěpán Hašler)
+
+## v2.2.2 Beta (Mac)
+> 2019.09.16
+
+* New option: Pin all images on all virtual desktops
+
 ## v2.2 Beta2 (Mac)
 > 2019.08.03
 
