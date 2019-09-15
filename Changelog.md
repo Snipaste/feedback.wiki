@@ -1,10 +1,10 @@
 ## v2.2.2
 > 2019.09.16
 
-* [PRO] Support virtual desktops for image windows
+* [PRO] image windows can be moved to specific virtual desktop / pinned on all desktops
 * [Microsoft Store] Fixed some users cannot enable "Run as admin" for boot on startup
 * New command line option: create-group
-* Support non-English keyboard layout for keybindings
+* Support non-English keyboard layout for key bindings
 * Improved cross-DPI support
 * Improved behaviors of whiteboard mode and transparent whiteboard mode
 * Capable to detect webpage area for Chrome with Accessibility disabled
