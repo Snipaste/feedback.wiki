@@ -1,5 +1,5 @@
 ## v2.2.2
-> 2019.09.16
+> 2019.09.18
 
 * [PRO] image windows can be moved to specific virtual desktop / pinned on all desktops
 * [Microsoft Store] Fixed some users cannot enable "Run as admin" for boot on startup
@@ -13,7 +13,7 @@
 * Added Czech translation (Thanks to Štěpán Hašler)
 
 ## v2.2.2 Beta (Mac)
-> 2019.09.16
+> 2019.09.18
 
 * New option: Pin all images on all virtual desktops
 
