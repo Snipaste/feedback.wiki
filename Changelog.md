@@ -1,3 +1,22 @@
+## v2.2.3
+> 2019.10.06
+
+* [PRO] Support snipping with a fixed aspect ratio
+* [PRO] Fixed crash by first super-snip since launch [#1260](https://github.com/Snipaste/feedback/issues/1260)
+* [PRO] Fixed Image Group Manager window cannot be shown again after first close
+* Fixed Save File Dialog during snipping cannot be cancelled by Esc [#1257](https://github.com/Snipaste/feedback/issues/1257)
+* Fixed a Korean IME issue for text annotation
+* Improved support for Windows high contrast mode
+* Prevent some simple keys to be registered as global hotkeys
+* Other minor improvements
+
+## v2.2.3 Beta (Mac)
+> 2019.10.06
+
+* New option: Pin all images on all virtual desktops
+* Fixed input focus issue of snipping while Keynote is in presentation mode [#1244](https://github.com/Snipaste/feedback/issues/1244)
+* Fixed screenshot in the clipboard is inaccessible after closing the app
+
 ## v2.2.2
 > 2019.09.18
 
@@ -11,11 +30,6 @@
 * Fixed interface free when converting specific HTML to image window
 * Added Korean translation (Thanks to [박경태](https://github.com/parkkyeongtae))
 * Added Czech translation (Thanks to Štěpán Hašler)
-
-## v2.2.2 Beta (Mac)
-> 2019.09.18
-
-* New option: Pin all images on all virtual desktops
 
 ## v2.2 Beta2 (Mac)
 > 2019.08.03
