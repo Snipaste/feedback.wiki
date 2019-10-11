@@ -1,7 +1,7 @@
 ## v2.2.3 Beta2 (Mac)
 > 2019.10.11
 
-* Fixed in input method issue on macOS Catalina [#1280](https://github.com/Snipaste/feedback/issues/1280)
+* Fixed an input method issue on macOS Catalina [#1280](https://github.com/Snipaste/feedback/issues/1280)
 
 ## v2.2.3
 > 2019.10.06
