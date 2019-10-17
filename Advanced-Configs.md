@@ -28,7 +28,8 @@ These are settings without user interface. Please use them with caution.
 **history_dir=c:/abc**
 
     ; Hide the tray icon (since v1.8)
-    ; After hidden, if you want to open the Preferences Dialog, just press Ctrl + Shift + P on the image window
+    ; After hidden, if you want to open the Preferences Dialog,
+    ; just press Ctrl + Shift + P (Windows) / Cmd + , (macOS) on the image window
     ; Valid vaules: true, false
 
 **hide_tray_icon=true**
