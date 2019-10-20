@@ -1,3 +1,21 @@
+## v2.2.4 Beta (Mac)
+> 2019.10.22
+
+* Fixed shortcuts for Cut/Copy/Paste/Select All not working when saving files
+* Fixed CLI option "show-tray-menu" not working
+
+## v2.2.3
+> 2019.10.22
+
+* [PRO] Support bulk zooming for selected image windows
+* Improved support for high-dpi
+  - For multiple screens with different DPI settings, the paint toolbar will be of the same visual size
+* Fixed font color when converting text to image [#1281](https://github.com/Snipaste/feedback/issues/1281)
+* Fixed "Pin on all virtual desktops" not respected after next launch [#1288](https://github.com/Snipaste/feedback/issues/1288)
+* Fixed the paint toolbar not visible when the image window is larger than the desktop [#1291](https://github.com/Snipaste/feedback/issues/1291)
+* New advanced option: `Hotkey2/allow_simple_hotkeys` [#1277](https://github.com/Snipaste/feedback/issues/1277)
+* Improved success rate for CLI invocation
+
 ## v2.2.3 Beta2 (Mac)
 > 2019.10.11
 
