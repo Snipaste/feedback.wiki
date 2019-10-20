@@ -111,6 +111,15 @@ These are settings without user interface. Please use them with caution.
 
 **exchange_wasd_and_arrow_keys=true**
 
+    ; Allow simple hotkeys to be used as global hotkeys (>= v2.2.4)
+    ; Simple hotkeys include:
+    ; single letter keys, number keys, punctuation keys, arrow keys and keys like Esc, Enter, etc.
+    ; and also Shift + letter keys, number keys, punctuation keys
+    ; The default value is false
+    ; Valid values: true, false
+
+**allow_simple_hotkeys=true**
+
 ## [Annotate]
 
     ; Automatically select the annoation after creating it (>= v2.2)
