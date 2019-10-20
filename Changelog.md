@@ -13,7 +13,7 @@
 * Fixed incorrect font color when converting text to image [#1281](https://github.com/Snipaste/feedback/issues/1281)
 * Fixed "Pin on all virtual desktops" not respected after next launch [#1288](https://github.com/Snipaste/feedback/issues/1288)
 * Fixed the paint toolbar not visible when the image window is larger than the desktop [#1291](https://github.com/Snipaste/feedback/issues/1291)
-* New advanced option: `Hotkey2/allow_simple_hotkeys` [#1277](https://github.com/Snipaste/feedback/issues/1277)
+* New advanced config: `Hotkey2/allow_simple_hotkeys` [#1277](https://github.com/Snipaste/feedback/issues/1277)
 * Improved success rate for CLI invocation
 
 ## v2.2.3 Beta2 (Mac)
