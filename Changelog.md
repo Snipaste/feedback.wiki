@@ -2,7 +2,7 @@
 > 2019.10.22
 
 * Fixed shortcuts for Cut/Copy/Paste/Select-All not working when saving files
-* Fixed CLI option "show-tray-menu" not working
+* Fixed CLI option `show-tray-menu` not working
 
 ## v2.2.3
 > 2019.10.22
