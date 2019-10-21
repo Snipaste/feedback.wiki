@@ -4,7 +4,7 @@
 * Fixed shortcuts for Cut/Copy/Paste/Select-All not working when saving files
 * Fixed CLI option `show-tray-menu` not working
 
-## v2.2.3
+## v2.2.4
 > 2019.10.22
 
 * [PRO] Support bulk zooming for selected image windows
