@@ -1,11 +1,11 @@
 ## v2.2.4 Beta (Mac)
-> 2019.10.22
+> 2019.10.24
 
 * Fixed shortcuts for Cut/Copy/Paste/Select-All not working when saving files
 * Fixed CLI option `show-tray-menu` not working
 
 ## v2.2.4
-> 2019.10.22
+> 2019.10.24
 
 * [PRO] Support bulk zooming for selected image windows
 * Improved support for high-dpi
