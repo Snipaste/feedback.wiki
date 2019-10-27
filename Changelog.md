@@ -1,3 +1,13 @@
+## v2.2.5 Beta (Mac)
+> 2019.10.28
+
+* Fixed Cmd+C/Cmd+V has not effect on the snipping window and the image window
+
+## v2.2.5
+> 2019.10.28
+
+* [PRO] Fixed some issules with bulk zooming of image windows [#1304](https://github.com/Snipaste/feedback/issues/1304)
+
 ## v2.2.4 Beta (Mac)
 > 2019.10.24
 
