@@ -2,7 +2,7 @@
 > 2019.11.20
 
 * [PRO] All image operations are supported for multiple selected image windows
-* CLI supports output with a specific file name `-o FILE_NAME`
+* CLI supports output with a specific file name `-o FILE_NAME` [#1321](https://github.com/Snipaste/feedback/issues/1321)
 * Fixed launch problem when scheduled task is disabled
 * Other fixes
 
