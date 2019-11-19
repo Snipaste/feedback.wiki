@@ -35,8 +35,8 @@ In other words, if Snipaste is not running, those options will be ignored.
 
 The above snip options can be:
 
-1. combine with `--delay TIME` to specify the delay time (in seconds), e.g. `snipaste.exe snip --delay 1.5` will start snipping after 1.5 seconds.
-2. combine with `--output` or `-o` to specify the output of the screenshot:
+1. combined with `--delay TIME` to specify the delay time (in seconds), e.g. `snipaste.exe snip --delay 1.5` will start snipping after 1.5 seconds.
+2. combined with `--output` or `-o` to specify the output of the screenshot:
 
 ```
 -o pin                           Pin the screenshot to the screen
