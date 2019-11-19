@@ -41,6 +41,8 @@ The above snip options can be:
 ```
 -o pin                           Pin the screenshot to the screen
 -o clipboard                     Copy the screenshot
+-o FILE_NAME                     Save the screenshot with the specified FILE_NAME. Support using variables.
+                                 (double quote the text if it contains any space)
 -o quick-save                    Save the screenshot to the Quick Save folder
 -o file-dialog                   Show the file save dialog after the screenshot
 -o printer                       Send the screenshot to the printer
