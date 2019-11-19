@@ -1,3 +1,11 @@
+## v2.2.6
+> 2019.11.20
+
+* [PRO] All image operations are supported for multiple selected image windows
+* CLI supports output with a specific file name `-o FILE_NAME`
+* Fixed launch problem when scheduled task is disabled
+* Other fixes
+
 ## v2.2.5 Beta (Mac)
 > 2019.10.28
 
