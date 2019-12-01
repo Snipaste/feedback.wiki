@@ -16,10 +16,10 @@
 
 ### After restarting Snipaste, the settings are automatically reset to the defaults
 * Reason: Snipaste cannont write into `config.ini` under the same folder as Snipaste.exe
-* The solution is thus straghtforward: make config.ini writable.
-  * Do not put Snipaste into the `C:\Program Files\` or `C:\Program Files (x86)\`. Such directories need admin privilege for write permission.
+* The solution is thus straghtforward: make `config.ini` writable.
+  * Do not put Snipaste into the `C:\Program Files` or `C:\Program Files (x86)`. Such directories need admin privilege for write permission.
   * Maybe there are some problems with your disk permissions (possibly caused by system upgrade). Please google it yourself because the situation varies.
-  * If the problem still exists, running Snipaste as an Admin should do the trick.
+  * If the problem still exists, running Snipaste as admin should do the trick.
 
 ### Cannot set the hotkey to some key combinations (e.g. keys with <kbd>Win</kbd>)
 * Some of the key combinations with <kbd>Win</kbd> are occupied by the system.
