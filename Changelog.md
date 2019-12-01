@@ -2,7 +2,7 @@
 > 2019.12.02
 
 * Do not change the window focus when all image windows are shown from hidden [#1337](https://github.com/Snipaste/feedback/issues/1337)
-* Fixed button states of toolbar for shape reedition
+* Fixed mismatched button states of toolbar for shape reedition
 * Fixed an issue of startup as admin under certain system configuration
 
 ## v2.2.6
