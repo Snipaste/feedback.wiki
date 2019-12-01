@@ -22,7 +22,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and
 #### Replay your snipping history
 * Press <kbd>,</kbd> or <kbd>.</kbd> after you start snipping
 * Only _successful snippings_ will appear in the snipping history
-* The max number of history records can be set in the option dialog
+* The maximum number of history records can be set in the option dialog
 
 #### Move the cursor by pixel
  * <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>
@@ -105,9 +105,9 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 * <kbd>Ctrl</kbd> + <kbd>+</kbd> <kbd>-</kbd>
 
 #### Make the image unclickable (mouse click-through)
-* Double tap <kbd>X</kbd> on the image window (since v1.13)
-* Use <kbd>F4</kbd> (default) to make the image under the cursor clickable again
- * If no image window is under the cursor, all unclickable images will be made clickable
+* Go to `Preferences`- `Control` - `Global Hotkey` - `Toggle mouse click-through` and set a shortcut for it
+* When the shortcut is triggered, the image under the cursor will toggle its click-through mode
+  * If no image window is under the cursor, all unclickable images will be made clickable
 
 #### Reset the image to be 100% size and 100% opaque
 * <kbd>Middle click</kbd>
@@ -120,8 +120,8 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 #### Close an image window
 * <kbd>Esc</kbd> / <kbd>Double click</kbd>
  * Customizable since v1.8.4
-* A closed image can be recovered by pressing the paste hotkey one or more times, unless the max closed number is reached
-* The max recoverable closed number for pasting can be set in the Preferences Dialog (default/recommended to be **1**）
+* A closed image can be recovered by pressing the paste hotkey one or more times, unless the maximum closed number is reached
+* The maximum recoverable closed number for pasting can be set in the Preferences Dialog (default/recommended to be **1**）
 
 #### Hide all image windows
 * By hotkey (default <kbd>Shift</kbd> + <kbd>F3</kbd>)
