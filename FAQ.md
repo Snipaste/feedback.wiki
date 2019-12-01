@@ -8,7 +8,7 @@
 
 1. Does Snipaste have to stay in the background? Can it be run only when I need to take a screenshot and exit automatically afterwards?
 
-   Sorry, Snipaste has to stay in background, because it is indeed a 'paste' tool, which requires it to keep running.
+   Sorry, Snipaste has to stay in background, because it is designed as a 'paste' tool, which requires it to keep running.
 
    You may use it just for snipping, but you cannot demand it to be a pure snipping tool.
 
@@ -16,9 +16,9 @@
 
    The general 'paste' means grab content from the clipboard and present it in another way. The way the content is presented should depend on the application.
 
-   For an text editor, 'paste' means to insert the content to the editor.
+   For a text editor, 'paste' means to insert the content to the editor.
 
-   In Snipaste, however, 'paste' means to (try to) convert the content into an image and make it an topmost floating window. This functionality has great potential to help you work more efficiently, after you get familiar with it.
+   For Snipaste, however, 'paste' means to (try to) convert the content into an image and make it a topmost floating window. This functionality has great potential to help you work more efficiently, after you get familiar with it.
 
 1. There are too many options and I don't know what each means.
 
@@ -36,11 +36,9 @@
 
 1. The image window cannot be moved or clicked, and its context menu will not show up.
 
-   This is the mouse click-through mode.
+   This is the mouse click-through mode. Mouse clicks will be ignored for this window and be dilivered to the window beneath. Usually we would make the image window translucent before enabling the click-through mode.
 
-   Since v1.12, by pressing <kbd>X</kbd> on the active image window, you can make the window mouse click-through.
-
-   To cancel the mode, press <kbd>F4</kbd> (default), which will `cancel the click-through mode of the image under the cursor; if no image window is under the cursor, all unclickable images will be made clickable`.
+   This feature is disabled by default. To enable it, please go to `Preferences`- `Control` - `Global Hotkey` - `Toggle mouse click-through` and set a shortcut for it.  When the shortcut is triggered, the image window under the cursor will toggle the click-through mode. If no image windows is under the cursor, all image windows will no longer be click-through.
 
 1. How to end text input?
 
@@ -50,7 +48,7 @@
 
    Sure. Press the bigger color button on the toolbar. In the color dialog, adjust the value of "Alpha channel" (0 means transparent and 255 is opaque).
 
-   Note: The marker pen owns an independent translucency, while all other pens share an translucency.
+   Note: The marker pen owns an independent translucency, while all other pens share the same translucency.
 
 1. How to Quick Save?
 
