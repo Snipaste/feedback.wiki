@@ -1,3 +1,8 @@
+## v2.2.8
+> 2019.12.13
+
+* Fixed a crash issue [#1350](https://github.com/Snipaste/feedback/issues/1350)
+
 ## v2.2.7
 > 2019.12.02
 
