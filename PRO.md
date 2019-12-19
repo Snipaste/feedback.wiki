@@ -1,4 +1,4 @@
-Snipaste 2.0 PRO is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx)!
+Snipaste 2.0 PRO is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/en-us/p/snipaste/9p1wxpkb68kx)!
 * Price: **$ 19.99**
 * If you have donated before June 2018, you can get 20% off, plus your donation can be converted into double-value coupons (with no time limit) when buying products of mine. Please contact <snipaste.app@gmail.com>. 😉
 

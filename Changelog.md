@@ -381,7 +381,7 @@
 > 2017.09.26
 
 ### New:
-* Snipaste is now available in [Windows Store](https://www.microsoft.com/store/apps/9p1wxpkb68kx) 🎉
+* Snipaste is now available in [Windows Store](https://www.microsoft.com/en-us/p/snipaste/9p1wxpkb68kx) 🎉
 * (Windows Store) Support command line options
   * For example, `snipaste.exe --snip-full --output clipboard`(yes, no need to specify the path to the executable file)
 * Hold <kbd>Shift</kbd> to make a square screenshot when snipping
