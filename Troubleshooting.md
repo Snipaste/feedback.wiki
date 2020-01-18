@@ -82,4 +82,5 @@
 * Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Accessibility`, remove Snipaste (if exists) and re-add Snipaste.
 
 ### Only the desktop is shown when snipping starts
-* There comes a new privilege call 'Screen Recording' with macOS 10.15 Catalina. Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Accessibility`, remove Snipaste (if exists) and re-add Snipaste.
+* There comes a new privilege call 'Screen Recording' with macOS 10.15 Catalina. Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Screen Recording`, check Snipaste.
+* If Snipaste is already checked, you may need to uncheck it first, then quit snipaste and check it again before restarting Snipaste.
