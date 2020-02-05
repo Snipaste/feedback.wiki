@@ -4,9 +4,9 @@ However, except for commands marked with a `*` (e.g. `--config`), the commands w
 
 In other words, if Snipaste is not running, those options will be ignored.
 
-**The PRO version** enables you to bind any command to a global hotkey!
+**The PRO version** allows you to bind any command to a global hotkey!
 
-> This document only applies to **Snipaste 2.0** and above. For older versions, please refer to its built-in manual.
+> The online version of this document may be ahead of the software version you are using. Please refer to the software's built-in document.
 
 # Usage
     snipaste.exe [OPTION]
@@ -115,3 +115,5 @@ Besides above options, the PRO version additionally offers the following options
     open-preferences                  Open the Preferences Dialog
     docs                              Open the Help Dialog
     exit                              Quit Snipaste
+
+<p id="bottom"/>
