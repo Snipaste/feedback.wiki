@@ -4,7 +4,7 @@ However, except for commands marked with a `*` (e.g. `--config`), the commands w
 
 In other words, if Snipaste is not running, those options will be ignored.
 
-**The PRO version** allows you to bind any command to a global hotkey!
+**Snipaste PRO** allows you to bind any command to a global hotkey!
 
 > The online version of this document may be ahead of the software version you are using. Please refer to the software's built-in document.
 
