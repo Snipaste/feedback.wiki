@@ -89,6 +89,11 @@ These are settings without user interface. Please use them with caution.
 
 **force_html_wrap=true**
 
+    ; Specify the distance threshold for edge attachment for image windows, in pixels (since v2.3)
+    ; The default value is 20 * DPI scale factor
+
+**magnetic_attach_threshold=50**
+
 ## [Update]
 
     ; Fake software version (since v1.12)
@@ -147,6 +152,11 @@ These are settings without user interface. Please use them with caution.
     ; The default value is 20.0 (MB)
 
 **auto_download_max_image_size_mb=20**
+
+    ; Specify the time interval threshold for key double-tap, in ms (>= v2.3)
+    ; The default value is 400
+
+**double_tap_interval=500**
 
 ## [Log]
 
