@@ -50,6 +50,10 @@
 
    Note: The marker pen owns an independent translucency, while all other pens share the same translucency.
 
+1. How to restore the old colorful tray icon?
+
+   `Preferences` - `Interface` - `General` - `Tray Icon` - `Custom` - Set `Alpha Channel` to `0`
+
 1. How to Quick Save?
 
    Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> or <kbd>Shift</kbd> + the "Save" button. Then the image will be saved to the Quick Save folder.
