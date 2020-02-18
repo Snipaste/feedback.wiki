@@ -24,7 +24,7 @@
 | 3 | Flip the image horizontally |
 | 4 | Flip the image vertically |
 | 5 | Toggle grayscale conversion [PRO] |
-| Esc | Hide the paint bar or close the image window |
+| Esc or Ctrl + W | Hide the paint bar or close the image window |
 | Shift + Esc | Destroy the image window |
 | Ctrl + Shift + C | Copy the plain text (if this image is converted from text) |
 | Ctrl + V | Replace the image with the content in the clipboard |
