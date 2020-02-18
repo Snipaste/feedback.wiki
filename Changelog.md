@@ -1,3 +1,25 @@
+## v2.3 Beta (Mac)
+> 2020.02.20
+
+* [Mac] Fixed permission issues for macOS 10.15
+* [Mac] Fixed some windows not having focus when shown [#1382](https://github.com/Snipaste/feedback/issues/1382)
+
+## v2.3
+> 2020.02.20
+
+* [PRO] Annotations support resizing from center (by holding Ctrl) and with fixed aspect ratio (by holding shift)
+* [PRO] [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options) now support multiple destinations, which means you can send the screenshot to another program (e.g. OCR programs)
+* [PRO] Added option: hide snipping window / image windows when File Dialog is open
+  * So you may use Listary to jump to the target folder
+* [PRO] Super-snip can now be bound to "Snip, copy and paste"
+* [PRO] A program blacklist is available for hot corner
+* [PRO] Fixed false invocation for hot corner [#1398](https://github.com/Snipaste/feedback/issues/1398)
+* Undo/Redo now supports movements and rotations of annotations
+* You can also use Ctrl+W to close the active image window [#1384](https://github.com/Snipaste/feedback/issues/1384)
+* Apng format support for the image window [#1064](https://github.com/Snipaste/feedback/issues/1064)
+* New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs)：`Paste/magnetic_attach_threshold` [#1386](https://github.com/Snipaste/feedback/issues/1386)
+* Other fixes [#1369](https://github.com/Snipaste/feedback/issues/1369)
+
 ## v2.2.8
 > 2019.12.13
 
