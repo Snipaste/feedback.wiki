@@ -120,6 +120,7 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 #### Close an image window
 * <kbd>Esc</kbd> / <kbd>Double click</kbd>
  * Customizable since v1.8.4
+* <kbd>Ctrl</kbd> + <kbd>W</kbd>
 * A closed image can be recovered by pressing the paste hotkey one or more times, unless the maximum closed number is reached
 * The maximum recoverable closed number for pasting can be set in the Preferences Dialog (default/recommended to be **1**）
 
