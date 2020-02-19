@@ -16,7 +16,7 @@ These are settings without user interface. Please use them with caution.
     ; Snipaste will not create the folder for you. Please make sure it exists, otherwise "./history" will be used
     ; Slash should be / or \\
     ; Support environment variables, e.g. %username%
-    ; No need to use quotes if there exists spaces in the path; do not support non-English characters
+    ; No need to use quotes if there exist spaces in the path; do not support non-English characters
     ; Examples for relative paths:
     ; abc
     ; ./abc
@@ -36,7 +36,7 @@ These are settings without user interface. Please use them with caution.
 
     ; Set the process priority (since v1.13.3)
     ; Valid values:
-    ; 0: Normal 1: Above normal  2: High 3: Realtime
+    ; 0: Normal 1: Above normal 2: High 3: Realtime
     ; If this option is not present or has an invalid value, the default value will be used:
     ; if the number of CPU cores is no less than 2, the default value is 1, otherwise it is 0
     ; Windows ONLY
@@ -111,7 +111,7 @@ These are settings without user interface. Please use them with caution.
     ; and the arrow keys will move the snipping area or the image windows
     ; If set to 'true', their functions will be changed
     ; Note: Keys with modifiers are not affected,
-    ; i.e. 'Ctrl + →' (Exand to right border of the snipping area) is still 'Ctrl + →'
+    ; i.e. 'Ctrl + →' (Expand to right border of the snipping area) is still 'Ctrl + →'
     ; Valid values: true, false
 
 **exchange_wasd_and_arrow_keys=true**
@@ -127,7 +127,7 @@ These are settings without user interface. Please use them with caution.
 
 ## [Annotate]
 
-    ; Automatically select the annoation after creating it (>= v2.2)
+    ; Automatically select the annotation after creating it (>= v2.2)
     ; The default value is 
     ; Valid vaules：true, false
 
@@ -144,7 +144,7 @@ These are settings without user interface. Please use them with caution.
 ## [Misc]
 
     ; Use uppercase letters for Hex colors (since v1.13.2）
-    ; Valid vaules：true, false
+    ; Valid values：true, false
 
 **uppercase_hex_color=true**
 
