@@ -1,7 +1,7 @@
 ## v2.3
 > 2020.02.20
 
-* [PRO] Annotations support resizing from center (by holding Ctrl) and with fixed aspect ratio (by holding shift)
+* [PRO] Annotations support resizing from center (by holding Ctrl) and with fixed aspect ratio (by holding Shift)
 * [PRO] [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options) now support multiple destinations, which means you can send the screenshot to another program (e.g. OCR programs)
 * [PRO] Added option: hide snipping window / image windows when File Dialog is open
   * So you may use Listary to jump to the target folder
