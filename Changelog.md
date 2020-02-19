@@ -40,21 +40,15 @@
 * Fixed launch problem when scheduled task is disabled
 * Other fixes
 
-## v2.2.5 Beta (Mac)
-> 2019.10.28
-
-* Fixed Cmd+C/Cmd+V has not effect on the snipping window and the image window
-
 ## v2.2.5
 > 2019.10.28
 
 * [PRO] Fixed some issules with bulk zooming of image windows [#1304](https://github.com/Snipaste/feedback/issues/1304)
 
-## v2.2.4 Beta (Mac)
-> 2019.10.24
+## v2.2.5 Beta (Mac)
+> 2019.10.28
 
-* Fixed shortcuts for Cut/Copy/Paste/Select-All not working when saving files
-* Fixed CLI option `show-tray-menu` not working
+* Fixed Cmd+C/Cmd+V has not effect on the snipping window and the image window
 
 ## v2.2.4
 > 2019.10.24
@@ -67,6 +61,12 @@
 * Fixed the paint toolbar not visible when the image window is larger than the desktop [#1291](https://github.com/Snipaste/feedback/issues/1291)
 * New advanced config: `Hotkey2/allow_simple_hotkeys` [#1277](https://github.com/Snipaste/feedback/issues/1277)
 * Improved success rate for CLI invocation
+
+## v2.2.4 Beta (Mac)
+> 2019.10.24
+
+* Fixed shortcuts for Cut/Copy/Paste/Select-All not working when saving files
+* Fixed CLI option `show-tray-menu` not working
 
 ## v2.2.3 Beta2 (Mac)
 > 2019.10.11
