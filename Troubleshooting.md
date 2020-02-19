@@ -15,8 +15,8 @@
 * It's usually due to lack of libeay32.dll and ssleay32.dll in the Snipaste directory. Please download the full pack and unzip it completely.
 
 ### After restarting Snipaste, the settings are automatically reset to the defaults
-* Reason: Snipaste cannont write into `config.ini` under the same folder as Snipaste.exe
-* The solution is thus straghtforward: make `config.ini` writable.
+* Reason: Snipaste cannot write into `config.ini` under the same folder as Snipaste.exe
+* The solution is thus straightforward: make `config.ini` writable.
   * Do not put Snipaste into the `C:\Program Files` or `C:\Program Files (x86)`. Such directories need admin privilege for write permission.
   * Maybe there are some problems with your disk permissions (possibly caused by system upgrade). Please google it yourself because the situation varies.
   * If the problem still exists, running Snipaste as admin should do the trick.
@@ -83,4 +83,4 @@
 
 ### Only the desktop is shown when snipping starts
 * There comes a new privilege call 'Screen Recording' with macOS 10.15 Catalina. Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Screen Recording`, check Snipaste.
-* If Snipaste is already checked and the problem persists, you may need to uncheck it first, then quit snipaste and check it again before restarting Snipaste.
+* If Snipaste is already checked and the problem persists, you may need to uncheck it first, then quit Snipaste and check it again before restarting Snipaste.
