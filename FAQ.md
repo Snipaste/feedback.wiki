@@ -50,9 +50,9 @@
 
    Note: The marker pen owns an independent translucency, while all other pens share the same translucency.
 
-1. How to restore the old colorful tray icon?
+1. Can I use the four-color Snipaste icon as tray icon?
 
-   `Preferences` - `Interface` - `General` - `Tray Icon` - `Custom` - Set `Alpha Channel` to `0`
+   Sure! `Preferences` - `Interface` - `General` - `Tray Icon` - `Custom` - Set `Alpha Channel` to `0`
 
 1. How to Quick Save?
 
