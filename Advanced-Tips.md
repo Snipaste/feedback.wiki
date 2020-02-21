@@ -1,7 +1,7 @@
 
 #### Quickly mark UI elements
 * When snipping, check Rectangle/Ellipse, or check the Fill mode of Marker pen/Mosaic/Gaussian blur. Then press <kbd>Right click</kbd> to auto mark the underlying UI elements.
-  * Requires "Auto detect windows" be enabled
+  * Requires "Auto detect UI elements" be enabled
 
 ![](https://cloud.githubusercontent.com/assets/2010459/20292800/7ea3310c-ab2b-11e6-93d6-dd3d00bf9a93.gif)
 
