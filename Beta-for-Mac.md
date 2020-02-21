@@ -3,9 +3,7 @@ Welcome to Snipaste for Mac！
 This is a Beta version. Compared to the Windows version, it lacks the following features:
 
 * Capture the mouse cursor when snipping
-* Scale the image window by dragging its border
 * Show mnemonics on the context menu of the image window
-* Command line interface
 * Proxy settings for checking and downloading updates
 * Install updates automatically
 
@@ -13,10 +11,7 @@ Known bugs：
 
 * Problems related to Multiple Desktops have not been handled yet
 * The image converted from text may be clamped incorrectly
-* Performance of Gaussian blur annotation needs improvement
-* Performance of cross lines needs improvement
 * Cross-screen snipping is not supported
-* Under multiple screens with different DPIs, the icons on the painting toolbar may be drawn incorrectly
 * Other problems related to multi-screen
 
 Note:
