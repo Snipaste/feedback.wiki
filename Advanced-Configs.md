@@ -94,6 +94,11 @@ These are settings without user interface. Please use them with caution.
 
 **magnetic_attach_threshold=50**
 
+    ; Disable frame resizing for image windows (since v2.2.7)
+    ; The default value is false
+
+**disable_frame_resize=true**
+
 ## [Update]
 
     ; Fake software version (since v1.12)
