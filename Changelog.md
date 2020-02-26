@@ -32,8 +32,8 @@
 ## v2.3 Beta (Mac)
 > 2020.02.20
 
-* [Mac] Fixed permission issues for macOS 10.15
-* [Mac] Fixed some windows not having focus when shown [#1382](https://github.com/Snipaste/feedback/issues/1382)
+* Fixed permission issues for macOS 10.15
+* Fixed some windows not having focus when shown [#1382](https://github.com/Snipaste/feedback/issues/1382)
 
 ## v2.2.8
 > 2019.12.13
