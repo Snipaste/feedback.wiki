@@ -1,3 +1,18 @@
+## v2.3.1
+> 2020.02.27
+
+* [PRO] Allow click-through toggling for transparent whiteboard mode
+* [PRO] Fixed missing shadow when saving screenshot with hotkey [#1413](https://github.com/Snipaste/feedback/issues/1413)
+* [PRO] Fixed image opacity for cropping operation of image window [#1420](https://github.com/Snipaste/feedback/issues/1420)
+* New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Paste/disable_frame_resize`
+* Other minor fixes
+
+## v2.3 Beta (Mac)
+> 2020.02.27
+
+* Fixed cursor shaping not updated when adjusting the pen size with mouse wheeling [#1310](https://github.com/Snipaste/feedback/issues/1310)
+* Other minor fixes
+
 ## v2.3
 > 2020.02.20
 
@@ -11,7 +26,7 @@
 * Undo/Redo now supports movements and rotations of annotations
 * You can also use Ctrl+W to close the active image window [#1384](https://github.com/Snipaste/feedback/issues/1384)
 * Apng format support for the image window [#1064](https://github.com/Snipaste/feedback/issues/1064)
-* New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs)：`Paste/magnetic_attach_threshold` [#1386](https://github.com/Snipaste/feedback/issues/1386)
+* New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Paste/magnetic_attach_threshold` [#1386](https://github.com/Snipaste/feedback/issues/1386)
 * Other fixes [#1369](https://github.com/Snipaste/feedback/issues/1369)
 
 ## v2.3 Beta (Mac)
