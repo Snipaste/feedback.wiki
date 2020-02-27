@@ -11,7 +11,7 @@
 ## v2.3.1 Beta (Mac)
 > 2020.02.27
 
-* Fixed cursor shaping not updated when adjusting the pen size with mouse wheeling [#1310](https://github.com/Snipaste/feedback/issues/1310)
+* Fixed cursor shape not updated when adjusting the pen size with mouse wheeling [#1310](https://github.com/Snipaste/feedback/issues/1310)
 * Other minor fixes
 
 ## v2.3
