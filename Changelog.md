@@ -2,6 +2,7 @@
 > 2020.02.27
 
 * [PRO] Allow click-through toggling for transparent whiteboard mode
+* [PRO] Fixed eraser not working for transparent whiteboard mode [#1421](https://github.com/Snipaste/feedback/issues/1421)
 * [PRO] Fixed missing shadow when saving screenshot with hotkey [#1413](https://github.com/Snipaste/feedback/issues/1413)
 * [PRO] Fixed image opacity for cropping operation of image window [#1420](https://github.com/Snipaste/feedback/issues/1420)
 * New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Paste/disable_frame_resize`
