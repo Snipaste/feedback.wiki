@@ -33,7 +33,7 @@ snip --last                      Start snipping with the snipping area being the
                                  the last successful snipping
 snip --delay-prompt              Start delayed snipping
 snip --active-window             Start snipping with the snipping area set to the geometry of the active window
-snip --custom                    Show Custom Snip Dialog, which allows to specify the 
+snip --custom                    Show Custom Snip Dialog, which allows to specify the
                                  position, size of the screenshot as well as the time to delay
 </pre>
 
@@ -74,7 +74,7 @@ paste --plain TEXT                Treat TEXT as plain text and paste it to the s
 paste --html TEXT                 Treat TEXT as HTML and paste it to the screen
                                   (double quote the text if it contains any space)
 paste --files FILE1 FILE2 ...     Paste image file FILE1, FILE2... to the screen
-paste --files FOLDER1 FILE1       Paste image file FILE1, FILE2, FILE3... to the screen 
+paste --files FOLDER1 FILE1       Paste image file FILE1, FILE2, FILE3... to the screen
   FILE2 FOLDER2 FILE3 ...         If FILE1 is a relative path, then it it relative to
                                   FOLDER1, while FILE3 is relative to FOLDER2.
                                   A FOLDER path should end with '/' or '\'.
@@ -126,7 +126,7 @@ whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snip
 
 Examples below can be directly filled in the `Edit command` dialog:
 
-![custom_command_edit](https://user-images.githubusercontent.com/2010459/74801134-b2a59680-5310-11ea-8031-9a5fc295bedb.png)
+![custom_command_edit](https://i.v2ex.co/W196abhO.png)
 
 But if you use external invocations (e.g. Windows shortcut file, command line, scripts, etc.), you would need to prepend the path to Snipaste to each command, as noted in [Usage](#Usage).
 

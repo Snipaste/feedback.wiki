@@ -72,7 +72,7 @@
 
 1. When is disabling the smooth scaling of an image useful?
 
-   When the image contains scaled text. 
+   When the image contains scaled text.
 
    For example, snip a text image on a normal screen and paste it as an image window on a HiDPI screen. Normally, you would need to scale the image to 200%, but the text is likely to be blurred. By disabling smooth scaling, the text will be sharp and clear again.
 
@@ -80,12 +80,12 @@
 
    Open the tray menu and find the name of the image group and right click on it.
 
-   ![snipaste_close_group](https://cloud.githubusercontent.com/assets/2010459/24077974/99ee5a70-0c99-11e7-97c9-4b36d09010b0.png)
+   ![close_group](https://i.v2ex.co/nn3o53qY.png)
 
 1. Can I drag the image window beyond the top border of the screen?
 
    Sure, with the following system setting:
-  
+
   * `System Properties` - `Advanced` - `Performance settings` - `Visual effects` - Check `Show window contents while window dragging` - `OK`
 
-     ![](https://cloud.githubusercontent.com/assets/2010459/20704971/25d64640-b65c-11e6-9287-b42309145359.png)
+     ![show_window_content_on_drag](https://i.v2ex.co/b1D3DYRT.png)
