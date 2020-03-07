@@ -76,7 +76,7 @@
 ### Unable to start the App
 * Please try right clicking on it and choose "Open".
 * If nothing happens, try rebooting your system.
-* Still not working? Please file an [issue](https://github.com/Snipaste/feedback/issues) describing your situations and actions taken as detailed as possible (better with screenshots).
+* Still not working? Please file an [issue](https://github.com/Snipaste/feedback/issues/new?template=bug-report.md) describing your situations and actions taken as detailed as possible (better with screenshots).
 
 ### Unable to detect elements of user interface / Unable to move the cursor with W/A/S/D key
 * Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Accessibility`, remove Snipaste (if exists) and re-add Snipaste.
