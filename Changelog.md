@@ -1,3 +1,19 @@
+## v2.3.2
+> 2020.03.__
+
+* [PRO] Added color inversion for image windows (key <kbd>6</kbd>)
+* [PRO] If the background mode of the image window is set to Custom Color, keep the background color for copy/save
+* [PRO] Added copy/save unscaled images for zoomed image windows [#1430](https://github.com/Snipaste/feedback/issues/1430)
+* [Microsoft Store] Fixed In-App-Purchase issue for some users
+* Fixed <kbd>Ctrl</kbd> + <kbd>P</kbd> failed to print the screenshot
+* Other minor fixes
+
+## v2.3.2 Beta (Mac)
+> 2020.03.__
+
+* Reduce the sensitivity for zooming the image window with trackpad gesture
+* Other minor fixes ([#1439](https://github.com/Snipaste/feedback/issues/1439), [#1434](https://github.com/Snipaste/feedback/issues/1434), etc.)
+
 ## v2.3.1
 > 2020.02.27
 
