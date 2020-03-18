@@ -92,11 +92,12 @@ The above paste options can be combined with `--pos` to specify the screen posit
 toggle-images                     Show/Hide all image windows
 show-images                       Show all image windows
 hide-images                       Hide al image windows
-create-group GROUPNAME            Create an image group named GROUPNAME
+create-group [GROUPNAME]          Create an image group named GROUPNAME
+                                  If no group name is given, a prompt dialog will popop
 switch-groups                     Show the list of image groups
 switch-group [GROUPNAME]          Switch to the first image group named GROUPNAME
                                   (double quote the name if it contains any space)
-                                  If no group name is specified, the next group will be switched to
+                                  If no group name is given, the next group will be switched to
 no-click-through                  Turn off the mouse-through mode of image windows
 toggle-click-through              Toggle the mouse-through mode of image windows
 show-tray-menu                    Show the tray menu under the cursor
