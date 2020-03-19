@@ -11,7 +11,7 @@
 ## v2.3.2 Beta (Mac)
 > 2020.03.20
 
-* Reduce the sensitivity for zooming the image window with trackpad gesture
+* Reduce the sensitivity for zooming the image window with touchpad gesture
 * Other minor fixes ([#1439](https://github.com/Snipaste/feedback/issues/1439), [#1434](https://github.com/Snipaste/feedback/issues/1434), etc.)
 
 ## v2.3.1
