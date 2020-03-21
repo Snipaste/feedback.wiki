@@ -87,4 +87,4 @@
 
 
 ### The screenshot is blurry.
-* After Snipaste has launched, connecting/disconnecting a monitor may cause the screenshot to be blurry. Restarting Snipaste will solve this case.
+* Connecting/disconnecting a monitor while Snipaste is running may cause the screenshot to be blurry. Restarting Snipaste will solve this case.
