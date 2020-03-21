@@ -75,7 +75,7 @@
 
 ### Unable to start the App
 * Please try right clicking on it and choose "Open".
-* If nothing happens, try rebooting your system.
+* Try rebooting your system.
 * Still not working? Please file an [issue](https://github.com/Snipaste/feedback/issues/new?template=bug-report.md) describing your situations and actions taken as detailed as possible (better with screenshots).
 
 ### Unable to detect elements of user interface / Unable to move the cursor with W/A/S/D key
@@ -84,3 +84,7 @@
 ### Only the desktop is shown when snipping starts
 * There comes a new privilege call 'Screen Recording' with macOS 10.15 Catalina. Please go to `System Preferences` - `Security & Privacy` - `Privacy` - `Screen Recording`, check Snipaste.
 * If Snipaste is already checked and the problem persists, you may need to uncheck it first, then quit Snipaste and check it again before restarting Snipaste.
+
+
+### The screenshot is blurry.
+* After Snipaste has launched, connecting/disconnecting a monitor may cause the screenshot to be blurry. Restarting Snipaste will solve this case.
