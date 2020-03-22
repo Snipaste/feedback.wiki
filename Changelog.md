@@ -4,7 +4,7 @@
 * [PRO] Added color inversion for image windows (key <kbd>6</kbd>)
 * [PRO] If the background mode of the image window is set to Custom Color, keep the background color for copy/save
 * [PRO] Added copy/save unscaled images for zoomed image windows [#1430](https://github.com/Snipaste/feedback/issues/1430)
-* [Microsoft Store] Fixed In-App-Purchase issue for some users
+* [Microsoft Store] Fixed in-app purchase issue for some users
 * Fixed <kbd>Ctrl</kbd> + <kbd>P</kbd> failed to print the screenshot
 * Other minor fixes
 
