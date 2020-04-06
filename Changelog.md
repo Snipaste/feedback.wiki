@@ -1,3 +1,16 @@
+## v2.3.3 Beta
+> 2020.04.07
+
+* Fixed incapability to draw square/circle by holding <kdb>Shift</kbd> in free version [#1462](https://github.com/Snipaste/feedback/issues/1462)
+* Fixed incorrect rendering of annotations on translucent image windows
+* Fixed incorrect logic for the option "Always ignore HTML formats"
+* Fixed color issues for reading some svg files for image window
+* Enabled "Enhanced tray menu" by default
+* Improved outline text rendering
+* Other minor fixes（[#1461](https://github.com/Snipaste/feedback/issues/1461), etc.）
+* [Mac] Reduce the sensitivity for zooming the image window with touchpad gesture
+* [Mac] Other minor fixes ([#1439](https://github.com/Snipaste/feedback/issues/1439), [#1434](https://github.com/Snipaste/feedback/issues/1434), etc.)
+
 ## v2.3.2
 > 2020.03.20
 
@@ -7,12 +20,6 @@
 * [Microsoft Store] Fixed in-app purchase issue for some users
 * Fixed <kbd>Ctrl</kbd> + <kbd>P</kbd> failed to print the screenshot
 * Other minor fixes
-
-## v2.3.2 Beta (Mac)
-> 2020.03.20
-
-* Reduce the sensitivity for zooming the image window with touchpad gesture
-* Other minor fixes ([#1439](https://github.com/Snipaste/feedback/issues/1439), [#1434](https://github.com/Snipaste/feedback/issues/1434), etc.)
 
 ## v2.3.1
 > 2020.02.27
