@@ -1,7 +1,7 @@
 ## v2.3.3 Beta
 > 2020.04.07
 
-* Fixed incapability to draw square/circle by holding <kdb>Shift</kbd> in free version [#1462](https://github.com/Snipaste/feedback/issues/1462)
+* Fixed incapability to draw square/circle by holding <kdb>Shift</kbd> in the free version [#1462](https://github.com/Snipaste/feedback/issues/1462)
 * Fixed incorrect rendering of annotations on translucent image windows
 * Fixed incorrect logic for the option "Always ignore HTML formats"
 * Fixed color issues for reading some svg files for image window
