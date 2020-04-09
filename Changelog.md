@@ -1,3 +1,9 @@
+## v2.3.4
+> 2020.04.10
+
+* [PRO] Fixed bulk selection issue for image window
+* Other minor fixes
+
 ## v2.3.3
 > 2020.04.08
 
