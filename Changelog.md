@@ -1,3 +1,11 @@
+## v2.3.5 Beta
+> 2020.04.12
+
+* Fixed incapability to run as admin on system startup
+* Fixed outline text issue for Chinese characters [#1475](https://github.com/Snipaste/feedback/issues/1475)
+* [Mac] Fixed window style for Preferences windows under dark mode
+* [Mac] Fixed ineffective entries for tray menu [#1467](https://github.com/Snipaste/feedback/issues/1467)
+
 ## v2.3.4
 > 2020.04.10
 
