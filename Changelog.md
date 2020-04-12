@@ -1,3 +1,8 @@
+## v2.3.5
+> 2020.04.13
+
+* Fixed elevation state when run as admin on system startup [#1477](https://github.com/Snipaste/feedback/issues/1477)
+
 ## v2.3.5 Beta
 > 2020.04.12
 
