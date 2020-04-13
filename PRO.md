@@ -11,6 +11,10 @@ The desktop and Steam versions will be released a bit later though. The differen
 
 Please note that these versions are independent! Buying one won't activate the other versions for you. Please choose the appropriate version that fits you best.
 
+Besides:
+* Snipaste 1.x will stay at 1.16.2 and receive no more update
+* Starting from Snipaste 2.x, the free version will only receive bug fixes. All new features will only be available for the PRO version.
+
 ---
 
 ### A. New Features
