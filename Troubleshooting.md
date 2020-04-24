@@ -21,7 +21,7 @@
   * Maybe there are some problems with your disk permissions (possibly caused by system upgrade). Please google it yourself because the situation varies.
   * If the problem still exists, running Snipaste as admin should do the trick.
 
-### Cannot set the hotkey to some key combinations (e.g. keys with <kbd>Win</kbd>)
+### Unable to set the hotkey to some key combinations (e.g. keys with <kbd>Win</kbd>)
 * Some of the key combinations with <kbd>Win</kbd> are occupied by the system.
 * Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
 
