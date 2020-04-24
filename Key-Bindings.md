@@ -1,4 +1,4 @@
-> Keys listed below are for Windows. For macOS, please replace Ctrl with Cmd.
+> Note: Keys listed below are for Windows. For macOS, please replace Ctrl with Cmd.
 
 ## Snip Only
 
