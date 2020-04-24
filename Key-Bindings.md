@@ -1,3 +1,5 @@
+> Keys listed below are for Windows. For macOS, please replace Ctrl with Cmd.
+
 ## Snip Only
 
 | Key | Command |
@@ -24,9 +26,11 @@
 | 3 | Flip the image horizontally |
 | 4 | Flip the image vertically |
 | 5 | Toggle grayscale conversion [PRO] |
+| 6 | Toggle color inversion [PRO] |
 | Esc | Hide the paint bar or close the image window |
 | Shift + Esc | Destroy the image window |
 | Ctrl + W | Close the image window |
+| Ctrl + A | Select all visible image windows |
 | Ctrl + Shift + C | Copy the plain text (if this image is converted from text) |
 | Ctrl + V | Replace the image with the content in the clipboard |
 | Ctrl + Shift + P | Open the Preferences Dialog |
