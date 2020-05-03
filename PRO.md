@@ -6,7 +6,7 @@ Snipaste 2.0 PRO is now available as in-app purchase in [Microsoft Store](https:
 
 The desktop and Steam versions will be released a bit later though. The differences are:
 * The Microsoft Store version is bound to your Microsoft account. You can use it on all your Windows 10 devices.
-* The desktop version would be cross-platform, but can only be activated on limited number of devices.
+* The desktop version would be cross-platform, but can only be activated on limited number of devices. The license can be deactivated.
 * The licensing strategy of the Steam version is undetermined yet.
 
 Please note that these versions are independent! Buying one won't activate the other versions for you. Please choose the appropriate version that fits you best.
