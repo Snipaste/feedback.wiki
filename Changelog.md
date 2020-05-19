@@ -1,3 +1,29 @@
+## v2.4
+> 2020.05.20
+
+* [PRO] New annotation type: Number Marking [#227](https://github.com/Snipaste/feedback/issues/227)
+* [PRO] Added rounded rectangle annotation [#1185](https://github.com/Snipaste/feedback/issues/1185)
+* [PRO] Added size dropdown list for text annotation
+* [PRO] Able to use mouse scrolling to change the size of text annotation
+* [PRO] Able to choose stroke color and adjust stroke thickness for text Annotation [#83](https://github.com/Snipaste/feedback/issues/83)
+* [PRO] Added background fill option for text annotation
+* [PRO] Hold <kbd>Ctrl</kbd> then click the Copy/Paste/Save button on the toolbar to get an image with shadow
+* [PRO] Press <kbd>Ctrl</kbd>+<kbd>A</kbd> on the map to select all the maps.
+* [PRO] Enabled by default "Use separate colors for different shapes"
+* Able to choose colored tray icons in the Preferences Dialog
+* Besides mouse scroll and <kbd>1</kbd> <kbd>2</kbd>, now you can also use <kbd>[</kbd> <kbd>]</kbd> to adjust the pen width
+* Shortcut for the eraser tool changed to <kbd>E</kbd>
+* New prompt on first double-click to close the image window [#1514](https://github.com/Snipaste/feedback/issues/1514)
+* Fixed cursor image capture
+* Other minor fixes
+
+## v2.4 Beta (Mac)
+> 2020.05.20
+
+* Fixed launch failure for some users
+* Fixed global hotkey conflict with other apps
+* Shortcut for "Redo" changed to <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>
+
 ## v2.3.5
 > 2020.04.13
 
