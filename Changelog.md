@@ -3,13 +3,13 @@
 
 * [PRO] New annotation type: Number Marking [#227](https://github.com/Snipaste/feedback/issues/227)
 * [PRO] Added rounded rectangle annotation [#1185](https://github.com/Snipaste/feedback/issues/1185)
-* [PRO] Added size dropdown list for text annotation
-* [PRO] Able to use mouse scrolling to change the size of text annotation
 * [PRO] Able to choose stroke color and adjust stroke thickness for text Annotation [#83](https://github.com/Snipaste/feedback/issues/83)
 * [PRO] Added background fill option for text annotation
 * [PRO] Hold <kbd>Ctrl</kbd> then click the Copy/Paste/Save button on the toolbar to get an image with shadow
 * [PRO] Press <kbd>Ctrl</kbd>+<kbd>A</kbd> on the map to select all the maps.
 * [PRO] Enabled by default "Use separate colors for different shapes"
+* Added size dropdown list for text annotation
+* Able to use mouse scrolling to change the size of text annotation
 * Able to choose colored tray icons in the Preferences Dialog
 * Besides mouse scroll and <kbd>1</kbd> <kbd>2</kbd>, now you can also use <kbd>[</kbd> <kbd>]</kbd> to adjust the pen width
 * Shortcut for the eraser tool changed to <kbd>E</kbd>
