@@ -89,6 +89,11 @@ These are settings without user interface. Please use them with caution.
 
 **disable_frame_resize=true**
 
+    ; When doing multi-selection of image windows, whether to automatically select the active image window (>= v2.4.1)
+    ; The default value is false
+
+**include_active_window_for_multiselection=true**
+
 ## [Update]
 
     ; Fake software version (since v1.12)
