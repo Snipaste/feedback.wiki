@@ -1,3 +1,27 @@
+## v2.4.1
+> 2020.08.__
+
+* [PRO] Two-way/Reverse arrow annotation [#843](https://github.com/Snipaste/feedback/issues/843)
+* [PRO] Dashed/Dotted line style for line strip/arrow/pencil annotations[#92](https://github.com/Snipaste/feedback/issues/92)
+* [PRO] Output image with border (customizable color and width) [#197](https://github.com/Snipaste/feedback/issues/197)
+* [PRO] Customizable color and width when output image with shadow
+* [PRO] Customizable background color for text annotation [#1529](https://github.com/Snipaste/feedback/issues/1529)
+* [PRO] Size unit (dp/px) available for snipping area [#1008](https://github.com/Snipaste/feedback/issues/1008)
+* [PRO] Export multiple selected image windows from the context menu  [#1507](https://github.com/Snipaste/feedback/issues/1507)
+* Show key binding tips during snipping (can be turned off in Preferences Dialog) [#902](https://github.com/Snipaste/feedback/issues/902)
+* New "Open config file's containing folder" button in Preferences Dialog
+* New option: Ignore "Copy" command simulated by other applications [#1531](https://github.com/Snipaste/feedback/issues/1531)
+* New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Paste/include_active_window_for_multiselection` [#1461](https://github.com/Snipaste/feedback/issues/1461)
+* Fixed crash due to moving image window across screens with different DPIs [#1489](https://github.com/Snipaste/feedback/issues/1489)
+* Fixed image window appearing in Alt-Tab on Win7 [#1528](https://github.com/Snipaste/feedback/issues/1528)
+* Fixed text annotation not working for horizontally/vertically flipped image window
+* Show local coordinate for the color picker of image window
+* New image window inherits the annotation settings of the current snipping window
+* When annotating during snipping, right click outside of the snipping area to mark the whole area
+* Use the interface font as the default font of text annotation [#1522](https://github.com/Snipaste/feedback/issues/1522)
+* Improved appearance of toolbar across different DPIs
+* Other minor improvements
+
 ## v2.4
 > 2020.05.20
 
