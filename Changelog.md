@@ -1,5 +1,5 @@
-## v2.4.1
-> 2020.08.10
+## v2.5
+> 2020.08.12
 
 * [PRO] Two-way/Reverse arrow annotation [#843](https://github.com/Snipaste/feedback/issues/843)
 * [PRO] Dashed/Dotted line style for line strip/arrow/pencil annotations[#92](https://github.com/Snipaste/feedback/issues/92)
