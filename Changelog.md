@@ -3,7 +3,7 @@
 
 * Use px/dip for physical/logical pixel [#1008](https://github.com/Snipaste/feedback/issues/1008)
 * Use the upper folder if the last save folder dost not exist [#1632](https://github.com/Snipaste/feedback/issues/1632)
-* Fixed size of captured cursor size [#1635](https://github.com/Snipaste/feedback/issues/1635)
+* Fixed size of captured cursor [#1635](https://github.com/Snipaste/feedback/issues/1635)
 * Fixed text size/arrow style not correctly remembered [#1625](https://github.com/Snipaste/feedback/issues/1625)
 
 ## v2.5
