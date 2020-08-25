@@ -5,6 +5,7 @@
 * Use the upper folder if the last save folder dest not exist [#1632](https://github.com/Snipaste/feedback/issues/1632)
 * Fixed size of captured cursor [#1635](https://github.com/Snipaste/feedback/issues/1635)
 * Fixed text size/arrow style not correctly remembered [#1625](https://github.com/Snipaste/feedback/issues/1625)
+* Other minor fixes
 
 ## v2.5
 > 2020.08.12
