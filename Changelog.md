@@ -277,7 +277,7 @@
    * paste-as-image
    * paste-as-plain-text
 * While dragging to thumbnail, click left button to cancel dragging
-* Imporve foreground application detection for hotkey blacklist
+* Improve foreground application detection for hotkey blacklist
 
 ## v2.2 Beta for Mac
 
@@ -347,7 +347,7 @@
 * [PRO] Even without checking 'Auto detect UI elements', you can scroll the mouse wheel to enter element detection mode
 * [PRO] Improve bulk move of image windows, ensuring that they will end up with the same move offset
 * [PRO] By dragging an image on a webpage to an image window, the original image will be automatically downloaded as long as its url starts with http/https (previouly the url format is much restricted)
-* [PRO] Support expanding enviroment variables in running 'external' command
+* [PRO] Support expanding environment variables in running 'external' command
 * [PRO] Disable 'Copy as file' by default
 * Use Ctrl-Shift-C / Ctrl-Shift-V to copy/paste an annotation, avoiding conflicts with copying/pasting the image
 * Allow smaller text annotations
@@ -509,7 +509,7 @@
 > 2017.09.27
 
 ### Fixed:
-* Errors (file name pattern, Quick Save, etc.) caused by `config.ini` simplification 
+* Errors (file name pattern, Quick Save, etc.) caused by `config.ini` simplification
 
 ## v1.15
 > 2017.09.26
@@ -606,7 +606,7 @@
   * The default process priority will be 'Above normal'
 
 ### Fixed:
-* On the image window, the rendering of mosaic/Gaussian blur is incorrect 
+* On the image window, the rendering of mosaic/Gaussian blur is incorrect
 * On rotated image windows, the directions are incorrect when moving the annotations by arrow keys
 * Other minor bugs
 
@@ -729,7 +729,7 @@
 * Vietnamese translation (thanks to **evildeepblue**)
 
 ### Fixed:
-* Rendering error when "Auto detect widnows" is disabled [#317](https://github.com/Snipaste/feedback/issues/317)
+* Rendering error when "Auto detect windows" is disabled [#317](https://github.com/Snipaste/feedback/issues/317)
 * Some minor bugs
 
 ## v1.11.2
@@ -817,9 +817,9 @@
 ### New:
 * Check out our brand new [documentation site](https://docs.snipaste.com)!
   * Generated using <a href="https://docsify.js.org" target="_blank">docsify</a>
-  
+
 ### Fixed:
-* When the system setting "Show indow contents while dragging" is not enabled, the image windows cannot be moved
+* When the system setting "Show window contents while dragging" is not enabled, the image windows cannot be moved
 * Cannot copy the text from a pasted file path
 * Hold <kbd>Shift</kbd> and drag the anchor of line shapes has no shifted effect
 * [#253](https://github.com/Snipaste/feedback/issues/253)
@@ -966,7 +966,7 @@
 
 ### Improved:
 
-* Auto switch to the corrseponding edit mode after "Redo", to make it easier for re-edit
+* Auto switch to the corresponding edit mode after "Redo", to make it easier for re-edit
 * Support relative path for Quick Save directory
 
 ## v1.8.5
@@ -1024,7 +1024,7 @@
 
 ### New:
 
-* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): General/history_dir 
+* [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): General/history_dir
 
 ### Fixed:
 
@@ -1089,7 +1089,7 @@
 > 2016.09.17
 
 ### Fixed:
-* Task bar icon for the snipping windows is noticable
+* Task bar icon for the snipping windows is noticeable
 * Snipping area is set automatically on entering snipping (under some conditions)
 * Cursor shape is not updated as it should when snipping
 * Image window attaching is not working (by holding Shift key, then move the image window to align to another window and then release the mouse button)
@@ -1195,13 +1195,13 @@
 
 ### Fixed:
 
-* Some gloabl shortcut has no effect, though it is marked as success
-    * Except for <kbd>PrtScr</kbd> and hotkeys occupied by the system or other programs, most shorcuts should be ok now.
+* Some global shortcut has no effect, though it is marked as success
+    * Except for <kbd>PrtScr</kbd> and hotkeys occupied by the system or other programs, most shortcuts should be ok now.
 * The default global hotkeys may still be possessed after the user changes the keys
 * When in dual-screen (the primary on the right), the eraser/mosaic/blur effects are not painted correctly
 * Snipaste may crash when detecting UI elements
 * The color dialogs are not translated
-* Press <kbd>Alt</kbd> and move the cursor acroos several image windows, some magnifiers do not hide themselves correctly
+* Press <kbd>Alt</kbd> and move the cursor across several image windows, some magnifiers do not hide themselves correctly
 * The option "Use snipping position" does not affect the `"Paste to screen" button` (or <kbd>Ctrl</kbd> + <kbd>W</kbd>)
 
 ### Improved:
