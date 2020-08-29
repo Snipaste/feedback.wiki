@@ -1,6 +1,6 @@
 ## Windows
 - From Microsoft Store
-  <h4><a href="https://www.microsoft.com/store/apps/9P1WXPKB68KX"><img src="https://assets.windowsphone.com/f2f77ec7-9ba9-4850-9ebe-77e366d08adc/English_Get_it_Win_10_InvariantCulture_Default.png" alt="Get it on Windows 10" height="80px"></a></h4>
+  <h4><a href="https://www.microsoft.com/store/apps/9P1WXPKB68KX"><img src="https://developer.microsoft.com/zh-cn/store/badges/images/English_get-it-from-MS.png" alt="Get it from Microsoft" height="80px"></a></h4>
 - Hosted on [bitbucket.org](https://bitbucket.org)
   - [64-bit](https://dl.snipaste.com/win-x64)
   - [32-bit](https://dl.snipaste.com/win-x86)
