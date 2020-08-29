@@ -1,4 +1,4 @@
-Snipaste 2 PRO is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/en-us/p/snipaste/9p1wxpkb68kx)!
+Snipaste 2 PRO is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9P1WXPKB68KX)!
 * Price: **$ 19.99**
   * Includes free updates of minor versions
   * There will be a discount if you wish to upgrade to the future Snipaste 3
@@ -32,7 +32,7 @@ Besides:
    ![super_snip_config](https://user-images.githubusercontent.com/2010459/42830895-5d846142-8a1f-11e8-871c-522b6dec00c3.png)
 
    So you just need to hold <kbd>Win</kbd> and drag your mouse to take a screenshot:
-   
+
    ![super_snip](https://user-images.githubusercontent.com/2010459/42724522-632f308e-87a6-11e8-9234-85c5bc9d4219.gif)
 
 2. Hierarchy interface element detection
@@ -67,7 +67,7 @@ Besides:
 3. Image multi-selection
 
    Hold <kbd>Ctrl</kbd> and click on multiple images windows to have them selcted. You can then move/reset/close/destroy or adjust their opacities all together.
-   
+
    ![paster_multi_select](https://user-images.githubusercontent.com/2010459/42724516-61ab6b42-87a6-11e8-9ae1-e5d4572bc890.gif)
 
 4. Paste or drag image from webpage
@@ -75,8 +75,8 @@ Besides:
    You can either:
    * Copy image from the context menu, then paste it using Snipaste's hotkey (default <kbd>F3</kbd>)
    * Drag the image onto an existing image window
-   This feature requires Internet connection. Support Firefox/Chrome/Edge.   
-    
+   This feature requires Internet connection. Support Firefox/Chrome/Edge.
+
    ![network_image](https://user-images.githubusercontent.com/2010459/42724512-605faeba-87a6-11e8-97ee-95f6746f0135.gif)
 
 5. Solo mode
@@ -88,7 +88,7 @@ Besides:
 6. Background mode (Transparent, pseudo-transparent, dark chessboard, light chessboard)
 
    You can specify the default background mode in the Preferences Dialog:
-   
+
    ![backgound_mode](https://user-images.githubusercontent.com/2010459/42831398-cea0b366-8a20-11e8-8455-d8623a220357.png)
 
    Or change the background mode on a specific image window：
@@ -151,7 +151,7 @@ Besides:
    ![cppy_as_file](https://user-images.githubusercontent.com/2010459/42831705-9f8ccf32-8a21-11e8-802a-e7bbe145756d.png)
 
    With this option checked, every time you copy an image within Snipaste, the image will be able to be pasted (<kbd>Ctrl</kbd> + <kbd>V</kbd>) into a file explorer and saves as a file!
-   
+
    ![ctrl_v](https://user-images.githubusercontent.com/2010459/42724514-612633be-87a6-11e8-929a-163b0a4de651.gif)
 
 2. Hot corners
