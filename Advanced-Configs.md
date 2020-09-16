@@ -2,10 +2,10 @@ These are settings without user interface. Please use them with caution.
 
 ## Usage
 
-1. Quit Snipaste.
-1. Open `config.ini` with any text editor.
+1. Open `config.ini` via `Preferences` - `General` - `Configuaration Storage` - `Open`.
 1. Add corresponding lines of settings under *the correct group* (the name in between square brackets).
    * Note: Text behind the semicolon is only comments.
+1. Quit Snipaste.
 1. Save and close `config.ini`.
 1. Open Snipaste.
 
