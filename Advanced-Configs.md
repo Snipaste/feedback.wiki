@@ -94,16 +94,6 @@ These are settings without user interface. Please use them with caution.
 
 **include_active_window_for_multiselection=true**
 
-## [Update]
-
-    ; Fake software version (since v1.12)
-    ; Only for debug purpose
-    ; You can fake a lower version to force the download of the latest version when checking for updates
-    ; You can also fake a higher version to skip certain versions (for example, if specified to 1.99,
-    ; Snipaste will be updated only when its version reaches 1.99)
-
-**fake_version=1.11.0**
-
 ## [Hotkey2]
 
     ; Exchange the functions of W A S D keys and arrow keys (since v1.13)
