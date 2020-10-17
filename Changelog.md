@@ -1,3 +1,21 @@
+## v2.5.2
+> 2020.10.18
+
+* Customizable number of colors for the palette on the toolbar
+* More flexible number marking:
+  * The first number can be bigger than 1
+  * Numbers can be also adjusted via <kbd>+</kbd>/<kbd>-</kbd> keys
+* Other improvements and bug fixes ([#1644](https://github.com/Snipaste/feedback/issues/1644), etc.)
+* * Added Czech translation (Thanks to [mausan66](mailto:muox66@gmail.com))
+
+## v2.5.2 Beta (Mac)
+> 2020.10.18
+
+* Fixed the issue about simulated keys [#1664](https://github.com/Snipaste/feedback/issues/1664)
+* Fixed size calculation of the snipping area [#1659](https://github.com/Snipaste/feedback/issues/1659)
+* Fixed image windows not appearing at snipped position
+* Other minor fixes
+
 ## v2.5.1
 > 2020.08.26
 
