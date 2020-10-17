@@ -4,7 +4,7 @@
 * Customizable number of colors for the palette on the toolbar
 * More flexible number marking:
   * The first number can be bigger than 1
-  * Numbers can be also adjusted via <kbd>+</kbd>/<kbd>-</kbd> keys
+  * Numbers can also be adjusted via <kbd>+</kbd>/<kbd>-</kbd> keys
 * Other improvements and bug fixes ([#1644](https://github.com/Snipaste/feedback/issues/1644), etc.)
 * Added Italian translation (Thanks to [mausan66](mailto:muox66@gmail.com))
 
