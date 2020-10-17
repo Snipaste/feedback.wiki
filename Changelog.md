@@ -6,7 +6,7 @@
   * The first number can be bigger than 1
   * Numbers can be also adjusted via <kbd>+</kbd>/<kbd>-</kbd> keys
 * Other improvements and bug fixes ([#1644](https://github.com/Snipaste/feedback/issues/1644), etc.)
-* * Added Czech translation (Thanks to [mausan66](mailto:muox66@gmail.com))
+* Added Czech translation (Thanks to [mausan66](mailto:muox66@gmail.com))
 
 ## v2.5.2 Beta (Mac)
 > 2020.10.18
