@@ -1,8 +1,8 @@
 ## v2.5.2
 > 2020.10.18
 
-* Customizable number of colors for the palette on the toolbar
-* More flexible number marking:
+* [PRO] Customizable number of colors for the palette on the toolbar
+* [PRO] More flexible number marking:
   * The first number can be bigger than 1
   * Numbers can also be adjusted via <kbd>+</kbd>/<kbd>-</kbd> keys
 * Other improvements and bug fixes ([#1644](https://github.com/Snipaste/feedback/issues/1644), etc.)
