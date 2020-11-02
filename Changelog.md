@@ -1,3 +1,8 @@
+## v2.5.3
+> 2020.11.02
+
+* Minor bug fixes [#1684](https://github.com/Snipaste/feedback/issues/1684) [#1685](https://github.com/Snipaste/feedback/issues/1685)
+
 ## v2.5.2
 > 2020.10.18
 
