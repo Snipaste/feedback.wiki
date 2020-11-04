@@ -1,3 +1,8 @@
+## v2.5.4
+> 2020.11.05
+
+* Fixed a bug for dual monitors [#1698](https://github.com/Snipaste/feedback/issues/1698)
+
 ## v2.5.3
 > 2020.11.02
 
