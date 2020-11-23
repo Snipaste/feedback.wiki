@@ -1,3 +1,15 @@
+## v2.5.5
+> 2020.11.26
+
+* File name pattern supports `%title%` (the title of the active window) [#1589](https://github.com/Snipaste/feedback/issues/1589)
+* Other improvements and bug fixes [#1685](https://github.com/Snipaste/feedback/issues/1685) [#1722](https://github.com/Snipaste/feedback/issues/1722) [#1727](https://github.com/Snipaste/feedback/issues/1727)
+
+## v2.5.5 Beta (Mac)
+> 2020.11.26
+
+* Fixed some display issues on Big Sur [#1716](https://github.com/Snipaste/feedback/issues/1716)
+* Other improvements and bug fixes
+
 ## v2.5.4
 > 2020.11.05
 
