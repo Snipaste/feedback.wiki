@@ -1,3 +1,8 @@
+## v2.5.5 Beta2 (Mac)
+> 2020.12.02
+
+* Fixed the tray icon under certain configuration
+
 ## v2.5.5
 > 2020.11.28
 
