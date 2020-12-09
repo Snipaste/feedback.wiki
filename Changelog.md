@@ -2,6 +2,7 @@
 > 2020.12.10
 
 * Improved the undo/redo operation of annotation
+* Other improvements and bug fixes [#1736](https://github.com/Snipaste/feedback/issues/1736)
 
 ## v2.5.5 Beta2 (Mac)
 > 2020.12.02
