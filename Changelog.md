@@ -1,3 +1,8 @@
+## v2.5.6
+> 2020.12.10
+
+* Improved the undo/redo operation of annotation
+
 ## v2.5.5 Beta2 (Mac)
 > 2020.12.02
 
