@@ -2,7 +2,7 @@
 > 2021.07.__
 
 * [PRO] Added Magnify annotation [#193](https://github.com/Snipaste/feedback/issues/193)
-* [PRO] Support ellipse shape for Highlight/Mosaic/Eraser
+* [PRO] Support ellipse shape for Highlight/Mosaic/Blur/Eraser
 * [PRO] Eraser is now rotatable
 * [PRO] Added more styles for Arrow annotation
 * [PRO] Added an option to show the native Windows 10 "Share" button [#1875](https://github.com/Snipaste/feedback/issues/1875)
