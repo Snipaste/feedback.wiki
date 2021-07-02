@@ -7,12 +7,12 @@
 * [PRO] Added more styles for Arrow annotation
 * [PRO] Added an option to show the native Windows 10 "Share" button
 * [PRO] Added an entry "Add to presets" for custom snipping size
-* [PRO] Support drawing rectangles/ellipses by center by holding Ctrl
+* [PRO] Support resize rectangles/ellipses by center by holding <kbd>Ctrl</kbd>
 * [PRO] Added an option to follow system theme color #1771
 * Added option: "Paste/max_window_size"
 * Added option: "Interface/reedit_eraser"
 * Merged Arrow tool into Linestrip tool
-* Annotation shortcuts: T for Text; B for Pencil
+* New shorcuts for annotation: T for Text; B for Pencil
 * [Windows] Hold Shift to show advanced tray menu #1753
 * [Mac] Hold Alt to show advanced tray menu #1753
 * Refactored window element detection to be much smoother, more robust and intelligent
