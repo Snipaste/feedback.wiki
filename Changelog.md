@@ -3,7 +3,7 @@
 
 * [PRO] Added Magnify annotation
 * [PRO] Support ellipse shape for Highlight/Mosaic/Eraser
-* [PRO] Eraser is not rotatable
+* [PRO] Eraser is now rotatable
 * [PRO] Added more styles for Arrow annotation
 * [PRO] Added an option to show the native Windows 10 "Share" button
 * [PRO] Added an entry "Add to presets" for custom snipping size (截图)
