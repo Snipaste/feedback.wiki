@@ -1,3 +1,27 @@
+## v2.6
+> 2021.07.__
+
+* [PRO] Added Magnify annotation
+* [PRO] Support ellipse shape for Highlight/Mosaic/Eraser
+* [PRO] Eraser is not rotatable
+* [PRO] Added more styles for Arrow annotation
+* [PRO] Added an option to show the native Windows 10 "Share" button
+* [PRO] Added an entry "Add to presets" for custom snipping size (截图)
+* [PRO] Support drawing rectangles/ellipses by center by holding Ctrl
+* [PRO] Added an option to follow system theme color #1771
+* Added option: "Paste/max_window_size"
+* Added option: "Interface/reedit_eraser"
+* Merged Arrow tool into Linestrip tool
+* Annotation shortcuts: T for Text; B for Pencil
+* [Windows] Hold Shift to show advanced tray menu #1753
+* [Mac] Hold Alt to show advanced tray menu #1753
+* Refactored window element detection to be much smoother, more robust and intelligent
+* Improved efficiency for Mosaic/Blur/Text annotations
+* Support French keyboard layout for WASD
+* [Windows] Fixed tray icon being hiden after upgrade
+* Fixed Vietnamese IME support for image windows
+* Other bug fixes #1890 #1843 #1831 #1829 #1737 #1758
+
 ## v2.5.6
 > 2020.12.10
 
