@@ -15,7 +15,7 @@
 * New shorcuts for annotation: <kbd>T</kbd> for Text; <kbd>B</kbd> for Pencil
 * [Win] Hold <kbd>Shift</kbd> to show advanced tray menu [#1753](https://github.com/Snipaste/feedback/issues/1753)
 * [Mac] Hold <kbd>Alt</kbd> to show advanced tray menu [#1753](https://github.com/Snipaste/feedback/issues/1753)
-* Refactored window element detection to be much smoother, more robust and intelligent
+* Refactored interface element detection to be much smoother, more robust and intelligent
 * Improved efficiency for Mosaic/Blur/Text annotations
 * [Win] Fixed tray icon being hiden after upgrade
 * Support French keyboard layout for <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (cursor move)
