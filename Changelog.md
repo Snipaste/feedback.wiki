@@ -7,7 +7,7 @@
 * [PRO] Added more styles for Arrow annotation
 * [PRO] Added an option to show the native Windows 10 "Share" button [#1875](https://github.com/Snipaste/feedback/issues/1875)
 * [PRO] Added an entry "Add to presets" for custom snipping size
-* [PRO] Support resize rectangles/ellipses by center by holding <kbd>Ctrl</kbd>
+* [PRO] Support resizing rectangles/ellipses by center by holding <kbd>Ctrl</kbd>
 * [PRO] Added an option to follow system theme color [#1771](https://github.com/Snipaste/feedback/issues/1771)
 * Added option: "Paste/max_window_size"
 * Added option: "Interface/reedit_eraser"
