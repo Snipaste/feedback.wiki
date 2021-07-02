@@ -6,7 +6,7 @@
 * [PRO] Eraser is now rotatable
 * [PRO] Added more styles for Arrow annotation
 * [PRO] Added an option to show the native Windows 10 "Share" button
-* [PRO] Added an entry "Add to presets" for custom snipping size (截图)
+* [PRO] Added an entry "Add to presets" for custom snipping size
 * [PRO] Support drawing rectangles/ellipses by center by holding Ctrl
 * [PRO] Added an option to follow system theme color #1771
 * Added option: "Paste/max_window_size"
