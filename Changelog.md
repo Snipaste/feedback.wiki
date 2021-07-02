@@ -1,26 +1,26 @@
 ## v2.6
 > 2021.07.__
 
-* [PRO] Added Magnify annotation
+* [PRO] Added Magnify annotation [#193](https://github.com/Snipaste/feedback/issues/193)
 * [PRO] Support ellipse shape for Highlight/Mosaic/Eraser
 * [PRO] Eraser is now rotatable
 * [PRO] Added more styles for Arrow annotation
-* [PRO] Added an option to show the native Windows 10 "Share" button
+* [PRO] Added an option to show the native Windows 10 "Share" button [#1875](https://github.com/Snipaste/feedback/issues/1875)
 * [PRO] Added an entry "Add to presets" for custom snipping size
 * [PRO] Support resize rectangles/ellipses by center by holding <kbd>Ctrl</kbd>
-* [PRO] Added an option to follow system theme color #1771
+* [PRO] Added an option to follow system theme color [#1771](https://github.com/Snipaste/feedback/issues/1771)
 * Added option: "Paste/max_window_size"
 * Added option: "Interface/reedit_eraser"
 * Merged Arrow tool into Linestrip tool
-* New shorcuts for annotation: T for Text; B for Pencil
-* [Windows] Hold Shift to show advanced tray menu #1753
-* [Mac] Hold Alt to show advanced tray menu #1753
+* New shorcuts for annotation: <kbd>T</kbd> for Text; <kbd>B</kbd> for Pencil
+* [Win] Hold <kbd>Shift</kbd> to show advanced tray menu [#1753](https://github.com/Snipaste/feedback/issues/1753)
+* [Mac] Hold <kbd>Alt</kbd> to show advanced tray menu [#1753](https://github.com/Snipaste/feedback/issues/1753)
 * Refactored window element detection to be much smoother, more robust and intelligent
 * Improved efficiency for Mosaic/Blur/Text annotations
-* Support French keyboard layout for WASD
-* [Windows] Fixed tray icon being hiden after upgrade
+* [Win] Fixed tray icon being hiden after upgrade
+* Support French keyboard layout for <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>
 * Fixed Vietnamese IME support for image windows
-* Other bug fixes #1890 #1843 #1831 #1829 #1737 #1758
+* Other bug fixes [#1737](https://github.com/Snipaste/feedback/issues/1737) [#1758](https://github.com/Snipaste/feedback/issues/1758) [#1829](https://github.com/Snipaste/feedback/issues/1829) [#1831](https://github.com/Snipaste/feedback/issues/1831) [#1843](https://github.com/Snipaste/feedback/issues/1843) [#1890](https://github.com/Snipaste/feedback/issues/1890)
 
 ## v2.5.6
 > 2020.12.10
