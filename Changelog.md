@@ -17,9 +17,9 @@
 * [Mac] Hold <kbd>Alt</kbd> to show advanced tray menu [#1753](https://github.com/Snipaste/feedback/issues/1753)
 * Refactored interface element detection to be much smoother, more robust and intelligent
 * Improved efficiency for Mosaic/Blur/Text annotations
-* [Win] Fixed tray icon being hiden after upgrade
 * Support French keyboard layout for <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (cursor move)
 * Fixed Vietnamese IME support for image windows
+* [Win] Fixed tray icon being hiden after upgrade
 * Other bug fixes [#1737](https://github.com/Snipaste/feedback/issues/1737) [#1758](https://github.com/Snipaste/feedback/issues/1758) [#1829](https://github.com/Snipaste/feedback/issues/1829) [#1831](https://github.com/Snipaste/feedback/issues/1831) [#1843](https://github.com/Snipaste/feedback/issues/1843) [#1890](https://github.com/Snipaste/feedback/issues/1890) [#1895](https://github.com/Snipaste/feedback/issues/1895)
 
 ## v2.5.6
