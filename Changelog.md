@@ -1,5 +1,5 @@
 ## v2.6
-> 2021.07.__
+> 2021.07.28
 
 * [PRO] Added Magnify annotation [#193](https://github.com/Snipaste/feedback/issues/193)
 * [PRO] Support ellipse shape for Highlight/Mosaic/Blur/Eraser
