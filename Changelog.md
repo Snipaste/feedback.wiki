@@ -9,8 +9,8 @@
 * [PRO] Support resizing rectangle/ellipse annotations by center by holding <kbd>Ctrl</kbd>
 * [PRO] Added an option to show the native Windows 10 "Share" button [#1875](https://github.com/Snipaste/feedback/issues/1875)
 * [PRO] Added an option to follow system theme color [#1771](https://github.com/Snipaste/feedback/issues/1771)
-* Added option: "Paste/max_window_size"
-* Added option: "Interface/reedit_eraser"
+* [PRO] Added option: Disable reedition for Eraser
+* Added option: Max image window size
 * Merged Arrow tool into Linestrip tool
 * New shorcuts for annotation: <kbd>T</kbd> for Text; <kbd>B</kbd> for Pencil
 * Support French keyboard layout for <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (cursor move)
