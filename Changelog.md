@@ -1,5 +1,5 @@
-## v2.6.2
-> 2021.07.30
+## v2.6.3
+> 2021.07.31
 
 * Fix crash issue on some Intel Graphics cards
 
