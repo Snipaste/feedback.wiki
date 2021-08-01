@@ -1,7 +1,9 @@
-## v2.6.3
-> 2021.07.31
+## v2.6.4
+> 2021.08.01
 
-* Fix crash issue on some Intel Graphics cards
+* [Win] Fix crash issue on some Intel Graphics cards
+* [Mac] Fix color dialog not showing up
+* [Mac] Fix window detection when transparent windows (e.g. LyricsX) are present
 
 ## v2.6
 > 2021.07.28
