@@ -1,9 +1,9 @@
 ## v2.6.4
 > 2021.08.01
 
-* [Win] Fix crash issue on some Intel Graphics cards
-* [Mac] Fix color dialog not showing up [#1932](https://github.com/Snipaste/feedback/issues/1932)
-* [Mac] Fix window detection when transparent windows (e.g. LyricsX) are present [#1932](https://github.com/Snipaste/feedback/issues/1932)
+* [Win] Fixed crash issue on some Intel Graphics cards
+* [Mac] Fixed color dialog not showing up [#1932](https://github.com/Snipaste/feedback/issues/1932)
+* [Mac] Improved window detection when transparent windows (e.g. LyricsX) are present [#1932](https://github.com/Snipaste/feedback/issues/1932)
 
 ## v2.6
 > 2021.07.28
