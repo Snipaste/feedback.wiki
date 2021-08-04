@@ -1,3 +1,9 @@
+## v2.6.5
+> 2021.08.04
+
+* Use <kbd>Tab</kbd> to switch between Rectangle/Ellipse or Line/Arrow when annotating.
+* [Mac] Fixed a few bugs
+
 ## v2.6.4
 > 2021.08.01
 
