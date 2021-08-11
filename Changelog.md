@@ -1,3 +1,8 @@
+## v2.6.6 Beta
+> 2021.08.12
+
+* [Mac] Fix display device detection
+
 ## v2.6.5
 > 2021.08.04
 
