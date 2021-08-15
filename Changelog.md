@@ -1,3 +1,8 @@
+## v2.6.6 Beta2
+> 2021.08.14
+
+* [Mac] Fixed the color profile of screenshots
+
 ## v2.6.6
 > 2021.08.14
 
