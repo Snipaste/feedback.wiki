@@ -1,3 +1,10 @@
+## v2.6.6
+> 2021.08.14
+
+* [PRO] On the context menu of the image window, you can now choose "Hide other images for now" when you already hide some
+* Fixed posible application hang when detecting window interface elements
+* Other minor fixes [1944](https://github.com/Snipaste/feedback/issues/1944) [1950](https://github.com/Snipaste/feedback/issues/1950)
+
 ## v2.6.6 Beta
 > 2021.08.12
 
