@@ -1,9 +1,19 @@
+## v2.7
+> 2021.11.__
+
+* [PRO] Fixed super-snip not included in snipping history #1998
+* [PRO] Fixed wrong ordering of image windows when revealed from temporary hiding
+* [PRO] Fixed the mnemonic key for "Show hidden images"
+* Fixed wrong positioning of the painting toolbar for some situations
+* Improved user experience for drawing a line strip
+* Other minor fixes [#1961](https://github.com/Snipaste/feedback/issues/1961)
+
 ## v2.6.6
 > 2021.08.14
 
 * [PRO] On the context menu of the image window, you can now choose "Hide other images for now" even when you already hide some
 * Fixed posible application hang when detecting window interface elements
-* Other minor fixes [1944](https://github.com/Snipaste/feedback/issues/1944) [1950](https://github.com/Snipaste/feedback/issues/1950)
+* Other minor fixes [#1944](https://github.com/Snipaste/feedback/issues/1944) [#1950](https://github.com/Snipaste/feedback/issues/1950)
 
 ## v2.6.6 Beta2
 > 2021.08.14
