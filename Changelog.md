@@ -1,7 +1,7 @@
 ## v2.7
 > 2021.11.__
 
-* [PRO] Fixed super-snip not included in snipping history #1998
+* [PRO] Fixed super-snip not included in snipping history [#1998](https://github.com/Snipaste/feedback/issues/1998)
 * [PRO] Fixed wrong ordering of image windows when revealed from temporary hiding
 * [PRO] Fixed the mnemonic key for "Show hidden images"
 * Fixed wrong positioning of the painting toolbar for some situations
