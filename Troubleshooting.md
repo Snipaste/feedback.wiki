@@ -42,14 +42,13 @@
   * For some users, Snipaste will fail to run if `As administrator` is enabled. To fix it, please open `config.ini` in `%LOCALAPPDATA%\Packages\45479liulios.17062D84F7C46_p7pnf6hceqser\LocalState`, delete the line `as_admin=true`, save the file and then restart Snipaste.
 
 ### UI elements in the web browser cannot be automatically detected when snipping
-* For Google Chrome, please open the page `chrome://accessibility/`, then enable `Native accessibility API support` and `Web accessibility`.
+* For Google Chrome/Microsoft Edge, please open the page `chrome://accessibility/`, then enable `Native accessibility API support` and `Web accessibility`.
   * These flags are not permanent. They will be cleared after Chrome is closed. If you wish to enable them automatically, you can launch Chrome with the `--force-renderer-accessibility` flag.
-  * When DPI is not 100%, the detection may not be accurate. It's Chrome's problem...
+  * When DPI is not 100%, the detection may not be accurate. It's the browser's problem.
 * For Firefox and IE, no extra settings are required by default.
   * If you find it ineffective in Firefox, please:
     * open `about:preferences#privacy`, uncheck `Prevent accessibility services from accessing your browser`. Or,
     * open `about:config`, ensure the value of `accessibility.force_disabled` is set to 0.
-* Detecting webpage elements in Microsoft Edge is not supported for the moment.
 
 ### The code has syntax highlight in the code editor, but after pasted by Snipaste, the syntax highlight is lost in the image window
 * It is because the code you copied is pure text and not in HTML format.
