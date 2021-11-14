@@ -4,7 +4,9 @@
 * [PRO] Fixed super-snip not included in snipping history [#1998](https://github.com/Snipaste/feedback/issues/1998)
 * [PRO] Fixed wrong ordering of image windows when revealed from temporary hiding
 * [PRO] Fixed the mnemonic key for "Show hidden images"
+* Fixed pinning images copied from chrome browser incorrectly shown as url [#2013](https://github.com/Snipaste/feedback/issues/2013)
 * Fixed wrong positioning of the painting toolbar for some situations
+* Prevent color picker showing up in screenshot [#1963](https://github.com/Snipaste/feedback/issues/1963)
 * Improved user experience for drawing a line strip
 * Other minor fixes [#1961](https://github.com/Snipaste/feedback/issues/1961)
 
