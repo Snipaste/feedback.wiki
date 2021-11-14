@@ -8,7 +8,7 @@
 * Fixed wrong positioning of the painting toolbar for some situations
 * Prevent color picker showing up in screenshot [#1963](https://github.com/Snipaste/feedback/issues/1963)
 * Improved user experience for drawing a line strip
-* Other minor fixes [#1961](https://github.com/Snipaste/feedback/issues/1961)
+* Other minor fixes [#1961](https://github.com/Snipaste/feedback/issues/1961) [#2008](https://github.com/Snipaste/feedback/issues/2008)
 
 ## v2.6.6
 > 2021.08.14
