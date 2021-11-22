@@ -1,5 +1,5 @@
 ## v2.7
-> 2021.11.__
+> 2021.11.25
 
 * [PRO] Fixed super-snip not included in snipping history [#1998](https://github.com/Snipaste/feedback/issues/1998)
 * [PRO] Fixed wrong ordering of image windows when revealed from temporary hiding
@@ -8,7 +8,8 @@
 * Fixed wrong positioning of the painting toolbar for some situations
 * Prevent color picker showing up in screenshot [#1963](https://github.com/Snipaste/feedback/issues/1963)
 * Improved user experience for drawing a line strip
-* Other minor fixes [#1961](https://github.com/Snipaste/feedback/issues/1961) [#2008](https://github.com/Snipaste/feedback/issues/2008)
+* Improved image quality when saving images as JPEG
+* Other improvements and bug fixes [#1961](https://github.com/Snipaste/feedback/issues/1961) [#2008](https://github.com/Snipaste/feedback/issues/2008)
 
 ## v2.6.6
 > 2021.08.14
