@@ -7,6 +7,7 @@
 * Fixed pinning images copied from chrome browser incorrectly shown as url [#2013](https://github.com/Snipaste/feedback/issues/2013)
 * Fixed wrong positioning of the painting toolbar for some situations
 * Prevent color picker showing up in screenshot [#1963](https://github.com/Snipaste/feedback/issues/1963)
+* Improved Russian translation. If you find any error in translation, please feel free to contact [sharkeron](mailto:sharkeron@gmail.com).
 * Improved user experience for drawing a line strip
 * Improved image quality when saving images as JPEG
 * Other improvements and bug fixes [#1961](https://github.com/Snipaste/feedback/issues/1961) [#2008](https://github.com/Snipaste/feedback/issues/2008)
