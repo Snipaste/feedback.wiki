@@ -29,19 +29,8 @@ All requested features have been summarized [here](https://github.com/liulex/Sni
 [![](https://img.shields.io/badge/Telegram-channel-40ace3.svg)](https://t.me/snipaste_en)
 [![Twitter Follow](https://img.shields.io/twitter/follow/snipaste.svg?style=social&label=Follow)](https://twitter.com/Snipaste)
 
-[![](https://img.shields.io/badge/Telegram-中文群-40ace3.svg)](https://t.me/joinchat/BGyWwD9ZNqE3pLbhXc-VgQ)
+[![](https://img.shields.io/badge/Telegram-中文群-40ace3.svg)](https://t.me/+JA6olNmS6302ODE1)
 [![](https://img.shields.io/badge/Telegram-中文频道-40ace3.svg)](https://t.me/snipaste)
 [![](https://img.shields.io/badge/微博-@Snipaste-eb192d.svg)](https://weibo.com/snipaste)
 
 Email: [snipaste.app@gmail.com](mailto:snipaste.app@gmail.com)
-
-## Donate
-
-If you love Snipaste, I hope you can introduce it to your familiy and friends.
-
-You can also cheer me up by making a donation. Thanks for your support!
-
-[![paypal](https://img.shields.io/badge/donate-Paypal-fd8200.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=URBJ7KXA99BA2)
-[![bitcoin](https://img.shields.io/badge/donate-Bitcoin-f7931a.svg)](https://i.v2ex.co/UwhVMHD7.png)
-[![alipay](https://img.shields.io/badge/donate-Alipay-00aaee.svg)](https://i.v2ex.co/F6m7g9Ha.png)
-[![wechat](https://img.shields.io/badge/donate-Wechat-51c332.svg)](https://i.v2ex.co/87qHMt5q.png)

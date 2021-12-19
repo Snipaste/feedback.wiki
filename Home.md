@@ -58,6 +58,6 @@ macOS 版本 及 Linux 版本 正在开发中，请耐心等待。
 
 [Telegram English Group](https://t.me/joinchat/BGyWwEDqrqh-U2Yozz39QQ) | [Telegram English Channel](https://t.me/snipaste_en) | [Twitter @Snipaste](https://twitter.com/Snipaste)
 
-[Telegram 中文群](https://t.me/joinchat/BGyWwD9ZNqE3pLbhXc-VgQ) | [Telegram 中文频道](https://t.me/snipaste) | [微博 @Snipaste](https://weibo.com/snipaste)
+[Telegram 中文群](https://t.me/+JA6olNmS6302ODE1) | [Telegram 中文频道](https://t.me/snipaste) | [微博 @Snipaste](https://weibo.com/snipaste)
 
-<snipaste.app@gmail.com>
+Email: <snipaste.app@gmail.com>
