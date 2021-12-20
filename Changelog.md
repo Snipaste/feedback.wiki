@@ -1,3 +1,13 @@
+## v2.7.1
+> 2021.12.21
+
+* Fixed crash on AMD Graphics Cards [#2056](https://github.com/Snipaste/feedback/issues/2056)
+* Improved user interface after diplay DPI change
+* Prevent border resizing when the cursor is inside the image window [#2047](https://github.com/Snipaste/feedback/issues/2047)
+* [Mac] Fix icon color after dark mode switch [#2046](https://github.com/Snipaste/feedback/issues/2046)
+* [Mac] Fix snipping history replay on non-retina display [#2034](https://github.com/Snipaste/feedback/issues/2034)
+
+
 ## v2.7
 > 2021.11.25
 
