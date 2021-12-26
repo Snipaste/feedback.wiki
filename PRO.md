@@ -29,6 +29,7 @@ Besides:
 | Whilteboard mode | ✔️ | ✔️ |
 | Capturing with cursor | ✔️ | ✔️ |
 | Repeat last capture | ✔️ | ✔️ |
+| Precise cursor movement control | ✔️ | ✔️ |
 | History replay | ✔️ | ✔️ |
 | Auso save | ✔️ | ✔️ |
 | Quick save | ✔️ | ✔️ |
@@ -36,7 +37,6 @@ Besides:
 | Hierarchy interface element detection | ❌ | ✔️ |
 | Input region size | ❌ | ✔️ |
 | Region size unit (px/dip) | ❌ | ✔️ |
-| Fullscreen capture | ❌ | ✔️ |
 | Active window capture | ❌ | ✔️ |
 | Fixed-ratio capture | ❌ | ✔️ |
 | Transparent whilteboard mode | ❌ | ✔️ |
