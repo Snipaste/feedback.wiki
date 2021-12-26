@@ -99,7 +99,7 @@ Besides:
 | **License Options** | | |
 | Restrictions on use | Personal use only | No limitations |
 | License Term | | Permanent<br/> (not including new major version upgrades) |
-| Updates | Bug fixes only | Include new features |
+| Minor version updates | Bug fixes only | Include new features |
 | License Price | Free | 19.99 USD |
 
 ## Snipaste 2 Pro Features
