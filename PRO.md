@@ -46,7 +46,7 @@ Besides:
 | Send screenshot to other applications | ❌ | ✔️ |
 | **Image windows** | | |
 | Pin clipboard contents as image windows | ✔️ | ✔️ |
-| Rotate/Mirror | ✔️ | ✔️ |
+| Rotate/Mirror image | ✔️ | ✔️ |
 | Fast thumbnail with fixed size | ✔️ | ✔️ |
 | Image group | ✔️ | ✔️ |
 | Toggle window topmostness | ❌ | ✔️ |
@@ -68,7 +68,7 @@ Besides:
 | Pencil| ✔️ | ✔️ |
 | Marker pen| ✔️ | ✔️ |
 | Mosaic/Blur| ✔️ | ✔️ |
-| Text| ✔️ | ✔️ |
+| Text | ✔️ | ✔️ |
 | Eraser| ✔️ | ✔️ |
 | Counting numbers | ❌ | ✔️ |
 | Magnify | ❌ | ✔️ |
@@ -76,18 +76,20 @@ Besides:
 | Dashed pattern for Rectangle/Ellipse/Line/Arrow/Pencil | ❌ | ✔️ |
 | Ellipse/Circle shape for Marker pen/Mosaic/Blur/Eraser | ❌ | ✔️ |
 | Bidirectional arrows | ❌ | ✔️ |
-| More arrow shapes | ❌ | ✔️ |
-| Text background | ❌ | ✔️ |
+| More arrow styles | ❌ | ✔️ |
+| Filled text background | ❌ | ✔️ |
 | Text outline with custom color/width | ❌ | ✔️ |
-| All shapes rotatable (except for lines) | ❌ | ✔️ |
+| Rotatable shapes | Only Text | All shapes except for lines |
 | Re-edit | ❌ | ✔️ |
 | Number of pen sizes | 1 | 1-5 |
-| Draggable and wheelable color buttons | ❌ | ✔️ |
+| Draggable color buttons for reordering | ❌ | ✔️ |
+| Scroll on color button to adjust opacity | ❌ | ✔️ |
 | Individual colors for different annotation types | ❌ | ✔️ |
 | Customizable and sharable palette | ❌ | ✔️ |
 | **Extra utilities** | | |
 | Hot corner | ❌ | ✔️ |
 | Copy image as file | ❌ | ✔️ |
+| Command line options | Basic | Rich |
 | **Customization** | | |
 | Bind global hotkeys for most functions | ❌ | ✔️ |
 | Style customization of the magnifier | ❌ | ✔️ |
