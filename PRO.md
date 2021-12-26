@@ -96,7 +96,7 @@ Besides:
 | Theme color follows system theme | ❌ | ✔️ |
 | **License Options** | | |
 | Restrictions on use | Personal use only | No limitations |
-| License Term | | Permanent (not including new major version upgrades) |
+| License Term | | Permanent<br/> (not including new major version upgrades) |
 | Updates | Bug fixes only | Include new features |
 | License Price | Free | 19.99 USD |
 
