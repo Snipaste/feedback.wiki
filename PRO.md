@@ -23,15 +23,15 @@ Besides:
 | **Snip** | | |
 | Region capture | ✔️ | ✔️ |
 | Window detection | ✔️ | ✔️ |
-| Interface elemenet detection | ✔️ | ✔️ |
+| Interface element detection | ✔️ | ✔️ |
 | Delayed capture | ✔️ | ✔️ |
 | Custom size capture | ✔️ | ✔️ |
-| Whilteboard mode | ✔️ | ✔️ |
+| Whiteboard mode | ✔️ | ✔️ |
 | Capturing with cursor | ✔️ | ✔️ |
 | Repeat last capture | ✔️ | ✔️ |
 | Precise cursor movement control | ✔️ | ✔️ |
 | History replay | ✔️ | ✔️ |
-| Auso save | ✔️ | ✔️ |
+| Auto save | ✔️ | ✔️ |
 | Quick save | ✔️ | ✔️ |
 | Super-snip | ❌ | ✔️ |
 | Hierarchy interface element detection | ❌ | ✔️ |
@@ -39,7 +39,7 @@ Besides:
 | Region size unit (px/dip) | ❌ | ✔️ |
 | Active window capture | ❌ | ✔️ |
 | Fixed-ratio capture | ❌ | ✔️ |
-| Transparent whilteboard mode | ❌ | ✔️ |
+| Transparent whiteboard mode | ❌ | ✔️ |
 | Save with shadow/border | ❌ | ✔️ |
 | Native share (Windows 10+) | ❌ | ✔️ |
 | Work with Listary (hide screenshot window when File Save Dialog is shown) | ❌ | ✔️ |
@@ -64,7 +64,7 @@ Besides:
 | Editable color card | ❌ | ✔️ |
 | **Annotate** | | |
 | Rectangle/Ellipse| ✔️ | ✔️ |
-| Line/Linestrip/Arrow| ✔️ | ✔️ |
+| Line/Line strip/Arrow| ✔️ | ✔️ |
 | Pencil| ✔️ | ✔️ |
 | Marker pen| ✔️ | ✔️ |
 | Mosaic/Blur| ✔️ | ✔️ |
@@ -79,7 +79,7 @@ Besides:
 | More arrow shapes | ❌ | ✔️ |
 | Text background | ❌ | ✔️ |
 | Text outline with custom color/width | ❌ | ✔️ |
-| All shapes rotatble (except for lines) | ❌ | ✔️ |
+| All shapes rotatable (except for lines) | ❌ | ✔️ |
 | Re-edit | ❌ | ✔️ |
 | Number of pen sizes | 1 | 1-5 |
 | Draggable and wheelable color buttons | ❌ | ✔️ |
@@ -90,9 +90,9 @@ Besides:
 | Copy image as file | ❌ | ✔️ |
 | **Customization** | | |
 | Bind global hotkeys for most functions | ❌ | ✔️ |
-| Customize the mouse actions of tray icon | ❌ | ✔️ |
-| Customize the apperance of the magnifier | ❌ | ✔️ |
+| Style customization of the magnifier | ❌ | ✔️ |
 | Hide the magnifier | ❌ | ✔️ |
+| Customize the mouse actions of tray icon | ❌ | ✔️ |
 | Theme color follows system theme | ❌ | ✔️ |
 | **License Options** | | |
 | Restrictions on use | Personal use only | No limitations |
