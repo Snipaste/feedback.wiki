@@ -17,7 +17,90 @@ Besides:
 * Snipaste 1.x will stay at 1.16.2 and receive no more update
 * Starting from Snipaste 2.x, the free version will only receive bug fixes. All new features will only be available for the PRO version.
 
----
+## Snipaste 2 Pro vs Free version
+| | Free | Pro |
+| -- | -- | -- |
+| **Snip** | | |
+| Region capture | ✔️ | ✔️ |
+| Window detection | ✔️ | ✔️ |
+| Interface elemenet detection | ✔️ | ✔️ |
+| Delayed capture | ✔️ | ✔️ |
+| Custom size capture | ✔️ | ✔️ |
+| Whilteboard mode | ✔️ | ✔️ |
+| Capturing with cursor | ✔️ | ✔️ |
+| Repeat last capture | ✔️ | ✔️ |
+| History replay | ✔️ | ✔️ |
+| Auso save | ✔️ | ✔️ |
+| Quick save | ✔️ | ✔️ |
+| Super-snip | ❌ | ✔️ |
+| Hierarchy interface element detection | ❌ | ✔️ |
+| Input region size | ❌ | ✔️ |
+| Region size unit (px/dip) | ❌ | ✔️ |
+| Fullscreen capture | ❌ | ✔️ |
+| Active window capture | ❌ | ✔️ |
+| Fixed-ratio capture | ❌ | ✔️ |
+| Transparent whilteboard mode | ❌ | ✔️ |
+| Save with shadow/border | ❌ | ✔️ |
+| Native share (Windows 10+) | ❌ | ✔️ |
+| Work with Listary (hide screenshot window when File Save Dialog is shown) | ❌ | ✔️ |
+| Send screenshot to other applications | ❌ | ✔️ |
+| **Image windows** | | |
+| Pin clipboard contents as image windows | ✔️ | ✔️ |
+| Rotate/Mirror | ✔️ | ✔️ |
+| Fast thumbnail with fixed size | ✔️ | ✔️ |
+| Image group | ✔️ | ✔️ |
+| Toggle window topmostness | ❌ | ✔️ |
+| Free-size thumbnail | ❌ | ✔️ |
+| Image cropping | ❌ | ✔️ |
+| Grayscale conversion | ❌ | ✔️ |
+| Color inversion | ❌ | ✔️ |
+| Virtual desktop support | ❌ | ✔️ |
+| Solo mode | ❌ | ✔️ |
+| Multi-selection | ❌ | ✔️ |
+| Background modes for images with alpha channel | ❌ | ✔️ |
+| Paste or drag image from webpage | ❌ | ✔️ |
+| Image group management | ❌ | ✔️ |
+| Input window size/zoom | ❌ | ✔️ |
+| Editable color card | ❌ | ✔️ |
+| **Annotate** | | |
+| Rectangle/Ellipse| ✔️ | ✔️ |
+| Line/Linestrip/Arrow| ✔️ | ✔️ |
+| Pencil| ✔️ | ✔️ |
+| Marker pen| ✔️ | ✔️ |
+| Mosaic/Blur| ✔️ | ✔️ |
+| Text| ✔️ | ✔️ |
+| Eraser| ✔️ | ✔️ |
+| Counting numbers | ❌ | ✔️ |
+| Magnify | ❌ | ✔️ |
+| Rounded-corner rectangle | ❌ | ✔️ |
+| Dashed pattern for Rectangle/Ellipse/Line/Arrow/Pencil | ❌ | ✔️ |
+| Ellipse/Circle shape for Marker pen/Mosaic/Blur/Eraser | ❌ | ✔️ |
+| Bidirectional arrows | ❌ | ✔️ |
+| More arrow shapes | ❌ | ✔️ |
+| Text background | ❌ | ✔️ |
+| Text outline with custom color/width | ❌ | ✔️ |
+| All shapes rotatble (except for lines) | ❌ | ✔️ |
+| Re-edit | ❌ | ✔️ |
+| Number of pen sizes | 1 | 1-5 |
+| Draggable and wheelable color buttons | ❌ | ✔️ |
+| Individual colors for different annotation types | ❌ | ✔️ |
+| Customizable and sharable palette | ❌ | ✔️ |
+| **Extra utilities** | | |
+| Hot corner | ❌ | ✔️ |
+| Copy image as file | ❌ | ✔️ |
+| **Customization** | | |
+| Bind global hotkeys for most functions | ❌ | ✔️ |
+| Customize the mouse actions of tray icon | ❌ | ✔️ |
+| Customize the apperance of the magnifier | ❌ | ✔️ |
+| Hide the magnifier | ❌ | ✔️ |
+| Theme color follows system theme | ❌ | ✔️ |
+| **License Options** | | |
+| Restrictions on use | Personal use only | No limitations |
+| License Term | | Permanent (not including new major version upgrades) |
+| Updates | Bug fixes only | Include new features |
+| License Price | Free | 19.99 USD |
+
+## Snipaste 2 Pro Features
 
 ### A. New Features
 
