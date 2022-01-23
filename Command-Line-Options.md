@@ -40,7 +40,7 @@ snip --custom                    Show Custom Snip Dialog, which allows to specif
 The above snip options can be:
 
 1. combined with `--delay TIME` to specify the delay time (in seconds), e.g. `snipaste.exe snip --delay 1.5` will start snipping after 1.5 seconds.
-2. combined **`--shadow`** to obtain a screenshot with shadow.
+2. combined with `--shadow` to obtain a screenshot with shadow; combined with `--no-shadow` to obtain a screenshot without shadow.
 3. combined with `--output` or `-o` to specify the output of the screenshot:
 
 <pre>
