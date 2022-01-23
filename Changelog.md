@@ -1,7 +1,7 @@
 ## v2.7.2
 > 2022.01.26
 
-* [PRO] New feature: refresh screenshot [#2077](https://github.com/Snipaste/feedback/issues/2077)
+* [PRO] New feature: refresh screenshot (while preserving existing annotations) [#2077](https://github.com/Snipaste/feedback/issues/2077)
 * [PRO] Screenshot started with `--shadow` or `--no-shadow` would no longer affect subsequent snipping
 * Fix Quick Save failure due to illegal characters in foreground window title [#2068](https://github.com/Snipaste/feedback/issues/2068)
 
