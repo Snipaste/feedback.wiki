@@ -1,3 +1,8 @@
+## v2.7.3 Beta (Desktop)
+> 2022.02.09
+
+* Fixed dll error on Windows 7
+
 ## v2.7.3
 > 2022.01.30
 
