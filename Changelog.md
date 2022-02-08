@@ -1,7 +1,7 @@
 ## v2.7.3 Beta (Windows Desktop)
 > 2022.02.09
 
-* Fixed dll error on Windows 7
+* Fixed dll error on Windows 7 [#2103](https://github.com/Snipaste/feedback/issues/2103)
 
 ## v2.7.3
 > 2022.01.30
