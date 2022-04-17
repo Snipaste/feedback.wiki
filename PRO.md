@@ -47,6 +47,7 @@ Besides:
 | Send screenshot to other applications | ❌ | ✔️ |
 | **Image windows** | | |
 | Pin clipboard contents as image windows | ✔️ | ✔️ |
+| Resize/Change opacity | ✔️ | ✔️ |
 | Rotate/Mirror image | ✔️ | ✔️ |
 | Fast thumbnail with fixed size | ✔️ | ✔️ |
 | Image group | ✔️ | ✔️ |
