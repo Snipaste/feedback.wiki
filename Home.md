@@ -8,6 +8,10 @@
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
 
+## PRO Features
+* English: [[PRO]]
+* 简体中文: [[专业版]]
+
 ## Advanced Tips
 * English: [[Advanced Tips]]
 * 简体中文：[[高级技巧]]
@@ -37,6 +41,7 @@
 * 简体中文：[[更新日志]]
 
 ## Feedback
+
 If you find a bug or have a feature request, please submit an [issue](https://github.com/liulex/Snipaste-Feedback/issues).
 
 It would be great if you could first read the articles above or search in the issues before you post, to avoid duplicates.
@@ -46,13 +51,14 @@ It would be great if you could first read the articles above or search in the is
 如果仍未解决，请提交一个 [issue](https://github.com/liulex/Snipaste-Feedback/issues)，便于问题的跟踪及解决。
 
 ## Cross-Platform Support
-At the moment Snipaste is available on Windows 10 / 8 / 7 / Vista / XP.
 
-The macOS version and Linux version are under development. Please be patient.
+At the moment Snipaste is available on Windows 11 / 10 / 8 / 7 / Vista / XP and macOS.
 
-Snipaste 目前支持 Windows 10 / 8 / 7 / Vista / XP 操作系统。
+The Linux version are under development. Please be patient.
 
-macOS 版本 及 Linux 版本 正在开发中，请耐心等待。
+Snipaste 目前支持 Windows 11 / 10 / 8 / 7 / Vista / XP 以及 macOS 操作系统。
+
+Linux 版本 正在开发中，请耐心等待。
 
 ## Contact
 
