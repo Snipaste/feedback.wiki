@@ -1,3 +1,41 @@
+## v2.8
+> 2022.11.__
+
+* [PRO] Support barcode and QR code decoding [#23](https://github.com/Snipaste/feedback/issues/23)
+* [PRO] Long press "Refresh screenshot" to keep refreshing the screenshot
+* [PRO] Improve robustness of super-snip [#2242](https://github.com/Snipaste/feedback/issues/2242)
+* [PRO] Able to toggle annotations in the context menu of image windows
+* [PRO] New option: Free select annotation
+* [PRO] New option: Customizable actions for Esc and Shift+Esc on image windows
+* [PRO] Image windows support virtual desktop on Windows 11 [#2233](https://github.com/Snipaste/feedback/issues/2233)
+* [PRO] "Copy as files" will get file names from user-specified file name pattern
+* [PRO] Added command line options:
+  * Whiteboard support custom colors and only displaying on active screen: `whiteboard --color black --active-screen`
+  * Screenshot output supports skipping auto save: `snip -o no-auto-save`
+  * Clear the current image group: `empty-group`
+  * Open Image Group Manager window: `show-group-manager`
+* [Mac] Support multi-screen snipping [#2211](https://github.com/Snipaste/feedback/issues/2211)
+* [Mac] Compatibility with login item on macOS Ventura [#2366](https://github.com/Snipaste/feedback/issues/2366)
+* [Mac] Fixed image window showing file icon instead of image content [#2147](https://github.com/Snipaste/feedback/issues/2147)
+* Upgrade to Qt 6.2.4
+* Adapt context menu style for Windows 11
+* New option: Remember last used image extension [#2238](https://github.com/Snipaste/feedback/issues/2238)
+* Select the next image group by default for image group swtich [#2354](https://github.com/Snipaste/feedback/issues/2354)
+* Improve interface for different DPIs on multi-screen [#2256](https://github.com/Snipaste/feedback/issues/2256)
+* Ask user to confirm when there are too many images to pin [#2291](https://github.com/Snipaste/feedback/issues/2291)
+* When you annotate on an image window and accidentally hide the toolbar, the context menu can help you quit annotation or show the toolbar
+* Show failure reason when user is setting the global hotkey and it gets rejected
+* No more writing frequently changing item `Misc/preload_dlls_last_interval` into config.ini
+* Fix crash on screen disconnection (e.g. system going into sleeping states) [#2208](https://github.com/Snipaste/feedback/issues/2208)
+* Fix cannot type 'C' on remote desktop [#2078](https://github.com/Snipaste/feedback/issues/2078)
+* Fix element detection for Firefox in fullscreen mode
+* Fix element detection in Waterfox [#2307](https://github.com/Snipaste/feedback/issues/2307)
+* Fix lagging when playing sound effect after snipping
+* Fix antialiasing on some annotations
+* Fix text parsing for color values [#2197](https://github.com/Snipaste/feedback/issues/2197)
+* Other improvements and bug fixes [#2175](https://github.com/Snipaste/feedback/issues/2175) [#2225](https://github.com/Snipaste/feedback/issues/2225) [#2281](https://github.com/Snipaste/feedback/issues/2281)
+
+
 ## v2.7.3 Beta (Windows Desktop)
 > 2022.02.09
 
