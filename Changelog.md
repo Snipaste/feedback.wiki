@@ -24,7 +24,7 @@
 * Improve interface for different DPIs on multi-screen [#2256](https://github.com/Snipaste/feedback/issues/2256)
 * Ask user to confirm when there are too many images to pin [#2291](https://github.com/Snipaste/feedback/issues/2291)
 * When you annotate on an image window and accidentally hide the toolbar, the context menu can help you quit annotation or show the toolbar
-* Show failure reason when user is setting the global hotkey and it gets rejected
+* Show the failure reason when user is setting the global hotkey and it gets rejected
 * No more writing frequently changing item `Misc/preload_dlls_last_interval` into config.ini
 * Fix crash on screen disconnection (e.g. system going into sleeping states) [#2208](https://github.com/Snipaste/feedback/issues/2208)
 * Fix cannot type 'C' on remote desktop [#2078](https://github.com/Snipaste/feedback/issues/2078)
