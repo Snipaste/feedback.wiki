@@ -4,7 +4,7 @@
 * [PRO] Support barcode and QR code decoding [#23](https://github.com/Snipaste/feedback/issues/23)
 * [PRO] Long press "Refresh screenshot" to keep refreshing the screenshot
 * [PRO] Improve robustness of super-snip [#2242](https://github.com/Snipaste/feedback/issues/2242)
-* [PRO] Able to toggle annotations in the context menu of image windows
+* [PRO] Able to toggle annotations from the context menu of image windows
 * [PRO] New option: Free select annotation
 * [PRO] New option: Customizable actions for Esc and Shift+Esc on image windows
 * [PRO] Image windows support virtual desktop on Windows 11 [#2233](https://github.com/Snipaste/feedback/issues/2233)
