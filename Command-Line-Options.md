@@ -98,11 +98,15 @@ switch-groups                     Show the list of image groups
 switch-group [GROUPNAME]          Switch to the first image group named GROUPNAME
                                   (double quote the name if it contains any space)
                                   If no group name is given, the next group will be switched to
+empty-group                       Clear the current image group
+show-group-manager                Open the Image Group Manger window
 no-click-through                  Turn off the mouse-through mode of image windows
 toggle-click-through              Toggle the mouse-through mode of image windows
 show-tray-menu                    Show the tray menu under the cursor
 whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snipping' will be disabled;
                                   the toolbar will be automatically hidden, press Space key if you need it)
+  <b>--color [COLOR]</b>                 Specify the fill color for whiteboard. [COLOR] can be common color names such as black, white, red or HEX values such as #001122
+  <b>--active-screen</b>                 Show the whiteboard only on the active screen
 <b>external COMMAND</b>                  Run an external program with arguments
                                   e.g. external notepad c:/123.txt will open c:/123.txt with Notepad
 <b>pick-color</b>                        Pick and copy a pixel value on the screen
