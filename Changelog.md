@@ -13,7 +13,7 @@
   * Whiteboard support custom colors and only displaying on active screen: `whiteboard --color black --active-screen`
   * Screenshot output supports skipping auto save: `snip -o no-auto-save`
   * Clear the current image group: `empty-group`
-  * Open Image Group Manager window: `show-group-manager`
+  * Open the Image Group Manager window: `show-group-manager`
 * [Mac] Support multi-screen snipping [#2211](https://github.com/Snipaste/feedback/issues/2211)
 * [Mac] Compatibility with login item on macOS Ventura [#2366](https://github.com/Snipaste/feedback/issues/2366)
 * [Mac] Fixed image window showing file icon instead of image content [#2147](https://github.com/Snipaste/feedback/issues/2147)
