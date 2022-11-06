@@ -33,7 +33,7 @@
 * Fix lagging when playing sound effect after snipping
 * Fix antialiasing on some annotations
 * Fix text parsing for color values [#2197](https://github.com/Snipaste/feedback/issues/2197)
-* Other improvements and bug fixes [#2175](https://github.com/Snipaste/feedback/issues/2175) [#2225](https://github.com/Snipaste/feedback/issues/2225) [#2281](https://github.com/Snipaste/feedback/issues/2281)
+* Other improvements and bug fixes [#2175](https://github.com/Snipaste/feedback/issues/2175) [#2225](https://github.com/Snipaste/feedback/issues/2225) [#2243](https://github.com/Snipaste/feedback/issues/2243) [#2281](https://github.com/Snipaste/feedback/issues/2281)
 
 
 ## v2.7.3 Beta (Windows Desktop)
