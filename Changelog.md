@@ -14,7 +14,7 @@
   * Screenshot output supports skipping auto save: `snip -o no-auto-save`
   * Clear the current image group: `empty-group`
   * Open the Image Group Manager window: `show-group-manager`
-* [Mac] Support multi-screen snipping [#2211](https://github.com/Snipaste/feedback/issues/2211)
+* [Mac] Support multi-screen snipping [#1026](https://github.com/Snipaste/feedback/issues/1026)
 * [Mac] Compatibility with login item on macOS Ventura [#2366](https://github.com/Snipaste/feedback/issues/2366)
 * [Mac] Fixed image window showing file icon instead of image content [#2147](https://github.com/Snipaste/feedback/issues/2147)
 * Upgrade to Qt 6.2.4
