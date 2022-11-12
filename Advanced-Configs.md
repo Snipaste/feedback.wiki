@@ -34,6 +34,15 @@ These are settings without user interface. Please use them with caution.
 
 **hide_tray_icon=true**
 
+    ; Enable GPU acceleration (>= v2.8)
+    ; Valid values:
+    ; -1: auto 0: disable 1: enable
+    ; Default is -1. It will check if OpenGL is fine for Snipaste.
+    ; Note: on Windows, Intel/AMD/Mesa GPUs may cause crash，
+    ; Therefore GPU acceleration would be disabled for these cards by default.
+
+**gpu_acceleration=-1**
+
     ; Set the process priority (since v1.13.3)
     ; Valid values:
     ; 0: Normal 1: Above normal 2: High 3: Realtime
