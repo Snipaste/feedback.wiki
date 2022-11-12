@@ -37,8 +37,8 @@ These are settings without user interface. Please use them with caution.
     ; Enable GPU acceleration (>= v2.8)
     ; Enabling GPU acceleration would improve the performance for drawing mosaic/Gaussian-blur/shadows.
     ; Valid values:
-    ; -1: auto 0: disable 1: enable
-    ; Default is -1. It will check if OpenGL is fine for Snipaste.
+    ; 0: disable 1: enable 2: auto
+    ; The default value is 2, which will check if OpenGL is fine for Snipaste.
     ; Note: on Windows, Intel/AMD/Mesa GPUs may cause crash，
     ; Therefore GPU acceleration would be disabled for these cards by default.
 
