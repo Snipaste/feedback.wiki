@@ -20,6 +20,7 @@
 * Upgrade to Qt 6.2.4
 * Adapt context menu style for Windows 11
 * New option: Remember last used image extension [#2238](https://github.com/Snipaste/feedback/issues/2238)
+* New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `General/gpu_acceleration`
 * Select the next image group by default for image group switch [#2354](https://github.com/Snipaste/feedback/issues/2354)
 * Improve interface for different DPIs on multi-screen [#2256](https://github.com/Snipaste/feedback/issues/2256)
 * Ask user to confirm when there are too many images to pin [#2291](https://github.com/Snipaste/feedback/issues/2291)
