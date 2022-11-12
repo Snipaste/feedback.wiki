@@ -1,5 +1,5 @@
 ## v2.8
-> 2022.11.__
+> 2022.11.15
 
 * [PRO] Support barcode and QR code decoding [#23](https://github.com/Snipaste/feedback/issues/23)
 * [PRO] Long press "Refresh screenshot" to keep refreshing the screenshot
