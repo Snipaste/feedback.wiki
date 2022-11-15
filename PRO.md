@@ -35,6 +35,8 @@ Besides:
 | Auto save | ✔️ | ✔️ |
 | Quick save | ✔️ | ✔️ |
 | Super-snip | ❌ | ✔️ |
+| Decode barcode / QR code | ❌ | ✔️ |
+| Refresh screenshot | ❌ | ✔️ |
 | Hierarchy interface element detection | ❌ | ✔️ |
 | Input region size | ❌ | ✔️ |
 | Region size unit (px/dip) | ❌ | ✔️ |
@@ -83,6 +85,7 @@ Besides:
 | Text outline with custom color/width | ❌ | ✔️ |
 | Rotatable shapes | Only Text | All shapes except for lines |
 | Re-edit | ❌ | ✔️ |
+| Free select | ❌ | ✔️ |
 | Number of pen sizes | 1 | 1-5 |
 | Draggable color buttons for reordering | ❌ | ✔️ |
 | Scroll on color button to adjust opacity | ❌ | ✔️ |
