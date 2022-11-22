@@ -1,3 +1,11 @@
+## v2.8.1
+> 2022.11.22
+
+* Pressing <kbd>Ctrl</kbd>+<kbd>A</kbd> multiple times during snipping will select the active screen or all screens  [#2392](https://github.com/Snipaste/feedback/issues/2392)
+* Fix a few issues with "Refresh screenshot"
+* Fix a crash issue
+* Other bug fixes [#2393](https://github.com/Snipaste/feedback/issues/2393)
+
 ## v2.8
 > 2022.11.15
 
