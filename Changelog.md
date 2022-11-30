@@ -1,3 +1,11 @@
+## v2.8.2
+> 2022.12.02
+
+* [PRO] Add a shortcut for "Refresh screenshot": <kbd>F5</kbd>
+* Fix rendering the captured cursor icon [#2399](https://github.com/Snipaste/feedback/issues/2399)
+* Fix crash due to loading some fonts [#2401](https://github.com/Snipaste/feedback/issues/2401)
+* Fix an issue when reading images from the clipboard
+
 ## v2.8.1
 > 2022.11.22
 
