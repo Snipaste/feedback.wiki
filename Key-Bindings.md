@@ -10,6 +10,7 @@
 | R | Set the snipping area to the same as your last successful snip |
 | , | Switch to the previous snip record |
 | . | Switch to the next snip record |
+| F5 | Refresh screenshot [PRO] |
 | Ctrl + ↑ ← ↓ → | Enlarge the snipping area by 1 pixel |
 | Shift + ↑ ← ↓ → | Shrink the snipping area by 1 pixel |
 | Ctrl + T | Paste the screenshot to the screen directly |
