@@ -1,3 +1,10 @@
+## v2.8.3
+> 2022.12.18
+
+* [PRO] New command line option: barcode-scan
+* Improve the positioning of the painting toolbar in certain situations
+* Other bug fixes [#2414](https://github.com/Snipaste/feedback/issues/2414) [#2419](https://github.com/Snipaste/feedback/issues/2419)
+
 ## v2.8.2
 > 2022.12.02
 
