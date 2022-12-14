@@ -110,6 +110,7 @@ whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snip
 <b>external COMMAND</b>                  Run an external program with arguments
                                   e.g. external notepad c:/123.txt will open c:/123.txt with Notepad
 <b>pick-color</b>                        Pick and copy a pixel value on the screen
+<b>barcode-scan</b>                      Scan the QR code / barcode on the screen and copy the result; the clipboard will be cleared if failed
 <b>paste-as-image</b>                    Try to convert the content (e.g. text) in the clipboard to an image and send Ctrl-V
                                   (Windows only)
 <b>paste-as-plain-text</b>               Convert the html text in the clipboard to plain text and send Ctrl-V
