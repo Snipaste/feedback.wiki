@@ -9,7 +9,7 @@ Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and
 #### What is a _successful snipping_
 * Save to clipboard ( ![](https://www.snipaste.com/img/copy16.svg) / <kbd>Ctrl</kbd> + <kbd>C</kbd> / <kbd>Enter</kbd> / <kbd>Double click</kbd> on the snipping area)
 * Save to file ( ![](https://www.snipaste.com/img/save16.svg) / <kbd>Ctrl</kbd> + <kbd>S</kbd>)
-* Paste to screen ( ![](https://www.snipaste.com/img/pin16.svg) / <kbd>Ctrl</kbd> + <kbd>T</kbd>)
+* Paste to screen ( ![](https://www.snipaste.com/img/pin16.svg) / <kbd>Ctrl</kbd> + <kbd>T</kbd> / <kbd>Midle click</kbd> on the snipping area)
 * Quick Save (<kbd>Shift</kbd> + ![](https://www.snipaste.com/img/save16.svg) / <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>)
 
 #### How to abort snipping
