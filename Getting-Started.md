@@ -56,6 +56,9 @@ Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and
 * <kbd>Mouse scroll</kbd>
 * <kbd>1</kbd> <kbd>2</kbd>
 
+#### Switch between line/arrow
+* <kbd>Tab</kbd>
+
 #### How to scale the text
 * Drag the corners of the text box
 
