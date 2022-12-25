@@ -1,3 +1,8 @@
+## v2.8.3 Beta2
+> 2022.12.25
+
+* [Mac] Fix login item on macOS 13 cannot be removed [#2428](https://github.com/Snipaste/feedback/issues/2428)
+
 ## v2.8.3
 > 2022.12.18
 
