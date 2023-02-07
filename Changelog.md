@@ -42,10 +42,9 @@
 * [PRO] New option: Customizable actions for Esc and Shift+Esc on image windows
 * [PRO] Image windows support virtual desktop on Windows 11 [#2233](https://github.com/Snipaste/feedback/issues/2233)
 * [PRO] "Copy as files" will get file names from user-specified file name pattern
-* [PRO] Added command line options:
+* [PRO] New [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options):
   * Whiteboard support custom colors and only displaying on active screen: `whiteboard --color black --active-screen`
   * Screenshot output supports skipping auto save: `snip -o no-auto-save`
-  * Clear the current image group: `empty-group`
   * Open the Image Group Manager window: `show-group-manager`
 * [Mac] Support multi-screen snipping [#1026](https://github.com/Snipaste/feedback/issues/1026)
 * [Mac] Compatibility with login item on macOS Ventura [#2366](https://github.com/Snipaste/feedback/issues/2366)
@@ -54,6 +53,8 @@
 * Adapt context menu style for Windows 11
 * New option: Remember last used image extension [#2238](https://github.com/Snipaste/feedback/issues/2238)
 * New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `General/gpu_acceleration`
+* New [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options):
+  * Clear the current image group: `empty-group`
 * Select the next image group by default for image group switch [#2354](https://github.com/Snipaste/feedback/issues/2354)
 * Improve interface for different DPIs on multi-screen [#2256](https://github.com/Snipaste/feedback/issues/2256)
 * Ask user to confirm when there are too many images to pin [#2291](https://github.com/Snipaste/feedback/issues/2291)
