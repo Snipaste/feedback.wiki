@@ -99,7 +99,7 @@ switch-group [GROUPNAME]          Switch to the first image group named GROUPNAM
                                   (double quote the name if it contains any space)
                                   If no group name is given, the next group will be switched to
 empty-group                       Clear the current image group
-show-group-manager                Open the Image Group Manger window
+<b>show-group-manager</b>                Open the Image Group Manger window
 no-click-through                  Turn off the mouse-through mode of image windows
 toggle-click-through              Toggle the mouse-through mode of image windows
 show-tray-menu                    Show the tray menu under the cursor
