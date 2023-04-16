@@ -111,6 +111,7 @@ whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snip
                                   e.g. external notepad c:/123.txt will open c:/123.txt with Notepad
 <b>pick-color</b>                        Pick and copy a pixel value on the screen
 <b>barcode-scan</b>                      Scan the QR code / barcode on the screen and copy the result; the clipboard will be cleared if failed
+<b>barcode-decode FILE</b>               Scan the QR code / barcode on the specified image file and copy the result; the clipboard will be cleared if failed
 <b>paste-as-image</b>                    Try to convert the content (e.g. text) in the clipboard to an image and send Ctrl-V
                                   (Windows only)
 <b>paste-as-plain-text</b>               Convert the html text in the clipboard to plain text and send Ctrl-V
@@ -120,6 +121,9 @@ whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snip
 <b>disable-hotkeys</b>                   Disable global hotkeys
 <b>enable-hotkeys</b>                    Enable global hotkeys
 <b>toggle-hotkeys</b>                    Disable/Enable global hotkeys
+<b>disable-hot-corners</b>               Disable hot corners
+<b>enable-hot-corners</b>                Enable hot corners
+<b>toggle-hot-corners</b>                Disable/Enable hot corners
 <b>clear-snip-history</b>                Clear the snip records
 <b>open-preferences</b>                  Open the Preferences Dialog
 <b>docs</b>                              Open the Help Dialog
