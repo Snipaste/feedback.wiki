@@ -136,7 +136,7 @@ whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snip
 
 Examples below can be directly filled in the `Edit command` dialog:
 
-![custom_command_edit](https://i.v2ex.co/W196abhO.png)
+![custom_command_edit](https://i.v2ex.co/GKI8L4iR.png)
 
 But if you use external invocations (e.g. Windows shortcut file, command line, scripts, etc.), you would need to prepend the path to Snipaste to each command, as noted in [Usage](#Usage).
 
