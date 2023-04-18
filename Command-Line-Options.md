@@ -142,11 +142,17 @@ But if you use external invocations (e.g. Windows shortcut file, command line, s
 
 [Silent] means the command will be executed in the background, without any user interaction.
 
-1. `snip -o clipboard` Snip and copy the screenshot once the snipping area is determined
-2. `snip --last -o clipboard` Take the screenshot of the last successful snipping area and copy it [Silent]
-3. `snip --full -o clipboard` Copy the fullscreen screenshot [Silent]
-4. `snip --shadow --active-window -o clipboard` Take the screenshot of the active window and copy it with shadow [Silent] [PRO]
-5. `snip -o d:\123.png;exec(d:\ocr.exe d:\123.png)` Snip, once the snipping area is determined, save the screen as `d:\123.png`, then execute `d:\ocr.exe d:\123.png`（please replace `d:\ocr.exe` with a path to your programs) [PRO]
-6. `snip -o "d:\temp\source.png";exec(cmd /c "d:\Tesseract-OCR\tesseract.exe"  "d:\temp\source.png" "d:\temp\ocr_res" -c preserve_interword_spaces=1 --oem 1 --psm 1 -l eng+chi_sim && notepad "d:\temp\ocr_res.txt")` Snip, once the snipping area is determined, use the local tesseract program to recognize the text and show the content with Notepad [PRO]
+1. `snip -o clipboard`
+    * Snip and copy the screenshot once the snipping area is determined
+2. `snip --last -o clipboard`
+    * Take the screenshot of the last successful snipping area and copy it [Silent]
+3. `snip --full -o clipboard`
+    * Copy the fullscreen screenshot [Silent]
+4. `snip --shadow --active-window -o clipboard`
+    * Take the screenshot of the active window and copy it with shadow [Silent] [PRO]
+5. `snip -o d:\123.png;exec(d:\ocr.exe d:\123.png)`
+    * Snip, once the snipping area is determined, save the screen as `d:\123.png`, then execute `d:\ocr.exe d:\123.png`（please replace `d:\ocr.exe` with a path to your programs) [PRO]
+6. `snip -o "d:\temp\source.png";exec(cmd /c "d:\Tesseract-OCR\tesseract.exe" "d:\temp\source.png" "d:\temp\ocr_res" -c preserve_interword_spaces=1 --oem 1 --psm 1 -l eng+chi_sim && notepad "d:\temp\ocr_res.txt")`
+    * Snip, once the snipping area is determined, use the local tesseract program to recognize the text and show the content with Notepad [PRO]
 
 <p id="bottom"/>
