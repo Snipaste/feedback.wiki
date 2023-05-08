@@ -4,7 +4,7 @@
 * [PRO] Support triggering "Copy Image to File" with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd>
 * [PRO] Optimize the display of long custom commands
 * [PRO] Support disabling/enabling hot corner by global hotkey
-* [PRO] New command line option: `barcode-decode FILE`
+* [PRO] New [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): `barcode-decode FILE`
 * Support preset screenshot area and naming [#2541](https://github.com/Snipaste/feedback/issues/2541)
 * Improve the response speed of command line calls [#2584](https://github.com/Snipaste/feedback/issues/2584)
 * To toggle the display of the auxiliary lines during snipping, the keyboard shortcut is now a single press of <kbd>Alt</kbd> instead of a long press
@@ -24,7 +24,7 @@
 ## v2.8.3
 > 2022.12.18
 
-* [PRO] New command line option: barcode-scan
+* [PRO] New [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): `barcode-scan`
 * Improve the positioning of the painting toolbar in certain situations
 * Other bug fixes [#2414](https://github.com/Snipaste/feedback/issues/2414) [#2419](https://github.com/Snipaste/feedback/issues/2419)
 
