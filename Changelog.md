@@ -1,3 +1,16 @@
+## v2.8.5
+> 2023.05.08
+
+* [PRO] Support triggering "Copy Image to File" with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd>
+* [PRO] Optimize the display of long custom commands
+* [PRO] Support disabling/enabling hot corner by global hotkey
+* [PRO] New command line option: `barcode-decode FILE`
+* Support preset screenshot area and naming [#2541](https://github.com/Snipaste/feedback/issues/2541)
+* Improve the response speed of command line calls [#2584](https://github.com/Snipaste/feedback/issues/2584)
+* To toggle the display of the auxiliary lines during snipping, the keyboard shortcut is now a single press of <kbd>Alt</kbd> instead of a long press
+* Fix wrong tray icon color on high contrast system theme
+* Other bug fixes or improvements [#2434](https://github.com/Snipaste/feedback/issues/2434) [#2548](https://github.com/Snipaste/feedback/issues/2548) [#2452](https://github.com/Snipaste/feedback/issues/2452) [#2473](https://github.com/Snipaste/feedback/issues/2473) [#2487](https://github.com/Snipaste/feedback/issues/2487) [#2498](https://github.com/Snipaste/feedback/issues/2498) [#2538](https://github.com/Snipaste/feedback/issues/2538)
+
 ## v2.8.4
 > 2023.01.09
 
