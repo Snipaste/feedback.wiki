@@ -1,7 +1,7 @@
 ## v2.8.5
 > 2023.05.08
 
-* [PRO] Support triggering "Copy Image to File" with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd>
+* [PRO] Support triggering "Copy Image to File" with <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd>
 * [PRO] Optimize the display of long custom commands
 * [PRO] Support disabling/enabling hot corner by global hotkey
 * [PRO] New [Command Line Options](https://github.com/Snipaste/feedback/wiki/Command-Line-Options): `barcode-decode FILE`
