@@ -97,6 +97,7 @@ Besides:
 | Command line options | Basic | Rich |
 | **Customization** | | |
 | Bind global hotkeys for most functions | ❌ | ✔️ |
+| Ignore global hotkeys for specified applications | ❌ | ✔️ |
 | Style customization of the magnifier | ❌ | ✔️ |
 | Hide the magnifier | ❌ | ✔️ |
 | Customize the mouse actions of tray icon | ❌ | ✔️ |
