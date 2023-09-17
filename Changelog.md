@@ -1,3 +1,18 @@
+## v2.8.6
+> 2023.09.20
+
+* [PRO] Support taking screenshots with rounded corners
+* [PRO] Support grouping for number marking
+* [PRO] New parameter `--keep_aspect_ratio` for the command line option `snip --size WIDTH HEIGHT`
+* [PRO] Support virtual desktops on Windows 11 22H2+
+* [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Misc/software_metadata`
+* Support saving images as WebP format
+* Support interface element detection for Qt 5.11+ applications
+* Add a "Toggle Arrow" button for Arrow annotation
+* Fix a security issue with the WebP format (CVE-2023-4863)
+* Other improvements and bug fixes[#2610](https://github.com/Snipaste/feedback/issues/2610) [#2640](https://github.com/Snipaste/feedback/issues/2640) [#2659](https://github.com/Snipaste/feedback/issues/2659)
+
+
 ## v2.8.5
 > 2023.05.08
 
