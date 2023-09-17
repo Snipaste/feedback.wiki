@@ -23,18 +23,19 @@ Commands in bold also requires **Snipaste PRO**.
 # Snip Options
 
 <pre>
-snip                             Start snipping
-snip --area X Y WIDTH HEIGHT     Start snipping with the snipping area's top-left corner
-                                 set to (X, Y) and size set to WIDTH x HEIGHT
-snip --size WIDTH HEIGHT         Start snipping with the snipping area's size being
-                                 WIDTH x HEIGHT and its center being the cursor position
-snip --full                      Start snipping with the snipping area set to fullscreen
-snip --last                      Start snipping with the snipping area being the same as
-                                 the last successful snipping
-snip --delay-prompt              Start delayed snipping
-snip --active-window             Start snipping with the snipping area set to the geometry of the active window
-snip --custom                    Show Custom Snip Dialog, which allows to specify the
-                                 position, size of the screenshot as well as the time to delay
+snip                               Start snipping
+snip --area X Y WIDTH HEIGHT       Start snipping with the snipping area's top-left corner
+                                   set to (X, Y) and size set to WIDTH x HEIGHT
+snip --size WIDTH HEIGHT           Start snipping with the snipping area's size being
+     [<b>--keep_aspect_ratio</b>]         WIDTH x HEIGHT and its center being the cursor position.
+                                   Use --keep_aspect_ratio to lock the aspect ratio.
+snip --full                        Start snipping with the snipping area set to fullscreen
+snip --last                        Start snipping with the snipping area being the same as
+                                   the last successful snipping
+snip --delay-prompt                Start delayed snipping
+snip --active-window               Start snipping with the snipping area set to the geometry of the active window
+snip --custom                      Show Custom Snip Dialog, which allows to specify the
+                                   position, size of the screenshot as well as the time to delay
 </pre>
 
 The above snip options can be:
