@@ -4,7 +4,7 @@
 * [PRO] Support taking screenshots with rounded corners
 * [PRO] Support grouping for number marking
 * [PRO] New parameter `--keep_aspect_ratio` for the command line option `snip --size WIDTH HEIGHT`
-* [PRO] Support virtual desktops on Windows 11 22H2+
+* [PRO] Support virtual desktops on Windows 11 22H2 and later
 * [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Misc/software_metadata`
 * Support saving images as WebP format
 * Support interface element detection for Qt 5.11+ applications
