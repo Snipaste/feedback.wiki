@@ -10,7 +10,7 @@
 * Support interface element detection for Qt 5.11+ applications
 * Add a "Toggle Arrow" button for Arrow annotation
 * Fix a security issue with the WebP format (CVE-2023-4863)
-* Other improvements and bug fixes[#2610](https://github.com/Snipaste/feedback/issues/2610) [#2640](https://github.com/Snipaste/feedback/issues/2640) [#2659](https://github.com/Snipaste/feedback/issues/2659)
+* Other improvements and bug fixes [#2610](https://github.com/Snipaste/feedback/issues/2610) [#2640](https://github.com/Snipaste/feedback/issues/2640) [#2659](https://github.com/Snipaste/feedback/issues/2659)
 
 
 ## v2.8.5
