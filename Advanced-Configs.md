@@ -158,6 +158,13 @@ These are settings without user interface. Please use them with caution.
 
 **double_tap_interval=500**
 
+    ; Whether to write Snipaste related metadata into images (>= v2.8.6)
+    ; Only the Pro version can change this setting
+    ; The default value is true
+    ; Valid values：true, false
+
+**software_metadata=true**
+
 ## [Log]
 
     ; Specify the log file name (since v1.12)
