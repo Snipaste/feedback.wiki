@@ -1,3 +1,9 @@
+## v2.8.7
+> 2023.09.23
+
+* Fix unable to take screenshots properly for some multi-monitor setup
+* Fix unable to launch in Windows 7
+
 ## v2.8.6
 > 2023.09.20
 
