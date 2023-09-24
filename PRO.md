@@ -35,6 +35,7 @@ Besides:
 | Auto save | ✔️ | ✔️ |
 | Quick save | ✔️ | ✔️ |
 | Super-snip | ❌ | ✔️ |
+| Screenshot with rounded corners | ❌ | ✔️ |
 | Decode barcode / QR code | ❌ | ✔️ |
 | Refresh screenshot | ❌ | ✔️ |
 | Hierarchy interface element detection | ❌ | ✔️ |
