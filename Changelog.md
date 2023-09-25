@@ -1,3 +1,8 @@
+## v2.8.8
+> 2023.09.25
+
+* Fix unable to take screenshots properly for some multi-monitor setup
+
 ## v2.8.7
 > 2023.09.23
 
