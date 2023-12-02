@@ -18,5 +18,5 @@
 ## Useful Links
 * Microsoft Store Order history:
   https://account.microsoft.com/billing/orders
-* You can use up to 10 devices with Microsoft Store. To manager your devices:
+* You can use up to 10 devices with Microsoft Store. To manage your devices:
   https://account.microsoft.com/devices/content
