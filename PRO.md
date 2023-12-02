@@ -2,6 +2,7 @@ Snipaste 2 PRO is now available as in-app purchase in [Microsoft Store](https://
 * Price: **$ 19.99**
   * Includes free updates of minor versions
   * There will be a discount if you wish to upgrade to the future Snipaste 3
+  * If you have purchased the redeem code, please refer to the [activation guide](https://github.com/Snipaste/feedback/wiki/Activation-Guide)
 * If you have donated before June 2018, you can get 20% off, plus your donation can be converted into double-value coupons (with no time limit) when buying products of mine. Please contact <snipaste.app@gmail.com>. 😉
 
 > NOTE: Snipaste 2.x is free for PERSONAL USE only! For business use, please buy Snipaste 2.x PRO or use Snipaste 1.x.
