@@ -59,6 +59,10 @@ Snipaste consists of three major functionalities: `Snip`, `Image Annotation` and
 #### Switch between line/arrow
 * <kbd>Tab</kbd>
 
+#### Draw line strips/a single line
+* Drawing line strips: Click the left mouse button at the starting point, then continue to click at each point where you want the line to bend or turn. 
+* Drawing a single line: Press and hold the left mouse button at the starting point, then drag the mouse to your desired endpoint.
+
 #### How to scale the text
 * Drag the corners of the text box
 
