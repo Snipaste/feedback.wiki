@@ -56,9 +56,7 @@ At the moment Snipaste is available on Windows 11 / 10 / 8 / 7 / Vista / XP and 
 
 The Linux version are under development. Please be patient.
 
-Snipaste 目前支持 Windows 11 / 10 / 8 / 7 / Vista / XP 以及 macOS 操作系统。
-
-Linux 版本 正在开发中，请耐心等待。
+Snipaste 目前支持 Windows 11 / 10 / 8 / 7 / Vista / XP 以及 macOS、Linux 操作系统。
 
 ## Contact
 
