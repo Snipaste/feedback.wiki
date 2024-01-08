@@ -1,3 +1,17 @@
+## v2.8.9 Beta (Linux)
+> 2024.01.08
+
+* Able to take screenshots in any workspace [#2816](https://github.com/Snipaste/feedback/issues/2816)
+* Fix misaligned screenshot for some multi-monitor setup [#2819](https://github.com/Snipaste/feedback/issues/2819)
+* Option to launch on system startup [#2814](https://github.com/Snipaste/feedback/issues/2814)
+* Able to move image windows off screen
+* Other bug fixes 
+
+## v2.8.8 Beta (Linux)
+> 2023.09.25
+
+* First release for Linux
+
 ## v2.8.8
 > 2023.09.25
 
