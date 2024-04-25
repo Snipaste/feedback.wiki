@@ -6,6 +6,7 @@
 * [Mac] Fix saving image as WebP [#2765](https://github.com/Snipaste/feedback/issues/2765)
 * Show the tooltip for toggling mouse click-through [#2791](https://github.com/Snipaste/feedback/issues/2791)
 * Other improvements and bug fixes [#2733](https://github.com/Snipaste/feedback/issues/2733) [#2809](https://github.com/Snipaste/feedback/issues/2809) [#2817](https://github.com/Snipaste/feedback/issues/2817) [#2850](https://github.com/Snipaste/feedback/issues/2850) [#2901](https://github.com/Snipaste/feedback/issues/2901) [#2902](https://github.com/Snipaste/feedback/issues/2902)
+* Added Lithuanian translation (Thanks to [Džiugas Januševičius](mailto:dziugas1959@hotmail.comm))
 
 ## v2.8.9 Beta (Linux)
 > 2024.01.08
