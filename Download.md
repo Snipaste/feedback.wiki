@@ -10,9 +10,9 @@
   - [32-bit](https://dl.snipaste.com/win-x86-beta-cn)
   - [XP](https://dl.snipaste.com/win-xp-cn)
 
-## macOS
-- [Snipaste (beta) for Mac](https://dl.snipaste.com/mac-beta)
+## macOS (Beta)
+- DMG: [mirror 1](https://dl.snipaste.com/mac-beta) [mirror 2](https://dl.snipaste.com/mac-beta-cn)
 - Or install via **brew cask**: `brew cask install snipaste`
 
-## Linux
-- Working on it...
+## Linux (Beta)
+- AppImage: [mirror 1](https://dl.snipaste.com/linux-beta) [mirror 2](https://dl.snipaste.com/linux-beta-cn)
