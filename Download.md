@@ -5,7 +5,7 @@
   - [64-bit](https://dl.snipaste.com/win-x64-beta)
   - [32-bit](https://dl.snipaste.com/win-x86-beta)
   - [XP](https://dl.snipaste.com/win-xp)
-- Sponsored by [Kazama Sion](https://blog.sion.moe)
+- Sponsored by Kazama Sion
   - [64-bit](https://dl.snipaste.com/win-x64-beta-cn)
   - [32-bit](https://dl.snipaste.com/win-x86-beta-cn)
   - [XP](https://dl.snipaste.com/win-xp-cn)
