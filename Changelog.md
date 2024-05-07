@@ -1,7 +1,7 @@
 ## v2.9.1
 > 2024.05.08
 
-* [PRO] Support virtual desktop on Windows 11 22H2 [#2931](https://github.com/Snipaste/feedback/issues/2931)
+* [PRO] Support virtual desktop on Windows 11 23H2 [#2931](https://github.com/Snipaste/feedback/issues/2931)
 * [PRO] New command line option `-o silent` for saving the screenshot to specified file path without pop-up notification [#2926](https://github.com/Snipaste/feedback/issues/2926)
 * Fix an issue where copying a fullscreen screenshot under certain conditions caused stuttering
 
