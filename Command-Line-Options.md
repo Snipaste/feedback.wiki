@@ -52,6 +52,8 @@ The above snip options can be:
 -o quick-save                    Save the screenshot to the Quick Save folder
 -o file-dialog                   Show the file save dialog after the screenshot
 -o printer                       Send the screenshot to the printer
+<b>-o no-auto-save</b>                  Do not trigger Auto Save
+<b>-o silent</b>                        Do not show pop-up notifications
 -o success                       Save the screenshot to nowhere, but mark it as success
                                  A successful screenshot will be recorded (and can be reviewed)
                                  and can invoke Auto Save (if you have enabled that in the Preferences)
