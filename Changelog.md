@@ -1,4 +1,18 @@
 ## v2.9.1
+> 2024.07.02
+
+* [PRO] Remember the locked aspect ratio from the last snip [#2990](https://github.com/Snipaste/feedback/issues/2990)
+* [Linux] Fix tray menu for some desktop environments [#2843](https://github.com/Snipaste/feedback/issues/2843) [#2952](https://github.com/Snipaste/feedback/issues/2952)
+* [Linux] Use freedesktop screenshot for non-KDE/Gnome desktop environments under Wayland [#2949](https://github.com/Snipaste/feedback/issues/2949)
+* [Linux] Enhance screenshot functionality for displays with portrait orientation [#2927](https://github.com/Snipaste/feedback/issues/2927)
+* Better compatability with remote desktop/virtual machine.
+* Better compatablity with MyDockFinder [#2939](https://github.com/Snipaste/feedback/issues/2939)
+* Fix window detection for fullscreen windows
+* Upgrade OpenSSL to 3.3.0 [#2946](https://github.com/Snipaste/feedback/issues/2946)
+* Other improvements and bug fixes [#2951](https://github.com/Snipaste/feedback/issues/2951) [#2988](https://github.com/Snipaste/feedback/issues/2988)
+
+
+## v2.9.1
 > 2024.05.08
 
 * [PRO] Support virtual desktop on Windows 11 23H2 [#2931](https://github.com/Snipaste/feedback/issues/2931)
