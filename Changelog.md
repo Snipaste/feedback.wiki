@@ -1,4 +1,4 @@
-## v2.9.1
+## v2.9.2
 > 2024.07.02
 
 * [PRO] Remember the locked aspect ratio from the last snip [#2990](https://github.com/Snipaste/feedback/issues/2990)
