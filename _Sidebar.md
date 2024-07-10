@@ -38,3 +38,11 @@
 * English: [[Changelog]]
 * 简体中文：[[更新日志]]
 
+**Privacy Policy**
+* English: [[Privacy Policy]]
+* 简体中文：[[隐私政策]]
+
+**EULA**
+* English: [[EULA]]
+* 简体中文：[[最终用户许可协议]]
+
