@@ -1,4 +1,3 @@
-# Snipaste Privacy Policy
 Last updated: 2024/07/10
 
 ## 1. Introduction
