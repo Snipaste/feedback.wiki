@@ -1,3 +1,5 @@
+Last updated: 2024/07/10
+
 ## 1. Acceptance of Terms
 By installing, copying, or otherwise using Snipaste ("the Software"), you agree to be bound by the terms of this End User License Agreement ("EULA"). If you do not agree to the terms of this EULA, do not install or use the Software.
 
