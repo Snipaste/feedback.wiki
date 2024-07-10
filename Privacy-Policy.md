@@ -1,20 +1,34 @@
-Snipaste does not collect any of your personal data.
+# Snipaste Privacy Policy
+Last updated: 2024/07/10
 
-All screenshots and images processed by Snipaste are kept local, under the `history` folder. It is your responsibility to keep them safe and private.
+## 1. Introduction
+Snipaste is committed to protecting your privacy. This policy outlines our practices concerning data collection, use, and protection.
 
-### About Network Access
+## 2. Data Collection
+Snipaste does not collect or store any personal data. All screenshots and images processed by Snipaste remain on your local device. It is your responsibility to manage and protect this local data.
 
-Snipaste will download images on your request (e.g. pinning a network image). Apart from this:
+## 3. Network Access
+### 3.1 Microsoft Store Versions
+The Microsoft Store version of Snipaste do not require network access for core functionality, except for downloading images at users' request.
+### 3.2 Desktop Versions (Windows/Mac/Linux)
+Desktop versions access the network only for the following purposes:
+1. User-Initiated Actions: Downloading images at your request (e.g., pinning an image from the internet).
+2. Automatic Updates: Checking for software updates.
 
-* For Windows Store versions, Snipaste does not require network access.
-* For other versions, Snipaste will connect to network only when it checks for updates. At that time, the following information will be sent for telemetry use:
-  * Snipaste's version (e.g. `Snipaste 1.10 x64`)
-  * Snipaste's UI language (e.g. `zh_cn`)
-  * OS version (e.g. `Windows NT 10.0`)
-  * CPU architecture (e.g. `x86_64`)
-  * System language (e.g. `zh_CN`)
+## 4. Telemetry Data
+During update checks, desktop versions of Snipaste transmit the following non-personal information for telemetry purposes:
+* Snipaste version (e.g., Snipaste 2.9.2 x64)
+* Snipaste UI language (e.g., zh_cn)
+* Operating System version (e.g., Windows NT 10.0)
+* CPU architecture (e.g., x86_64)
+* System language (e.g., zh_CN)
+This data helps us improve Snipaste and is not linked to any personally identifiable information.
 
-> These information helps the developer to understand what machines Snipaste is running on.
->
-> If you don't feel like it, you can turn off update checking in the preferences. Then Snipaste will never send this information to its server.
+## 5. Data Security
+While Snipaste does not collect personal data, we recommend users take appropriate measures to secure their devices and manage their local screenshots and images responsibly.
 
+## 6. Changes to This Policy
+We may update this privacy policy from time to time. We will notify users of any significant changes by posting the new policy on this page.
+
+## 7. Contact Us
+If you have any questions about this Privacy Policy, please contact us at <snipaste.app@gmail.com>.
