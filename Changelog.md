@@ -595,6 +595,7 @@
 * Improve foreground application detection for hotkey blacklist
 
 ## v2.2 Beta for Mac
+> 2019.07.02
 
 * Support dark mode
 * Support touchpad gestures for image windows
