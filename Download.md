@@ -11,8 +11,8 @@
   - [XP](https://dl.snipaste.com/win-xp-cn)
 
 ## macOS
-- DMG: [mirror 1](https://dl.snipaste.com/mac) [mirror 2](https://dl.snipaste.com/mac-beta-cn)
+- DMG: [mirror 1](https://dl.snipaste.com/mac) [mirror 2](https://dl.snipaste.com/mac-cn)
 - Or install via **brew cask**: `brew cask install snipaste`
 
 ## Linux
-- AppImage: [mirror 1](https://dl.snipaste.com/linux) [mirror 2](https://dl.snipaste.com/linux-beta-cn)
+- AppImage: [mirror 1](https://dl.snipaste.com/linux) [mirror 2](https://dl.snipaste.com/linux-cn)
