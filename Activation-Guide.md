@@ -1,3 +1,26 @@
+# Desktop Version
+
+
+1. Right click the tray icon of Snipaste and choose "Unlock PRO...":
+
+   ![desktop_unlock_0](https://i.v2ex.co/uglt4UN1.png)
+
+2. Click "Enter license" in the pop-up window:
+
+   ![desktop_unlock_1](https://i.v2ex.co/C1b9qv6X.png)
+
+3. Enter your email and license key and click "Activate":
+
+   ![desktop_unlock_2](https://i.v2ex.co/26Ej5wrd.png)
+
+4. Click "OK":
+
+   ![desktop_unlock_3](https://i.v2ex.co/0i2gqa85.png)
+
+5. Open the Preferences dialog and check if it is recognized as the Pro version:
+
+   ![desktop_unlock_4](https://i.v2ex.co/6OzJbAh1.png)
+
 # Microsoft Store Version
 
 1. Open Microsoft Store and log in to your Microsoft account. Then click on "Profile Avatar > Redeem code or gift cards":
