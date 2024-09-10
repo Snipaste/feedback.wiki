@@ -5,7 +5,7 @@
   * Please refer to the [activation guide](https://github.com/Snipaste/feedback/wiki/Activation-Guide) for the use of license key or redeem code
 * If you have donated before June 2018, you can get 20% off, plus your donation can be converted into double-value coupons (with no time limit). Please contact <snipaste.app@gmail.com>.
 
-**Snipaste PRO has two versions: the Desktop version and the Microsoft Store version.** Differences are:
+**Snipaste 2 PRO has two versions: the Desktop version and the Microsoft Store version.** Differences are:
 * The Desktop version can activate up to 3 devices (Windows/Mac/Linux platforms. (Note: offline activation is not supported yet)
 * The Microsoft Store version is bound to your Microsoft account and can be logged into on up to 10 Windows 11/10 devices
   * Manage bound devices: https://account.microsoft.com/devices/content
