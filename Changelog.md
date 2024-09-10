@@ -1,3 +1,8 @@
+## v2.10
+> 2024.09.10
+
+* **Stable version for desktop (Windows/Mac/Linux) released!** [Pro features](https://docs.snipaste.com/pro) ready for unlock!
+
 ## v2.9.2
 > 2024.07.02
 
