@@ -1,25 +1,29 @@
-Snipaste 2 PRO is now available as in-app purchase in [Microsoft Store](https://www.microsoft.com/store/apps/9P1WXPKB68KX)!
+🎉 Snipaste 2 PRO has been released!
 * Price: **$ 19.99**
   * Includes free updates of minor versions
   * There will be a discount if you wish to upgrade to the future Snipaste 3
-  * If you have purchased the redeem code, please refer to the [activation guide](https://github.com/Snipaste/feedback/wiki/Activation-Guide)
+  * Please refer to the [activation guide](https://github.com/Snipaste/feedback/wiki/Activation-Guide) for the use of license key or redeem code
 * If you have donated before June 2018, you can get 20% off, plus your donation can be converted into double-value coupons (with no time limit). Please contact <snipaste.app@gmail.com>.
 
-> NOTE: Snipaste 2.x is free for PERSONAL USE only! For business use, please buy Snipaste 2.x PRO or use Snipaste 1.x.
+**Snipaste PRO has two versions: the Desktop version and the Microsoft Store version.** Differences are:
+* The Desktop version can activate up to 3 devices (Windows/Mac/Linux platforms. (Note: offline activation is not supported yet)
+* The Microsoft Store version is bound to your Microsoft account and can be logged into on up to 10 Windows 11/10 devices
+  * Manage bound devices: https://account.microsoft.com/devices/content
 
-The desktop and Steam versions will be released in the future. The differences are:
-* The Microsoft Store version is bound to your Microsoft account. Maximum devices: 10.
-  * Manage your devices: https://account.microsoft.com/devices/content
-* **[Unreleased]** The desktop version would be cross-platform, but can only be activated on 3 devices. The license can be deactivated.
-* **[Unreleased]** The licensing strategy of the Steam version is undetermined yet.
+**Please note that these versions are independent and not interchangeable. Please choose the appropriate version that suits you best.**
 
-Please note that these versions are independent! Buying one won't activate the other versions for you. Please choose the appropriate version that fits you best.
+💡 Users who have already purchased a license for either version (Desktop/Microsoft Store) may send your purchase receipt to [snipaste.app@gmail.com](mailto:snipaste.app@gmail.com) to get a 20% discount if you wish to purchase the other version.
 
-Besides:
+📢 Snipaste 2.x is free for PERSONAL USE only! For business use, please buy Snipaste 2.x PRO or use Snipaste 1.x.
+
+Additionally:
 * Snipaste 1.x will stay at 1.16.2 and receive no more update
 * Starting from Snipaste 2.x, the free version will only receive bug fixes. All new features will only be available for the PRO version.
 
 ## Snipaste 2 Pro vs Free version
+
+ℹ️ Some of the advanced features are currently only available on Windows. We are working diligently to adapt those features to Mac and Linux platforms.
+
 | | Free | Pro |
 | -- | -- | -- |
 | **Snip** | | |
