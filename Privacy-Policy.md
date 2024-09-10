@@ -7,6 +7,7 @@ Snipaste is committed to protecting your privacy. This policy outlines our pract
 For the desktop version of Snipaste, when activating the professional license, Snipaste will collect the following information:
 1. The email address provided by the user.
 2. Characteristic information of the current device
+
 This information is used solely for generating an activation credential specific to the device and will not be used for any other purposes. Snipaste is committed to protecting user privacy and will not share this information with third parties.
 
 Beyond this, Snipaste does not collect or store any personal data. All screenshots and images processed by Snipaste remain on your local device. It is your responsibility to manage and protect this local data.
