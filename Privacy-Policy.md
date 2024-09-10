@@ -18,6 +18,7 @@ The Microsoft Store version of Snipaste do not require network access for core f
 Desktop versions access the network only for the following purposes:
 1. User-Initiated Actions: Downloading images at your request (e.g., pinning an image from the internet).
 2. Automatic Updates: Checking for software updates.
+3. When activating, refreshing, or deactivating the professional license.
 
 ## 4. Telemetry Data
 During update checks, desktop versions of Snipaste transmit the following non-personal information for telemetry purposes:
