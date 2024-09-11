@@ -1,9 +1,9 @@
 ## Windows
-- Windows Desktop (Hosted on [bitbucket.org](https://bitbucket.org))
+- Desktop (Hosted on [bitbucket.org](https://bitbucket.org))
   - [64-bit](https://dl.snipaste.com/win-x64)
   - [32-bit](https://dl.snipaste.com/win-x86)
   - [XP](https://dl.snipaste.com/win-xp)
-- Window Desktop (Sponsored by Kazama Sion)
+- Desktop (Sponsored by Kazama Sion)
   - [64-bit](https://dl.snipaste.com/win-x64-cn)
   - [32-bit](https://dl.snipaste.com/win-x86-cn)
   - [XP](https://dl.snipaste.com/win-xp-cn)
