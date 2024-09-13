@@ -32,7 +32,6 @@ snip --size WIDTH HEIGHT           Start snipping with the snipping area's size 
 snip --full                        Start snipping with the snipping area set to fullscreen
 snip --last                        Start snipping with the snipping area being the same as
                                    the last successful snipping
-snip --delay-prompt                Start delayed snipping
 snip --active-window               Start snipping with the snipping area set to the geometry of the active window
 snip --custom                      Show Custom Snip Dialog, which allows to specify the
                                    position, size of the screenshot as well as the time to delay
