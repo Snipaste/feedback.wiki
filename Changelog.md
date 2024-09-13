@@ -1,3 +1,9 @@
+## v2.10.1
+> 2024.09.13
+
+* Fix unable to launch in Windows 7 [#3055](https://github.com/Snipaste/feedback/issues/3055)
+* Fix a crash issue [#3065](https://github.com/Snipaste/feedback/issues/3065)
+
 ## v2.10
 > 2024.09.10
 
