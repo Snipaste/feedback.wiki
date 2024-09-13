@@ -1,7 +1,7 @@
 ## v2.10.1
 > 2024.09.13
 
-* Fix unable to launch in Windows 7 [#3055](https://github.com/Snipaste/feedback/issues/3055)
+* Fix unable to launch on Windows 7 [#3055](https://github.com/Snipaste/feedback/issues/3055)
 * Fix a crash issue [#3065](https://github.com/Snipaste/feedback/issues/3065)
 
 ## v2.10
@@ -63,7 +63,7 @@
 > 2023.09.23
 
 * Fix unable to take screenshots properly for some multi-monitor setup
-* Fix unable to launch in Windows 7
+* Fix unable to launch on Windows 7
 
 ## v2.8.6
 > 2023.09.20
