@@ -14,6 +14,10 @@
   * Offline activation is not currently supported
 * The Microsoft Store version is bound to your Microsoft account and can be logged into on up to 10 Windows 11/10 devices
   * Manage bound devices: https://account.microsoft.com/devices/content
+  * To restore purchase:
+    1. Ensure you're signed in with the correct Microsoft account
+    2. Open Snipaste and choose "Unlock Pro..." from its tray menu
+    3. Click the "Purchase" button again. **You will not be charged if your acount already owns Snipaste 2 Pro.**
 
 **Please note that these versions are independent and not interchangeable. Please choose the appropriate version that suits you best.**
 
