@@ -12,7 +12,7 @@
 
 ## macOS
 - DMG: [mirror 1](https://dl.snipaste.com/mac) [mirror 2](https://dl.snipaste.com/mac-cn)
-- Or install via **brew cask**: `brew cask install snipaste`
+- Or install via **brew**: `brew install snipaste --cask`
 
 ## Linux
 - AppImage: [mirror 1](https://dl.snipaste.com/linux) [mirror 2](https://dl.snipaste.com/linux-cn)
