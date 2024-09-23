@@ -3,7 +3,7 @@
 
 * [Mac] Fix super-snip related issues
 * [Linux] Support super-snip [#3054](https://github.com/Snipaste/feedback/issues/3054)
-* [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Snip/animated_region_transition`
+* [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Snip/animated_region_transition` [#3057](https://github.com/Snipaste/feedback/issues/3057)
 * Other improvements and bug fixes [#3069](https://github.com/Snipaste/feedback/issues/3069)
 
 ## v2.10.1
