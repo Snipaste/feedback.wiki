@@ -81,6 +81,13 @@ These are settings without user interface. Please use them with caution.
 
 **crashes=a.exe, b.exe**
 
+    ; When detecting windows/interface elements, whether to use transition animations
+    ; The default value is false
+    ; Valid values: true, false
+
+**animated_region_transition=false"
+
+
 ## [Paste]
 
     ; Force line wrap when converting HTML to image (since v1.13.2)
@@ -96,6 +103,7 @@ These are settings without user interface. Please use them with caution.
 
     ; Disable frame resizing for image windows (since v2.3)
     ; The default value is false
+    ; Valid values: true, false
 
 **disable_frame_resize=true**
 
