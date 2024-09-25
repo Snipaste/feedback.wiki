@@ -42,7 +42,7 @@ These are settings without user interface. Please use them with caution.
     ; Note: on Windows, Intel/AMD/Mesa GPUs may cause crash，
     ; Therefore GPU acceleration would be disabled for these cards by default.
 
-**gpu_acceleration=-1**
+**gpu_acceleration=0**
 
     ; Set the process priority (since v1.13.3)
     ; Valid values:
