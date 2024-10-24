@@ -21,3 +21,6 @@
 5. Open the Preferences dialog and check if it is recognized as the Pro version:
 
    ![desktop_unlock_4](https://i.v2ex.co/6OzJbAh1.png)
+
+## Other Notes
+* To deactivate your current device: "Preferences" - "About" - "Activation Info" - "Deactivate"
