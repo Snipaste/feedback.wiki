@@ -6,7 +6,7 @@
 
    ![ms_store_redeem_popup](https://i.v2ex.co/NxpLZp27.png)
 
-   > If your code looks like 'XXXX-XXXX-XXXX-XXXX-XXXXXX', it belongs to a license key for the Desktop version. Please refer to [Activation Guide - Desktop](https://github.com/Snipaste/feedback/wiki/Activation-Guide-%E2%80%90-Desktop).
+   > If your code looks like 'XXXX-XXXX-XXXX-XXXX-XXXXXX', it should be a license key for the Desktop version. Please refer to [Activation Guide - Desktop](https://github.com/Snipaste/feedback/wiki/Activation-Guide-%E2%80%90-Desktop).
 
 3. Restart the Microsoft Store version of Snipaste.
 4. Open the Preferences dialog and check if it is recognized as the Pro version:
