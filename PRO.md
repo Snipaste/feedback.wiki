@@ -19,7 +19,7 @@
     2. Open Snipaste and choose "Unlock Pro..." from its tray menu
     3. Click the "Purchase" button again. You will not be charged if your acount already owns Snipaste 2 Pro.
 
-**Please note that these versions are independent and not interchangeable. Please choose the appropriate version that suits you best.**
+**Please note that the two versions are independent and not interchangeable. Please choose the appropriate version that suits you best.**
 
 💡 Users who have already purchased a license for either version (Desktop/Microsoft Store) may send your purchase receipt to [snipaste.app@gmail.com](mailto:snipaste.app@gmail.com) to get a 20% discount if you wish to purchase the other version.
 
