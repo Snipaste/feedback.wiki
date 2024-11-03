@@ -9,7 +9,6 @@
 * The Desktop version (<a href="https://www.snipaste.com/#apsdai-snipaste2desktoppro" target="_blank">🛒Buy now</a>) can activate up to 3 devices (Windows/Mac/Linux platforms
   * Users can deactivate the current device at any time
   * Different users on the same operating system may require separate activations, but will be counted as the same device
-  * Reinstalling the operating system does not require deactivation, still considered the same device
   * If some device has not been online for more than half a month, it will be automatically deactivated
   * Offline activation is not currently supported
 * The Microsoft Store version (<a href="https://www.snipaste.com/#apsdai-snipaste2pro" target="_blank">🛒Buy nowy</a>) is bound to your Microsoft account and can be logged into on up to 10 Windows 11/10 devices
