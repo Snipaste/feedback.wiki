@@ -29,7 +29,7 @@ These are settings without user interface. Please use them with caution.
 
     ; Hide the tray icon (since v1.8)
     ; After hidden, if you want to open the Preferences Dialog,
-    ; just press Ctrl + Shift + P (Windows) / Cmd + , (macOS) on the image window
+    ; press Ctrl + Shift + P (Windows/Linux) / Cmd + , (macOS) on any of the image windows
     ; Valid vaules: true, false
 
 **hide_tray_icon=true**
@@ -85,7 +85,7 @@ These are settings without user interface. Please use them with caution.
     ; The default value is false
     ; Valid values: true, false
 
-**animated_region_transition=false"
+**animated_region_transition=false**
 
 
 ## [Paste]
