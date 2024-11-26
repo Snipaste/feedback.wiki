@@ -34,7 +34,7 @@ These are settings without user interface. Please use them with caution.
 
 **hide_tray_icon=true**
 
-    ; Enable GPU acceleration (>= v2.8)
+    ; Enable GPU acceleration (since v2.8)
     ; Enabling GPU acceleration would improve the performance for drawing mosaic/Gaussian-blur/shadows.
     ; Valid values:
     ; 0: disable 1: enable 2: auto
@@ -107,7 +107,7 @@ These are settings without user interface. Please use them with caution.
 
 **disable_frame_resize=true**
 
-    ; When doing multi-selection of image windows, whether to automatically select the active image window (>= v2.4.1)
+    ; When doing multi-selection of image windows, whether to automatically select the active image window (since v2.4.1)
     ; The default value is false
 
 **include_active_window_for_multiselection=true**
@@ -124,7 +124,7 @@ These are settings without user interface. Please use them with caution.
 
 **exchange_wasd_and_arrow_keys=true**
 
-    ; Allow simple hotkeys to be used as global hotkeys (>= v2.2.4)
+    ; Allow simple hotkeys to be used as global hotkeys (since v2.2.4)
     ; Simple hotkeys include:
     ; single letter keys, number keys, punctuation keys, arrow keys and keys like Esc, Enter, etc.
     ; and also Shift + letter keys, number keys, punctuation keys
@@ -135,15 +135,24 @@ These are settings without user interface. Please use them with caution.
 
 ## [Annotate]
 
-    ; Automatically select the annotation after creating it (>= v2.2)
+    ; Automatically select the annotation after creating it (since v2.2)
     ; The default value is 
     ; Valid vaules：true, false
 
 **auto_select_on_creation=true**
 
+## [Interface]
+
+    ; Hide the popup menu of "Output Options" on the annotation toolbar (since v2.10.3)
+    ; Only the Pro version can change this setting
+    ; The default value is false
+    ; Valid vaules：true, false
+
+**hide_output_options=false**
+
 ## [Output]
 
-    ; When saving an image, examine if it has any translucent pixels. If no, remove its alpha channel to reduce the file size (>= v2.2)
+    ; When saving an image, examine if it has any translucent pixels. If no, remove its alpha channel to reduce the file size (since v2.2)
     ; The default value is true
     ; Valid vaules：true, false
 
@@ -161,12 +170,12 @@ These are settings without user interface. Please use them with caution.
 
 **auto_download_max_image_size_mb=20**
 
-    ; Specify the time interval threshold for key double-tap, in ms (>= v2.3)
+    ; Specify the time interval threshold for key double-tap, in ms (since v2.3)
     ; The default value is 400
 
 **double_tap_interval=500**
 
-    ; Whether to write Snipaste related metadata into images (>= v2.8.6)
+    ; Whether to write Snipaste related metadata into images (since v2.8.6)
     ; Only the Pro version can change this setting
     ; The default value is true
     ; Valid values：true, false
