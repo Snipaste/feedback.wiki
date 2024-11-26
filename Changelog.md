@@ -1,5 +1,5 @@
 ## v2.10.3
-> 2024.11.27
+> 2024.11.28
 
 * Add offline activation support for Pro licenses
 * [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Interface/hide_output_options`
