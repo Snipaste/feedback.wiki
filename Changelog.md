@@ -7,6 +7,7 @@
 * [Mac] Fix various issues with super-snip functionality
 * [Linux] Fix configuration file not being persistent on Wayland sessions [#2979](https://github.com/Snipaste/feedback/issues/2979)
 * [Linux] Support dark mode
+* [Linux] Support qt6ct [#3061](https://github.com/Snipaste/feedback/issues/3061)
 * Other improvements and bug fixes [#3070](https://github.com/Snipaste/feedback/issues/3070) [#3131](https://github.com/Snipaste/feedback/issues/3131) [#3142](https://github.com/Snipaste/feedback/issues/3142)
 
 ## v2.10.2
