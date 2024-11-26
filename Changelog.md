@@ -1,3 +1,14 @@
+## v2.10.3
+> 2024.11.27
+
+* Add offline activation support for Pro licenses
+* [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Interface/hide_output_options`
+* [Win] Fix Share Panel window not staying on top
+* [Mac] Fix various issues with super-snip functionality
+* [Linux] Fix configuration file not being persistent on Wayland sessions [#2979](https://github.com/Snipaste/feedback/issues/2979)
+* [Linux] Support dark mode
+* Other improvements and bug fixes [#3070](https://github.com/Snipaste/feedback/issues/3070) [#3131](https://github.com/Snipaste/feedback/issues/3131) [#3142](https://github.com/Snipaste/feedback/issues/3142)
+
 ## v2.10.2
 > 2024.09.23
 
