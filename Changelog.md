@@ -2,7 +2,7 @@
 > 2024.11.28
 
 * Add offline activation support for Pro licenses
-* [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Interface/hide_output_options`
+* [PRO] New [Advanced Config](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Interface/hide_output_options`
 * [Win] Fix Share Panel window not staying on top
 * [Mac] Fix various issues with super-snip functionality
 * [Linux] Fix configuration file not being persistent on Wayland sessions [#2979](https://github.com/Snipaste/feedback/issues/2979)
@@ -15,7 +15,7 @@
 
 * [Mac] Fix super-snip related issues
 * [Linux] Support super-snip [#3054](https://github.com/Snipaste/feedback/issues/3054)
-* [PRO] New [Advanced Configs](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Snip/animated_region_transition` [#3057](https://github.com/Snipaste/feedback/issues/3057)
+* [PRO] New [Advanced Config](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Snip/animated_region_transition` [#3057](https://github.com/Snipaste/feedback/issues/3057)
 * Other improvements and bug fixes [#3069](https://github.com/Snipaste/feedback/issues/3069)
 
 ## v2.10.1
