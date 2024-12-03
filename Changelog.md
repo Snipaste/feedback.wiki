@@ -1,7 +1,7 @@
 ## v2.10.3
 > 2024.11.28
 
-* Add offline activation support for Pro licenses
+* Add offline activation support for Pro licenses (Desktop)
 * [PRO] New [Advanced Config](https://github.com/Snipaste/feedback/wiki/Advanced-Configs): `Interface/hide_output_options`
 * [Win] Fix Share Panel window not staying on top
 * [Mac] Fix various issues with super-snip functionality
