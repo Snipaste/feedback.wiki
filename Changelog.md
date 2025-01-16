@@ -12,7 +12,7 @@
 * Fixed screen flicker issue when taking screenshots on some Linux environments [#3158](https://github.com/Snipaste/feedback/issues/3158)
 * Fixed magnifier not refreshing in certain situations [#3145](https://github.com/Snipaste/feedback/issues/3145)
 * Fixed toolbar not showing in certain situations
-* Improved compatibility with dictonary apps
+* Improved compatibility with dictionary apps
 * Upgrade OpenSSL to 3.4.0 [#3190](https://github.com/Snipaste/feedback/issues/3190)
 * Other improvements and bug fixes [#3153](https://github.com/Snipaste/feedback/issues/3153) [#3155](https://github.com/Snipaste/feedback/issues/3155)
 
