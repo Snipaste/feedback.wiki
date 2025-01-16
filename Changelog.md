@@ -1,3 +1,22 @@
+## v2.10.4
+> 2025.01.17
+
+* [PRO] Color picker can now display HSV and other color values
+* [PRO] Support binding keyboard shortcuts to custom output commands
+* New option: never show auxiliary lines
+* Cleaner interface in whiteboard mode
+* Write relevant metadata to screenshots for iCloud categorization
+* When screen settings changes cause some pinned images to become invisible:
+  * No longer automatically move off-screen pins back into view, to preserve layout when screen settings are restored
+  * Added "Restore Off-screen Pins" option to tray icon menu for manual recovery
+* Fixed screen flicker issue when taking screenshots on some Linux environments [#3158](https://github.com/Snipaste/feedback/issues/3158)
+* Fixed magnifier not refreshing in certain situations [#3145](https://github.com/Snipaste/feedback/issues/3145)
+* Fixed toolbar not showing in certain situations
+* Improved compatibility with dictonary apps
+* Upgrade OpenSSL to 3.4.0 [#3190](https://github.com/Snipaste/feedback/issues/3190)
+* Other improvements and bug fixes [#3153](https://github.com/Snipaste/feedback/issues/3153) [#3155](https://github.com/Snipaste/feedback/issues/3155)
+
+
 ## v2.10.3
 > 2024.11.28
 
