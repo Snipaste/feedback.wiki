@@ -8,7 +8,7 @@
 * Write relevant metadata to screenshots for iCloud categorization
 * When screen settings changes cause some pinned images to become invisible:
   * No longer automatically move off-screen pins back into view, to preserve layout when screen settings are restored
-  * Added "Restore Off-screen Pins" option to tray icon menu for manual recovery
+  * Added "Restore off-screen images" option to tray icon menu for manual recovery
 * Fixed screen flicker issue when taking screenshots on some Linux environments [#3158](https://github.com/Snipaste/feedback/issues/3158)
 * Fixed magnifier not refreshing in certain situations [#3145](https://github.com/Snipaste/feedback/issues/3145)
 * Fixed toolbar not showing in certain situations
