@@ -1,3 +1,8 @@
+## v2.10.5
+> 2025.01.24
+
+* Fix the option `Ignore simulated "Copy" commands from other programs` and enable it by default [#3195](https://github.com/Snipaste/feedback/issues/3195)
+
 ## v2.10.4
 > 2025.01.17
 
