@@ -22,6 +22,10 @@
 
    ![desktop_unlock_4](https://i.v2ex.co/6OzJbAh1.png)
 
+   If it remains as the free version, it's because Snipaste is unable to store the license file:
+   * On Windows, if Snipaste is installed in `C:\Program Files` or `C:\Program Files (x86)`, administrator privileges are typically required to write files. Please move Snipaste to another directory, such as `D:\Snipaste`.
+   * On macOS/Linux, please check the permissions of the `~/.snipaste` directory.
+
 ## Other Notes
 * To deactivate your current device: "Preferences" - "About" - "Activation Info" - "Deactivate"
 * To activate without network: "Unlock PRO..." - "Enter License" - "Offline Activation" - fill in your offline activation code
