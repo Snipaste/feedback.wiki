@@ -3,7 +3,6 @@
   * Includes free updates of minor versions
   * There will be a discount if you wish to upgrade to the future Snipaste 3
   * Please refer to the [activation guide](https://github.com/Snipaste/feedback/wiki/Activation-Guide) for the use of license key or redeem code
-* If you have donated before June 2018, you can get 20% off, plus your donation can be converted into double-value coupons (with no time limit). Please contact <snipaste.app@gmail.com>.
 
 **Snipaste 2 PRO has two versions: the Desktop version and the Microsoft Store version.** Differences are:
 * The Desktop version (<a href="https://www.snipaste.com/#apsdai-snipaste2desktoppro" target="_blank">🛒Buy now</a>) can activate up to **3 devices (Windows/Mac/Linux**)
@@ -27,6 +26,7 @@
 Additionally:
 * Snipaste 1.x will stay at 1.16.2 and receive no more update
 * Starting from Snipaste 2.x, the free version will only receive bug fixes. All new features will only be available for the PRO version.
+* If you have donated before June 2018, you can get 20% off, plus your donation can be converted into double-value coupons (with no time limit). Please contact <snipaste.app@gmail.com>.
 
 ## Snipaste 2 Pro vs Free version
 
