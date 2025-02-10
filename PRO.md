@@ -118,7 +118,7 @@ Additionally:
 | Restrictions on use | Personal use only | No limitations |
 | License Term | | Permanent<br/> (not including new major version upgrades) |
 | Minor version updates | Bug fixes only | Include new features |
-| License Price | Free | 19.99 USD (Buy now: <a href="https://www.snipaste.com/#apsdai-snipaste2desktoppro" target="_blank">Pro for Desktop</a> \| <a href="https://www.snipaste.com/#apsdai-snipaste2pro" target="_blank">Pro for Microsoft Store</a>) |
+| License Price | Free | 19.99 USD<br/> (Buy now: <a href="https://www.snipaste.com/#apsdai-snipaste2desktoppro" target="_blank">Pro for Desktop</a> \| <a href="https://www.snipaste.com/#apsdai-snipaste2pro" target="_blank">Pro for Microsoft Store</a>) |
 
 ## Snipaste 2 Pro Features
 
