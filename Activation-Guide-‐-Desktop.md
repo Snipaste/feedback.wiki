@@ -28,4 +28,5 @@
 
 ## Other Notes
 * To deactivate your current device: "Preferences" - "About" - "Activation Info" - "Deactivate"
+* Reinstalling your OS might alter your device code. Remember to deactivate prior to any system reinstallation.
 * To activate without network: "Unlock PRO..." - "Enter License" - "Offline Activation" - fill in your offline activation code
