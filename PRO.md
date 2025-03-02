@@ -15,7 +15,7 @@
   * Manage bound devices: https://account.microsoft.com/devices/content
   * To restore purchase:
     1. Ensure you're signed in Microsoft Store with the correct Microsoft account
-    2. Open Snipaste and choose "Unlock Pro..." from its tray menu
+    2. Launch Snipaste and choose "Unlock Pro..." from its tray menu
     3. Click the "Purchase" button again. You will not be charged if your acount already owns Snipaste 2 Pro.
 
 **Please note that the two versions are independent and not interchangeable. Please choose the appropriate version that suits you best.**
