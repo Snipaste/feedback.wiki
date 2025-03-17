@@ -88,3 +88,6 @@
 
 ### The screenshot is blurry
 * Connecting/disconnecting a monitor while Snipaste is running may cause the screenshot to be blurry. Restarting Snipaste will solve this case.
+
+### UI elements in the web browser cannot be automatically detected when snipping
+* UI element detection is turned off by default. If needed, please go to `Preferences` - `Snip` - `Behavior` and check Auto detect UI elements`, then grant the necessary accessibility permissions.
