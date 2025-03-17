@@ -49,6 +49,8 @@
   * If you find it ineffective in Firefox, please:
     * open `about:preferences#privacy`, uncheck `Prevent accessibility services from accessing your browser`. Or,
     * open `about:config`, ensure the value of `accessibility.force_disabled` is set to 0.
+* On macOS, UI element detection is turned off by default. If needed, please go to `Preferences` - `Snip` - `Behavior` and check Auto detect UI elements`, then grant the necessary accessibility permissions.
+* On Linux, we do not currently support UI element detection.
 
 ### The code has syntax highlight in the code editor, but after pasted by Snipaste, the syntax highlight is lost in the image window
 * It is because the code you copied is pure text and not in HTML format.
