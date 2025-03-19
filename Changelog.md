@@ -3,7 +3,7 @@
 
 * [Mac] New option: color space used for the color picker, with sRGB as the default [#2002](https://github.com/Snipaste/feedback/issues/2002)
 * [Mac] Fixed color discrepancy issues when saving files in PNG/WebP formats
-* Improved QR code recognition on dark backgrounds [#3233](https://github.com/Snipaste/feedback/issues/3233)
+* [PRO] Improved QR code recognition on dark backgrounds [#3233](https://github.com/Snipaste/feedback/issues/3233)
 * Upgrade OpenSSL to 3.4.1
 * Other improvements and bug fixes [#3195](https://github.com/Snipaste/feedback/issues/3195) [#3221](https://github.com/Snipaste/feedback/issues/3221) [#3251](https://github.com/Snipaste/feedback/issues/3251)
 
