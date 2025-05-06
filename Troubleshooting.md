@@ -11,9 +11,6 @@
 ### "Not a valid 32-bit application" when running on Windows XP 32-bit
 * Please [download](https://www.snipaste.com/download.html) the pack for XP.
 
-### "Network Error: 99" when checking for updates
-* It's usually due to lack of libeay32.dll and ssleay32.dll in the Snipaste directory. Please download the full pack and unzip it completely.
-
 ### After restarting Snipaste, the settings are automatically reset to the defaults
 * Reason: Snipaste cannot write into `config.ini` under the same folder as Snipaste.exe
 * The solution is thus straightforward: make `config.ini` writable.
