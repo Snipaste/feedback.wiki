@@ -23,10 +23,11 @@
 * Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
 
 ### Sometimes the global hotkeys have no response
-* If Snipaste is not run as admin, while the current active window is run as admin, the hotkeys will be ineffective.
-* Solutions:
-  * Click on the taskbar or any other non-admin window BEFORE you press the hotkey.
-  * Or, run Snipaste as admin too.
+* This is a Windows permission issue. If Snipaste is not running with administrator privileges, but the current window is running as administrator, then the shortcuts will not work.
+* Solutions (choose one):
+  * Click on the taskbar or another window that's not running as administrator, then press the shortcut.
+  * Run Snipaste as administrator.
+  * Check the permission levels of other programs, e.g. if Chrome is running as administrator, please restart Chrome without administrator privileges.
 
 ### "Run on system startup" fails
 * Windows desktop version:
