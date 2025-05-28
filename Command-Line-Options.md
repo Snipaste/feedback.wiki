@@ -33,6 +33,7 @@ snip --full                        Start snipping with the snipping area set to 
 snip --last                        Start snipping with the snipping area being the same as
                                    the last successful snipping
 snip --active-window               Start snipping with the snipping area set to the geometry of the active window
+snip --active-screen               Start snipping with the snipping area set to the geometry of the active screen
 snip --custom                      Show Custom Snip Dialog, which allows to specify the
                                    position, size of the screenshot as well as the time to delay
 </pre>
