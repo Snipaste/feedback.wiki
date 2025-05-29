@@ -1,5 +1,5 @@
 ## v2.10.7
-> 2025.05.30
+> 2025.05.31
 
 * New command line option: `snip --active-screen`
 * Show confirmation dialog when closing multiple image windows [#3303](https://github.com/Snipaste/feedback/issues/3303)
