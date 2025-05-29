@@ -3,7 +3,7 @@
 
 * New command line option: `snip --active-screen`
 * Show confirmation dialog when closing multiple image windows [#3303](https://github.com/Snipaste/feedback/issues/3303)
-* Other improvements and bug fixes [#3209](https://github.com/Snipaste/feedback/issues/3209) [#3304](https://github.com/Snipaste/feedback/issues/3304) [#3306](https://github.com/Snipaste/feedback/issues/3306) [#3309](https://github.com/Snipaste/feedback/issues/3309) [#3332](https://github.com/Snipaste/feedback/issues/3332)
+* Other improvements and bug fixes [#3209](https://github.com/Snipaste/feedback/issues/3209) [#3304](https://github.com/Snipaste/feedback/issues/3304) [#3306](https://github.com/Snipaste/feedback/issues/3306) [#3309](https://github.com/Snipaste/feedback/issues/3309) [#3328](https://github.com/Snipaste/feedback/issues/3328) [#3332](https://github.com/Snipaste/feedback/issues/3332)
 
 ## v2.10.6
 > 2025.03.19
