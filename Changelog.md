@@ -1,3 +1,8 @@
+## v2.10.8
+> 2025.06.03
+
+* Fix incorrect bubble notifications [#3356](https://github.com/Snipaste/feedback/issues/3356)
+
 ## v2.10.7
 > 2025.05.31
 
