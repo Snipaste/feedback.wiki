@@ -11,12 +11,14 @@
   * If some device has not been online for more than half a month, it will be automatically deactivated.
   * On macOS/Linux systems, different login users need to activate separately, but they will only occupy one device quota.
   * Offline activation available: https://www.snipaste.com/licenses.html
+  * If you are not satisfied with the PRO features, you may apply for a refund via email within 7 days of purchase after deactivating all devices.
 * The Microsoft Store version (<a href="https://www.snipaste.com/#apsdai-snipaste2pro" target="_blank">🛒Buy nowy</a>) is bound to your Microsoft account and can be logged into on up to **10 Windows 11/10 devices**
   * Manage bound devices: https://account.microsoft.com/devices/content
   * To restore purchase:
     1. Ensure you're signed in Microsoft Store with the correct Microsoft account
     2. Launch Snipaste and choose "Unlock Pro..." from its tray menu
     3. Click the "Purchase" button again. You will not be charged if your acount already owns Snipaste 2 Pro.
+  * Redemption codes are non-refundable once used.
 
 **Please note that the two versions are independent and not interchangeable. Please choose the appropriate version that suits you best.**
 
