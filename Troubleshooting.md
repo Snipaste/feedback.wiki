@@ -20,7 +20,9 @@
 
 ### Unable to set the hotkey to some key combinations (e.g. keys with <kbd>Win</kbd>)
 * Some of the key combinations with <kbd>Win</kbd> are occupied by the system.
-* Similarly, keys occupied by other programs cannot be used by Snipaste. Please unset the hotkeys in other programs.
+* Similarly, hotkeys that are already occupied by other programs cannot be used by Snipaste. Please disable them in other software first:
+  * OneDrive may occupy <kbd>PrintScreen</kbd>, please uncheck: OneDrive Settings - "Save screenshots I capture to OneDrive"
+  * System screenshot also occupies <kbd>PrintScreen</kbd>, please uncheck: System Settings - Accessibility - Keyboard - "Use the Print screen key to open screen capture"
 
 ### Sometimes the global hotkeys have no response
 * This is a Windows permission issue. If Snipaste is not running with administrator privileges, but the current window is running as administrator, then the shortcuts will not work.
