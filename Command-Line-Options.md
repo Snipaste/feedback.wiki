@@ -11,7 +11,7 @@ Commands in bold also requires **Snipaste PRO**.
 > The online version of this document may be ahead of the software version you are using. Please refer to the software's built-in document.
 
 # Usage
-    snipaste.exe [OPTION]
+    snipaste [OPTION]
 
 > For example：
 >
@@ -19,6 +19,7 @@ Commands in bold also requires **Snipaste PRO**.
 > * For Windows desktop version：`X:/path/to/your/Snipaste.exe snip --full -o clipboard`
 > * For Windows Store version：`Snipaste snip --full -o clipboard`
 > * For macOS version：`/Applications/Snipaste.app/Contents/MacOS/Snipaste snip --full -o clipboard`
+> * For Linux version: `/path/to/your/Snipaste.AppImage snip --full -o clipboard`
 
 # Snip Options
 
