@@ -16,9 +16,9 @@ Commands in bold also requires **Snipaste PRO**.
 > For example：
 >
 > Capture fullscreen and copy it to clipboard:
-> * For Windows desktop version：`X:/path/to/your/Snipaste.exe snip --full -o clipboard`
-> * For Windows Store version：`Snipaste snip --full -o clipboard`
-> * For macOS version：`/Applications/Snipaste.app/Contents/MacOS/Snipaste snip --full -o clipboard`
+> * For Windows desktop version: `X:/path/to/your/Snipaste.exe snip --full -o clipboard`
+> * For Windows Store version: `Snipaste snip --full -o clipboard`
+> * For macOS version: `/Applications/Snipaste.app/Contents/MacOS/Snipaste snip --full -o clipboard`
 > * For Linux version: `/path/to/your/Snipaste.AppImage snip --full -o clipboard`
 
 # Snip Options
