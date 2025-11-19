@@ -1,3 +1,20 @@
+## v2.11
+> 2025.11.__
+
+* [PRO] Support text extraction (OCR)
+* [PRO] Add option `--hold` for snipping, enabling annotation before saving when snipping with specified output
+* [PRO] Add option `--block [SECONDS]`, so that command execution waits until screenshot capture completes
+* [PRO] Configurable selection thumbnail shortcut
+* [PRO] Allow large corner radius when taking screenshots
+* Support HDR color correction [#1112](https://github.com/Snipaste/feedback/issues/1112)
+* More reliable handling of monitor connect/disconnect events
+* Improve UI element detection for Windows 11
+* Add confirmation prompt before closing or destroying multiple image windows
+* Fix magnifier not updating in specific scenarios
+* [Mac/Linux] Fix context menu display when right-clicking inactive image windows
+* [Linux] Resolved clipboard compatibility issues with KDE Plasma 6.5 [#3528](https://github.com/Snipaste/feedback/issues/3528)
+* Other improvements and bug fixes [#3414](https://github.com/Snipaste/feedback/issues/3414) [#3435](https://github.com/Snipaste/feedback/issues/3435) [#3441](https://github.com/Snipaste/feedback/issues/3441) [#3296](https://github.com/Snipaste/feedback/issues/3296) [#3507](https://github.com/Snipaste/feedback/issues/3507)
+
 ## v2.10.8
 > 2025.06.03
 
