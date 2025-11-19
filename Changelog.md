@@ -1,7 +1,7 @@
 ## v2.11
 > 2025.11.__
 
-* [PRO] Support text extraction (OCR)
+* [PRO] Support text extraction (OCR) [#188](https://github.com/Snipaste/feedback/issues/188)
 * [PRO] New command line option: `--hold`, enabling annotation before saving when snipping with specified output
 * [PRO] New command line option: `--block [SECONDS]`, so that command execution waits until screenshot capture completes
 * [PRO] Configurable selection thumbnail shortcut
