@@ -2,8 +2,8 @@
 > 2025.11.__
 
 * [PRO] Support text extraction (OCR)
-* [PRO] Add option `--hold` for snipping, enabling annotation before saving when snipping with specified output
-* [PRO] Add option `--block [SECONDS]`, so that command execution waits until screenshot capture completes
+* [PRO] New command line option: `--hold`, enabling annotation before saving when snipping with specified output
+* [PRO] New command line option: `--block [SECONDS]`, so that command execution waits until screenshot capture completes
 * [PRO] Configurable selection thumbnail shortcut
 * [PRO] Allow large corner radius when taking screenshots
 * Support HDR color correction [#1112](https://github.com/Snipaste/feedback/issues/1112)
