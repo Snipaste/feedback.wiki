@@ -14,7 +14,7 @@
 * Fix magnifier not updating in specific scenarios
 * [Mac/Linux] Fix context menu display when right-clicking inactive image windows
 * [Linux] Resolved clipboard compatibility issues with KDE Plasma 6.5 [#3528](https://github.com/Snipaste/feedback/issues/3528)
-* Other improvements and bug fixes [#3296](https://github.com/Snipaste/feedback/issues/3296) [#3414](https://github.com/Snipaste/feedback/issues/3414) [#3435](https://github.com/Snipaste/feedback/issues/3435) [#3441](https://github.com/Snipaste/feedback/issues/3441) [#3507](https://github.com/Snipaste/feedback/issues/3507)
+* Other improvements and bug fixes [#3296](https://github.com/Snipaste/feedback/issues/3296) [#3414](https://github.com/Snipaste/feedback/issues/3414) [#3435](https://github.com/Snipaste/feedback/issues/3435) [#3441](https://github.com/Snipaste/feedback/issues/3441) [#3507](https://github.com/Snipaste/feedback/issues/3507) [#3535](https://github.com/Snipaste/feedback/issues/3535)
 
 ## v2.10.8
 > 2025.06.03
