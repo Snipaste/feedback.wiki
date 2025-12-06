@@ -1,14 +1,15 @@
+> The online version of this document may be ahead of the software version you are using. Please refer to the built-in documentation within the software.
+
 Command line options can be used to call some of the functions of Snipaste.
 
 However, except for commands marked with a `*` (e.g. `--config`), the commands will only be effective if Snipaste is already running in the background.
 
 In other words, if Snipaste is not running, those options will be ignored.
 
-**Snipaste PRO** allows you to bind any command to a global hotkey!
-
-Commands in bold also requires **Snipaste PRO**.
-
-> The online version of this document may be ahead of the software version you are using. Please refer to the built-in documentation within the software.
+> [!NOTE]
+> **Snipaste PRO** allows you to bind any command to a global hotkey!
+> 
+> Commands in bold also requires **Snipaste PRO**.
 
 # Usage
     snipaste [OPTION]
