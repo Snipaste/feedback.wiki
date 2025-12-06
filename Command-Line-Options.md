@@ -8,7 +8,7 @@ In other words, if Snipaste is not running, those options will be ignored.
 
 Commands in bold also requires **Snipaste PRO**.
 
-> The online version of this document may be ahead of the software version you are using. Please refer to the software's built-in document.
+> The online version of this document may be ahead of the software version you are using. Please refer to the built-in documentation within the software.
 
 # Usage
     snipaste [OPTION]
@@ -48,6 +48,7 @@ The above snip options can be:
 <pre>
 -o pin                           Pin the screenshot to the screen
 -o clipboard                     Copy the screenshot
+<b>-o ocr_clipboard</b>                 Extract the text from the screenshot and copy it
 -o FILE_NAME                     Save the screenshot with the specified FILE_NAME. Support using variables.
                                  (double quote the text if it contains any space)
 -o quick-save                    Save the screenshot to the Quick Save folder
@@ -66,6 +67,8 @@ With **Snipaste PRO**, the above options can be combined with **`;`**, but the o
 Output order: `FILE_NAME` -> `file-dialog` -> `printer` -> `quick-save` -> `clipboard` -> `pin` -> `success` -> `exec(COMMAND)`
 
 For example, `snip -o file-dialog;clipboard` will automatically copy the screenshot once the snipping area is determined and then popup the File Save Dialog.
+
+`-o xxx` can also be combined with **`--hold`** to wait for the user to complete image annotation before exiting snipping. For example, `snip -o pin` will immediately pin the image after the screenshot area is determined; if you use `snip --hold -o pin`, snipping won't exit immediately after the area is determined, allowing the user to annotate the screenshot, and it will only exit when the copy button is clicked, at which point the screenshot will be copied and pinned.
 
 # Paste Options
 
@@ -107,6 +110,7 @@ empty-group                       Clear the current image group
 no-click-through                  Turn off the mouse-through mode of image windows
 toggle-click-through              Toggle the mouse-through mode of image windows
 show-tray-menu                    Show the tray menu under the cursor
+show-purchase-dialog              Display the purchase dialog for the PRO version
 whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snipping' will be disabled;
                                   the toolbar will be automatically hidden, press Space key if you need it)
   <b>--color [COLOR]</b>                 Specify the fill color for whiteboard. [COLOR] can be common color names such as black, white, red or HEX values such as #001122
@@ -135,6 +139,11 @@ whiteboard                        Enter whiteboard mode (Note: 'Esc to quit snip
 --config=/path/to/config.ini      *Specify the path (absolute/relative) to the config file
                                   (double quote the path if it contains any space)
 </pre>
+
+Additionally, you can add the **`--block [SECONDS]`** option after any of the above commands to control the exit behavior of the caller, for example:
+* `X:/path/to/your/Snipaste.exe snip` will trigger snipping, and the caller will exit immediately
+* `X:/path/to/your/Snipaste.exe` snip --block` will trigger snipping, and the caller will exit only after the snipping finishes
+* `X:/path/to/your/Snipaste.exe snip --block 2` will trigger snipping, and the caller will exit after 2 seconds or when the snipping finishes
 
 # Examples
 
