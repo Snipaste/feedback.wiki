@@ -1,5 +1,5 @@
 ## v2.11
-> 2025.12.__
+> 2025.12.08
 
 * [PRO] Support text extraction (OCR) [#188](https://github.com/Snipaste/feedback/issues/188)
 * [PRO] New command line option: `--hold`, enabling annotation before saving when snipping with specified output
