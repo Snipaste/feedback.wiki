@@ -11,6 +11,7 @@
 * More reliable handling of monitor connect/disconnect events
 * Improve UI element detection for Windows 11
 * Add confirmation prompt before closing or destroying multiple image windows
+* Support <kbd>Shift</kbd> + mouse wheel to scale selected rectangle/ellipse annotation
 * Fix magnifier not updating in specific scenarios
 * [Mac/Linux] Fix context menu display when right-clicking inactive image windows
 * [Linux] Resolved clipboard compatibility issues with KDE Plasma 6.5 [#3528](https://github.com/Snipaste/feedback/issues/3528)
