@@ -6,7 +6,7 @@
 * [PRO] New command line option: `--block [SECONDS]`, with which command execution can wait until screenshot capture completes
 * [PRO] Configurable shortcut for selection thumbnail 
 * [PRO] Allow large corner radius when taking screenshots
-* Support ARM64 architecture
+* Support Windows on ARM64
 * Support HDR color correction [#1112](https://github.com/Snipaste/feedback/issues/1112)
 * More reliable handling of monitor connect/disconnect events
 * Improve UI element detection for Windows 11
