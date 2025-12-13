@@ -1,3 +1,8 @@
+## v2.11.1
+> 2025.12.15
+
+* Fix some known issues [#3551](https://github.com/Snipaste/feedback/issues/3551) [#3566](https://github.com/Snipaste/feedback/issues/3566)
+
 ## v2.11
 > 2025.12.08
 
