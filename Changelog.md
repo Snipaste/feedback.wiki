@@ -1,7 +1,7 @@
 ## v2.11.2
 > 2025.12.15
 
-* Minor mprovements 
+* Minor improvements 
 
 ## v2.11.1
 > 2025.12.13
