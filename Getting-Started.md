@@ -145,5 +145,6 @@ Therefore, whether an image will come out, or what will appear when you paste, d
 #### The magnifier
 * Just like when you are snipping, hold <kbd>Alt</kbd> to show the magnifier
 
-#### Pick and copy the color (in RGB/Hex)
+#### Pick and copy the color (in RGB/HEX)
 * Just like when you are snipping, press <kbd>C</kbd> to copy the color value of the pixel
+
