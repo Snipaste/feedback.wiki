@@ -48,9 +48,10 @@ Additionally:
 | History replay | ✔️ | ✔️ |
 | Auto save | ✔️ | ✔️ |
 | Quick save | ✔️ | ✔️ |
+| Text Extraction | ❌ | ✔️ |
+| Decode barcode / QR code | ❌ | ✔️ |
 | Super-snip | ❌ | ✔️ |
 | Screenshot with rounded corners | ❌ | ✔️ |
-| Decode barcode / QR code | ❌ | ✔️ |
 | Refresh screenshot | ❌ | ✔️ |
 | Hierarchy interface element detection | ❌ | ✔️ (Not supported on Linux) |
 | Input region size | ❌ | ✔️ |
