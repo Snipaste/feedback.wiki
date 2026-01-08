@@ -5,6 +5,7 @@
 **Getting Started**
 * English: [[Getting Started]]
 * 简体中文：[[基础操作]]
+* 한국어 : [[시작하기]]
 
 **PRO Features**
 * English: [[PRO]]
