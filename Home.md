@@ -46,10 +46,12 @@
 ## Privacy Policy
 * English: [[Privacy Policy]]
 * 简体中文：[[隐私政策]]
+* 한국어: [[개인정보 처리방침]]
 
 ## EULA
 * English: [[EULA]]
 * 简体中文：[[最终用户许可协议]]
+* 한국어: [[최종 사용자 사용권 계약서]]
 
 ## Feedback
 
