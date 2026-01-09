@@ -33,6 +33,7 @@
 ## FAQ
 * English: [[FAQ]]
 * 简体中文：[[常见问题]]
+* 한국어: [[자주 묻는 질문]]
 
 ## Key Bindings
 * English: [[Key Bindings]]
