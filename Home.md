@@ -24,6 +24,7 @@
 ## Advanced Configs
 * English: [[Advanced Configs]]
 * 简体中文：[[高级设置]]
+* 한국어: [[고급 설정]]
 
 ## Troubleshooting
 * English: [[Troubleshooting]]
@@ -38,6 +39,7 @@
 ## Key Bindings
 * English: [[Key Bindings]]
 * 简体中文：[[内置快捷键]]
+* 한국어: [[키 바인딩]]
 
 ## Changelog
 * English: [[Changelog]]
