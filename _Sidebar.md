@@ -14,6 +14,7 @@
 **Advanced Tips**
 * English: [[Advanced Tips]]
 * 简体中文：[[高级技巧]]
+* 한국어: [[고급 팁]]
 
 **Command Line Options**
 * English: [[Command Line Options]]
