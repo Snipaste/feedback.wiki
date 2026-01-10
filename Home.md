@@ -20,6 +20,7 @@
 ## Command Line Options
 * English: [[Command Line Options]]
 * 简体中文：[[命令行选项]]
+* 한국어: [[명령줄 옵션]]
 
 ## Advanced Configs
 * English: [[Advanced Configs]]
