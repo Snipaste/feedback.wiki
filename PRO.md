@@ -8,7 +8,7 @@
 * The Desktop version (<a href="https://www.snipaste.com/#apsdai-snipaste2desktoppro" target="_blank">🛒Buy now</a>) can activate up to **3 devices (Windows/Mac/Linux**)
   * Users can deactivate the current device at any time.
   * Reinstalling your OS might alter your device code. Remember to deactivate prior to any system reinstallation.
-  * If some device has not been online for more than half a month, it will be automatically deactivated.
+  * Devices that have been online activated will be automatically deactivated if they haven't been online for more than one week.
   * On macOS/Linux systems, different login users need to activate separately, but they will only occupy one device quota.
   * Offline activation available: https://www.snipaste.com/licenses.html
   * If you are not satisfied with the PRO features, you may apply for a refund via email within 7 days of purchase after deactivating all devices.
