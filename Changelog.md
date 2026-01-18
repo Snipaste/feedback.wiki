@@ -1,7 +1,7 @@
 ## v2.11.3
 > 2026.01.18
 
-* [PRO] Support customization of annotation tools (Preferences - Control - In-App Shortcuts)
+* [PRO] Support customizing some in-app shortcuts (Preferences - Control - In-App Shortcuts) [#2189](https://github.com/Snipaste/feedback/issues/2189) [#3317](https://github.com/Snipaste/feedback/issues/3317) [#3584](https://github.com/Snipaste/feedback/issues/3584)
 * [PRO] Text extration: support Tencent and OCR.space APIs
 * Other improvements and bug fixes [#3572](https://github.com/Snipaste/feedback/issues/3572) [#3580](https://github.com/Snipaste/feedback/issues/3580) [#3597](https://github.com/Snipaste/feedback/issues/3597) [#3579](https://github.com/Snipaste/feedback/issues/3579)
 
