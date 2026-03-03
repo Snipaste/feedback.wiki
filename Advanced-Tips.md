@@ -20,7 +20,7 @@
 * Every shape could be toggled into anther shape by holding <kbd>Shift</kbd>
   * Rectangle -> Square
   * Ellipse -> Circle
-  * Line strip -> Horizontal / Orthoganal / 45 degrees
+  * Line/Arrow -> Horizontal / Orthoganal / 45 degrees
   * Pencil -> Make straight lines halfway
   * Marker pen -> Horizontal / Orthoganal / 45 degrees
   * Mosaic/Gaussian blur/Eraser -> (Same as Pencil/Rectangle)
