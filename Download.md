@@ -12,4 +12,4 @@
 - Or install via **brew**: `brew install snipaste --cask`
 
 ## Linux
-- [AppImage (x86_64)](https://dl.snipaste.com/linux)
+- [AppImage](https://dl.snipaste.com/linux) (x86_64)
