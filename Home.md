@@ -75,7 +75,7 @@ Snipaste 目前支持 Windows 11 / 10 / 8 / 7 / Vista / XP 以及 macOS、Linux 
 
 ## Contact
 
-[Telegram English Group](https://t.me/joinchat/BGyWwEDqrqh-U2Yozz39QQ) | [Telegram English Channel](https://t.me/snipaste_en) | [Twitter @Snipaste](https://twitter.com/Snipaste)
+[Telegram Group (Eng)](https://t.me/joinchat/BGyWwEDqrqh-U2Yozz39QQ) | [Telegram Channel (Eng)](https://t.me/snipaste_en) | [Twitter @Snipaste](https://twitter.com/Snipaste)
 
 [Telegram 中文群](https://t.me/+JA6olNmS6302ODE1) | [Telegram 中文频道](https://t.me/snipaste) | [微博 @Snipaste](https://weibo.com/snipaste)
 
