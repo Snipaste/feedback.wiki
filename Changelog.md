@@ -833,6 +833,7 @@
 ## v1.16.2
 > 2018.01.22
 
+> This is the last version that supports XP and Vista.
 ### Fixed:
 * Crash on changing configuration location
 * (Microsoft Store) App fails to launch after the user moves it to another drive
